@@ -15,6 +15,9 @@ A high-fantasy dark-necromancy RPG add-on for Minecraft Bedrock Edition.
 - [Undead Roster](docs/UNDEAD_ROSTER.md) — 10-creature initial-release target and approved name changes.
 - [File and Build Policy](docs/FILE_AND_BUILD_POLICY.md) — source versus generated packages.
 
+- [Abyssal Legion Colour Standard](docs/COLOUR_STANDARD.md) — world aesthetic, species palette separation and Soul Lineage magic colours.
+- [Species Palette Register](docs/SPECIES_PALETTES.md) — independent palettes for each undead species and current design status.
+
 ## Development target
 - User-reported game build: Minecraft Bedrock `1.26.70.3`
 - Official changelog line: `26.70`
