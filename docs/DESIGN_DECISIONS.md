@@ -1,0 +1,58 @@
+# Gravebound — Accepted Design Decisions
+
+This is the decision register. It records user-approved decisions separately from proposals and implementation status.
+
+## Accepted project-wide decisions
+
+- Gravebound is a comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition.
+- The user is a complete coding beginner working from Android. Development, coding, validation and packaging should be automated by the assistant wherever possible. In-game acceptance testing still requires the user to import and test on their device.
+- The public GitHub repository `hero1230X/Gravebound` is the durable project source of truth.
+- The established Master Development Brief and scope must be preserved. Do not silently remove, rename or replace established features or creatures.
+- The initial playable undead roster target is reduced to 10 archetypes. This is a release-scope reduction, not deletion of the larger established roster. The exact final ten-member selection is not yet approved.
+- Creature art direction is **C — maximum practical ambition**: pursue high-fantasy RPG creature quality within Bedrock's real technical and performance limits. Do not settle for vanilla reskins or generic placeholder models.
+
+## Accepted undead naming and role changes
+
+- **Bone Guard** replaces the working name **Skeletal Thrall**.
+- **Acolyte of Death** replaces the working name **Crypt Guardian**.
+- Acolyte of Death is a sideline / backline support unit. Its primary purpose is to buff other undead and provide defensive support to the player. It is not designed as a frontline damage dealer.
+
+These name and role changes apply to the initial design going forward. Preserve the original names in this record so the change remains traceable.
+
+## Accepted evolution architecture
+
+- Evolution ranks are five stages: **Standard → Advanced → Elite → Champion → Legendary**.
+- Species Tier is a separate, fixed species classification. It does not increase when an individual evolves.
+- Tier determines species starting-stat foundations and contributes to natural potential, progression expectations and hierarchy. It is not a universal multiplier that makes every higher-tier creature better at every role.
+- Champion requires a mandatory player decision through a special Grimoire option. The undead must not evolve into Champion until the player chooses one of its two Champion paths.
+- The player must be able to inspect complete profiles for both Champion paths before choosing, including statistics, abilities, role, combat behaviour, strengths, weaknesses, visual identity and the resulting Legendary form.
+- The chosen Champion doctrine is permanent and carries into the corresponding Legendary form.
+- Each species has two Champion paths and therefore two possible Legendary branches in the current design.
+- An undead may inherit up to two permanent Soul Mutations through specific soul-lineage combinations. Mutations remain separate from rank and doctrine and persist through all later evolutions.
+- Rank evolution, Tier, Champion doctrine and Soul Mutations are separate but interconnected systems.
+- Individual undead retain persistent identity and meaningful individual progression.
+- Evolution must be species-specific. Archers evolve as archers, knights as knights, mages as mages, cavalry as cavalry, and so on. No generic shared evolution model or simple recolours.
+
+## Approved design implications
+
+- With two Champion branches, each species needs at least seven planned rank/path visual states: Standard, Advanced, Elite, Champion A, Champion B, Legendary A and Legendary B. Mutation combinations may add compatible visual variations; they do not replace the species identity.
+- Champion path selection is a deliberate, informed and permanent player choice, not a random roll or automatic upgrade.
+- A lower-tier undead must retain meaningful specialised and tactical value. Higher Tier must not make every lower-tier species obsolete.
+
+## Open decisions — not yet approved
+
+- Number and names of Undead Tiers; exact species-to-tier assignments beyond the confirmed example below.
+- **Bone Guard is Tier I** (confirmed example).
+- Exact stat formulas, XP thresholds, resource costs, rank requirements and balancing values.
+- Exact Champion doctrine names and abilities for each species.
+- Exact final ten-creature initial roster selection.
+- Exact soul-lineage combinations that produce each mutation.
+- Technical implementation details for storing and rendering individual evolution/mutation combinations.
+
+## Change control
+
+When the user changes an established decision:
+1. Update this register.
+2. Update the affected system specification.
+3. Preserve the superseded choice in the history above or in a dated change entry.
+4. Do not change source code until the revised design is sufficiently specified.

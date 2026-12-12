@@ -11,6 +11,7 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 5. Prefer stable Script APIs; experimental APIs require explicit design approval and clear world-experiment requirements.
 6. No generic placeholder creature models in a claimed release.
 7. Protect player/world data and provide migration and backup strategies.
+8. The repository is the durable source of truth. Record approved decisions and specifications in version-controlled documents; do not rely on chat history alone.
 
 ## Established scope registry
 
@@ -21,10 +22,14 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 - Four Soul Resonances.
 
 ### Undead roster and progression
-- 24 established archetypes: 15 standard, 2 unique ritual summons, 3 boss-class and 4 hostile.
+- Original established roster: 24 archetypes (15 standard, 2 unique ritual summons, 3 boss-class, 4 hostile). Preserve the complete original roster; the first release targets 10 archetypes, with the exact ten-member selection still awaiting approval.
 - Persistent individual identity.
-- Four visual ranks, three evolution stages, three legacies, five instincts and four temperaments.
-- Twelve ascension doctrines.
+- Five-rank primary evolution ladder: Standard → Advanced → Elite → Champion → Legendary.
+- Independent species Tier classification, separate from individual Evolution Rank.
+- Two permanent Champion doctrine paths per species, selected by the player through a mandatory Grimoire decision before Champion evolution.
+- Two corresponding Legendary branches per species.
+- Up to two permanent inherited Soul Mutations per individual.
+- The original brief also records three evolution stages, three legacies, five instincts, four temperaments and twelve ascension doctrines. Their exact relationship to the newly specified five-rank evolution and Champion doctrine system must be reconciled in the relevant specifications before implementation; do not silently delete them.
 
 ### Legion command
 - War Table.
@@ -50,7 +55,25 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 
 ### Interface
 - Nine Grimoire interface families.
-- Mobile-friendly navigation and controls.
+- Mobile-friendly navigation and controls, including individual undead profiles and mandatory Champion path previews.
+
+## Current approved creature decisions
+- Skeletal Thrall is renamed **Bone Guard**.
+- Crypt Guardian is renamed **Acolyte of Death**. It is a sideline/backline support unit focused on buffing other undead and defensively supporting the player.
+- Bone Guard is confirmed as an example of a **Tier I** species.
+- Creature art direction is **maximum practical high-fantasy ambition** within Bedrock's technical and mobile performance limits. No vanilla reskins, generic placeholder bodies or pasted-on armour.
+- Initial release roster target: 10. This does not delete the remaining original roster.
 
 ## Detail authority
-The user's original Gravebound Master Development Brief remains the source of truth for exact names, behaviours, costs, progression values, creature identities and detailed requirements. This registry is a scope index, not permission to simplify those details.
+The user's original Gravebound Master Development Brief remains the source of truth for exact names, behaviours, costs, progression values, creature identities and detailed requirements, except where a later user-approved decision is recorded in [Design Decisions](DESIGN_DECISIONS.md) and its relevant system specification.
+
+## Specification index
+Start with [Project Index](PROJECT_INDEX.md). Key specifications:
+- [Design Decisions](DESIGN_DECISIONS.md)
+- [Undead Evolution](UNDEAD_EVOLUTION.md)
+- [Undead Tier Classification](UNDEAD_TIERS.md)
+- [Creature Art Direction](CREATURE_ART_DIRECTION.md)
+- [Undead Roster](UNDEAD_ROSTER.md)
+- [File and Build Policy](FILE_AND_BUILD_POLICY.md)
+
+Do not treat a design document as evidence that its feature has been implemented. Implementation status is tracked separately in [Roadmap](ROADMAP.md).
