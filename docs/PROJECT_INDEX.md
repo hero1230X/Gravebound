@@ -15,6 +15,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - [Undead Tier Classification](UNDEAD_TIERS.md) — independent species tiers, starting stats and natural potential.
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
 - [Undead Roster](UNDEAD_ROSTER.md) — all 24 original archetypes, initial-release scope and approved name changes.
+- [Bone Guard — Standard Form Model Draft](creatures/BONE_GUARD_STANDARD.md) — first model assets, design intent and review checklist.
 
 ## Source and build locations
 - `Behavior_Pack/` — authoritative gameplay and Script API source.
