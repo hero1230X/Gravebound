@@ -56,3 +56,15 @@ When the user changes an established decision:
 2. Update the affected system specification.
 3. Preserve the superseded choice in the history above or in a dated change entry.
 4. Do not change source code until the revised design is sufficiently specified.
+
+## Original progression terminology preserved for reconciliation
+
+The recovered original brief also listed:
+- Four visual ranks: Base, Elite, Champion, Legendary. The latest approved primary Evolution Rank sequence is Standard, Advanced, Elite, Champion, Legendary; Standard is the base summoned form. The newer five-rank sequence is authoritative for the active primary rank system.
+- Three evolution stages: Awakened, Ascendant, Exalted.
+- Three Legacies: Reaver Legacy (offensive), Bastion Legacy (defensive), Soulweaver Legacy (support).
+- Five Instincts: Predator, Vengeful, Guardian, Keen-Sighted, Unbreakable.
+- Four Legendary Temperaments: Resolute, Calculating, Vengeful, Zealous.
+- Twelve Ascension Doctrines: Grave Ravager, Oathbreaker, Bastion Warden, Grave Sentinel, Veil Stalker, Riftblade, Soul Sniper, Bone Ballista, Grave Cantor, Soul Shepherd, Soul Harbinger, Plague Oracle.
+
+These original systems are preserved. Their precise relationship to the newly approved five-rank Evolution sequence, the two Champion paths, and Soul Mutations must be designed explicitly before implementation. Do not silently discard, rename or merge them.
