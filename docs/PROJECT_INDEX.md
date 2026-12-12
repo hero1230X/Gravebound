@@ -16,6 +16,11 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
 - [Undead Roster](UNDEAD_ROSTER.md) — all 24 original archetypes, initial-release scope and approved name changes.
 
+## Visual identity specifications
+
+- [Abyssal Legion Colour Standard](COLOUR_STANDARD.md) — accepted world aesthetic, independent species palette rules and eight canonical Soul Lineage magical colour signatures.
+- [Species Palette Register](SPECIES_PALETTES.md) — per-species palette work, first Bone Guard draft and status of the preserved 24-archetype roster.
+
 ## Source and build locations
 - `Behavior_Pack/` — authoritative gameplay and Script API source.
 - `Resource_Pack/` — entity client definitions, geometry, textures, animations, render controllers, particles, sounds and localization.
