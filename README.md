@@ -7,6 +7,7 @@ A high-fantasy dark-necromancy RPG add-on for Minecraft Bedrock Edition.
 ## Start here
 - [Project Index](docs/PROJECT_INDEX.md) — navigation for the permanent project archive.
 - [Master Design](docs/MASTER_DESIGN.md) — vision and complete scope registry.
+- [Recovered Original Scope Registry](docs/ORIGINAL_SCOPE_REGISTRY.md) — original creature names, soul systems, spells, War Table, Graveworks, rituals and Grimoire families.
 - [Accepted Design Decisions](docs/DESIGN_DECISIONS.md) — user-approved decisions.
 - [Undead Evolution](docs/UNDEAD_EVOLUTION.md) — ranks, Champion selection, Legendary branches and mutations.
 - [Undead Tiers](docs/UNDEAD_TIERS.md) — species classification separate from rank.
