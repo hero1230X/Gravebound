@@ -39,6 +39,17 @@ These name and role changes apply to the initial design going forward. Preserve 
 - Champion path selection is a deliberate, informed and permanent player choice, not a random roll or automatic upgrade.
 - A lower-tier undead must retain meaningful specialised and tactical value. Higher Tier must not make every lower-tier species obsolete.
 
+## Accepted undead visual identity decisions — 2026-12-12
+
+- The undead world's selected overall aesthetic is **Option 2 — The Abyssal Legion**: dark, cold, arcane and imposing.
+- Every undead species must have its **own independent material/identity palette**. A single shared black-and-purple paint scheme must not be applied to the entire roster.
+- Soul-lineage magical effects must use **different, consistent colours for each of the eight Soul Lineages**.
+- Species material colours and Soul Lineage magical colours are separate layers. A lineage changes appropriate soul/eye/core/ability/particle effects; it does not wholesale repaint the creature's species materials.
+- The Abyssal Legion world palette is a visual language, not a mandatory colour kit for all creatures.
+- The eight lineage colour pairs and their usage rules are recorded in [COLOUR_STANDARD.md](COLOUR_STANDARD.md).
+- The first Bone Guard species palette has been drafted in [SPECIES_PALETTES.md](SPECIES_PALETTES.md). It is a design draft and is not approval of any prior geometry or texture file.
+- The previous Bone Guard Blockbench drafts were rejected by the user and must not be reused as the new model foundation. Start the next model from a verified blank Bedrock geometry project after the new visual design is reviewed.
+
 ## Open decisions — not yet approved
 
 - Number and names of Undead Tiers; exact species-to-tier assignments beyond the confirmed example below.
