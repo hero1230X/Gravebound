@@ -2,7 +2,7 @@
 
 A high-fantasy dark-necromancy RPG add-on for Minecraft Bedrock Edition.
 
-**Project status:** Verified pack foundation; Android in-game smoke test pending. Gameplay systems and final creature assets have not started.
+**Project status:** Verified pack foundation; the approved Bone Guard Tier I model is now the first accepted creature design asset. Android in-game smoke test and gameplay integration remain pending.
 
 ## Start here
 - [Project Index](docs/PROJECT_INDEX.md) — navigation for the permanent project archive.
@@ -28,6 +28,7 @@ The Script API module version is separate from the Minecraft game version.
 ## Repository structure
 - `Behavior_Pack/` — editable gameplay logic and Behavior Pack source.
 - `Resource_Pack/` — editable geometry, textures, animations and Resource Pack source.
+- `assets/models/` — approved source creature geometry; the Bone Guard Tier I design is at `assets/models/bone_guard/tier_i.geo.json`.
 - `docs/` — permanent design archive, decisions, specifications, architecture, roadmap and testing.
 - `scripts/` — validation and packaging helpers.
 - `.github/workflows/` — automated CI and reproducible build workflows.
@@ -35,7 +36,7 @@ The Script API module version is separate from the Minecraft game version.
 - GitHub Releases — versioned distributable `.mcaddon` packages when release criteria are met.
 
 ## Current limitations
-The manifests and script entry point establish a testable pack foundation. The current script only displays a diagnostic message when a player first joins. No Gravebound gameplay systems or final custom creature assets are implemented yet.
+The manifests and script entry point establish a testable pack foundation. The current script only displays a diagnostic message when a player first joins. The approved Bone Guard Tier I geometry is a design asset; it has not yet been integrated into the Resource Pack entity/render setup or tested in-game.
 
 ## Automation
 GitHub Actions validates source and creates test build artifacts. CI success proves automated validation/package creation only; it is not an in-game acceptance test.
