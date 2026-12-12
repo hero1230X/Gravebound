@@ -65,6 +65,15 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 - Creature art direction is **maximum practical high-fantasy ambition** within Bedrock's technical and mobile performance limits. No vanilla reskins, generic placeholder bodies or pasted-on armour.
 - Initial release roster target: 10. This does not delete the remaining original roster.
 
+## Accepted undead visual identity
+
+- Selected direction: **Abyssal Legion** (the former colour palette option 2).
+- Each undead species receives an independently designed material and identity palette; the whole roster must not share one generic armour/cloth colour kit.
+- Each of the eight Soul Lineages has a consistent, distinct magical signature. Soul magic is a separate overlay from the creature's species materials.
+- The Abyssal Legion direction is expressed through material quality, controlled darkness, contrast, lighting and arcane restraint, not compulsory uniform colours.
+- See [Abyssal Legion Colour Standard](COLOUR_STANDARD.md) and [Species Palette Register](SPECIES_PALETTES.md).
+- Bone Guard's Tier I palette is the first species-specific design draft. It is not a completed or approved model/texture.
+
 ## Detail authority
 The user's original Gravebound Master Development Brief remains the source of truth for exact mechanics, behaviours, costs, progression values, creature identities and detailed requirements, except where a later user-approved decision is recorded in [Design Decisions](DESIGN_DECISIONS.md) and its relevant system specification.
 

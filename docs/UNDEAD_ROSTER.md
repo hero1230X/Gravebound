@@ -61,6 +61,14 @@ The original roster contains 24 archetypes. The first release targets 10 only. T
 ## 4. Species-specific design requirements
 Every selected species needs a unique species identity and battlefield role; its own Tier assignment and starting-stat profile; five-rank evolution design; two Champion doctrines and two corresponding Legendary branches; mutation compatibility rules; unique models, textures, integrated armour, animations and combat behaviour; and a Grimoire profile with individual progression integration.
 
+## 4A. Colour identity status
+
+- The accepted world aesthetic is Abyssal Legion.
+- Every species must have its own material palette; the same armour/cloth colours must not be reused across the entire roster by default.
+- Soul Lineage magic uses the eight canonical lineage colour signatures recorded in [COLOUR_STANDARD.md](COLOUR_STANDARD.md).
+- The Bone Guard's first palette draft and the 24-species palette status ledger are in [SPECIES_PALETTES.md](SPECIES_PALETTES.md).
+- These palette rules do not determine which ten archetypes belong in the initial release. The final ten-member selection remains open.
+
 ## 5. Roster approval checklist
 For each initial-release archetype, record:
 - Exact approved name and original-roster mapping.
