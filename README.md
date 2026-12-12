@@ -12,6 +12,7 @@ A high-fantasy dark-necromancy RPG add-on for Minecraft Bedrock Edition.
 - [Undead Evolution](docs/UNDEAD_EVOLUTION.md) — ranks, Champion selection, Legendary branches and mutations.
 - [Undead Tiers](docs/UNDEAD_TIERS.md) — species classification separate from rank.
 - [Creature Art Direction](docs/CREATURE_ART_DIRECTION.md) — maximum practical high-fantasy modelling standard.
+- [3D Model Production & Validation Protocol](docs/MODEL_PRODUCTION_PROTOCOL.md) — mandatory modelling, orientation, inspection and validation rules.
 - [Undead Roster](docs/UNDEAD_ROSTER.md) — 10-creature initial-release target and approved name changes.
 - [File and Build Policy](docs/FILE_AND_BUILD_POLICY.md) — source versus generated packages.
 
