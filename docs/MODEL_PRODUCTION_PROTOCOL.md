@@ -1,0 +1,160 @@
+# Gravebound — 3D Model Production & Validation Protocol
+
+**Status:** Mandatory production procedure for every new or edited model.
+**Purpose:** Prevent avoidable transform, orientation, hierarchy, geometry, preview and handoff failures. This document supplements [Creature Art Direction](CREATURE_ART_DIRECTION.md); it does not replace species-specific approvals.
+
+## 1. Non-negotiable working rules
+
+1. **Inspect before editing.** Read the exact current source asset, its geometry identifier, texture dimensions, bone hierarchy, pivots, rotations, cube coordinates, inflate values, UVs and any linked animations. Do not infer structure from a screenshot or filename.
+2. **Establish the coordinate system before modelling.** Identify which axis is vertical and which signed horizontal axis is the creature's forward direction in the actual project/Blockbench convention. Do not assume that +Z, -Z, or any other direction means forward.
+3. **Use an explicit orientation reference.** Locate unmistakable front-facing features (face, eyes, chest, toes, existing front-facing equipment) and verify them in a labelled multi-view inspection. If the source does not make front/back unambiguous, create a temporary axis/reference marker in a separate diagnostic copy; never contaminate the production file.
+4. **Never guess a transform sign.** For a rotated bone or object, calculate or test the transformed direction vector using the actual transform order and coordinate convention. Confirm the result against the character's verified forward vector. A mathematically plausible vector is not proof until its meaning is checked against the model.
+5. **Change the smallest possible scope.** When fixing one part, preserve all unrelated geometry, UVs, textures, pivots, names, hierarchy and working features. Do not redesign adjacent parts unless requested or required and approved.
+6. **Do not stack guesses.** If a revision fails, stop and diagnose the exact cause before making another. Do not make a chain of speculative sign flips or offsets.
+7. **Keep known-good baselines immutable.** Never overwrite the last user-approved source. Branch or copy it, give every candidate a clear revision name, and retain the baseline for rollback and comparison.
+8. **Be exact and honest.** A custom preview, JSON parse, structural validator, Blockbench import and Minecraft in-game test are different levels of evidence. State exactly which checks passed and which remain untested. Never claim a warning-free import or in-game success without that evidence.
+
+## 2. Required preflight record
+
+Before editing, record:
+
+- Exact input path, revision/commit and file hash when available.
+- Geometry identifier(s), texture atlas dimensions and model format/version.
+- Bone count, relevant parent chain, pivots and rotations.
+- The model's verified up, forward and lateral axes, including signed directions.
+- The exact requested change and explicit out-of-scope elements.
+- Existing warnings or known limitations, if supplied by the user.
+- The last known-good baseline and where it is preserved.
+
+If any fact essential to a safe edit is unknown, inspect further or ask one focused question. Do not fill the gap with an assumption.
+
+## 3. Coordinate and orientation verification
+
+This is a mandatory gate for weapons, shields, held tools, facing-dependent parts, limbs, mounts and any rotated assembly.
+
+1. Open/parse the exact source model and inspect its hierarchy and local coordinate basis.
+2. Identify the character's front from actual facial/chest anatomy and verify it in at least front, side and top views. Label camera directions; do not call a view "front" merely because it looks plausible.
+3. Distinguish world axes from bone-local axes. A child bone inherits parent transforms; inspect the full parent chain and pivot locations.
+4. Determine the editor's Euler rotation convention and order from the file format/editor behavior. Do not substitute an assumed rotation order.
+5. Transform a known local direction vector through the complete hierarchy. Compare it to the verified body-forward vector and inspect the resulting world-space position.
+6. Confirm the assembly is on the intended side of the hand/body and does not pass behind the gripping limb.
+7. Render front, back, both sides, top and three-quarter views from the **same exact candidate file**. Use a visible front marker or the actual texture so front/back cannot be confused.
+8. Only after those checks, open the exact candidate in Blockbench and inspect it there.
+
+### Held weapon acceptance
+
+A sword or similar weapon must read as a correctly held weapon, not a floating or backward attachment:
+
+- The grip sits naturally inside the hand/fist, with the hand visibly wrapping the handle where the model allows.
+- The pommel, grip, crossguard and blade are distinct and in the correct order from the hand outward.
+- The crossguard sits just beyond the fist; the blade extends away from the fist in the character's forward-facing direction unless the approved pose specifies otherwise.
+- The blade is a recognisable, appropriately proportioned weapon with a clear cutting profile and point—not a short saber, stub, flat slab or ambiguous bar.
+- It is not hidden behind the wielding arm, aimed sideways, reversed, or growing unnaturally out of the forearm.
+- Check front, side, top and three-quarter views. A single view is insufficient.
+
+Apply equivalent role-specific physical checks to bows, staffs, shields, polearms, claws, wings, tails, mounted equipment and held objects.
+
+## 4. Geometry, anatomy and rig quality
+
+- Build around a readable silhouette and believable anatomy before adding decorative detail.
+- Check proportions, symmetry/asymmetry intent, joint placement, limb clearance, foot contact and centre of mass.
+- Ensure armour follows and attaches to the underlying anatomy; avoid floating plates, clipping, unexplained gaps and pieces that intersect during intended movement.
+- Check cube dimensions, negative/zero dimensions, accidental overlaps, duplicate faces, unintended gaps, degenerate geometry and excessive thin slivers.
+- Use bone pivots at meaningful joints. Keep child-parent relationships intentional and avoid unnecessary transform nesting.
+- Give bones and geometry stable, descriptive names. Preserve identifiers relied on by animations, controllers or entity definitions.
+- Avoid gratuitous cube/bone proliferation. Detail must remain legible at normal gameplay distance and be feasible on Android.
+- Do not simplify a required silhouette or weapon shape merely to make construction easier.
+
+## 5. Texture and UV checks
+
+- Inspect the actual texture atlas alongside the geometry. A geometry-only preview cannot establish final material quality.
+- Verify every visible face has intentional UV placement, correct orientation and no accidental atlas bleed.
+- Check for mirrored, stretched, overlapping or out-of-bounds UVs unless overlap is deliberate.
+- Confirm material regions align with the intended surfaces; inspect seams, pixel scale, contrast and readability at gameplay distance.
+- Preserve texture dimensions and existing UV layout when the task is limited to geometry or transforms.
+- Review the model with its real texture in multiple views. An untextured diagnostic render must be labelled as such and never used to claim final visual acceptance.
+
+## 6. Animation and collision checks
+
+For any model intended to animate:
+
+- Inspect the complete rig and all relevant animation references before changing bone names, parents or pivots.
+- Check rest pose, idle, locomotion, attacks, ability actions, hit reaction and death poses as applicable.
+- Inspect full motion ranges, not just keyframes: watch for clipping, detached parts, weapon/hand separation, ground penetration and self-intersection.
+- Confirm equipment remains attached and faces the intended direction throughout the motion.
+- Check hitbox/collision assumptions separately; visual geometry is not automatically a gameplay hitbox.
+- Keep species-specific motion and physicality. Do not reuse an animation solely because two creatures share a rig shape.
+
+## 7. Candidate build and validation sequence
+
+Every candidate must pass the applicable checks in this order:
+
+1. **Source integrity:** parse the file; confirm expected geometry identifiers and texture references.
+2. **Structural checks:** unique bone names, valid parent references, valid cube data, sensible dimensions, finite coordinates/rotations, valid pivots and no unintended missing references.
+3. **Transform checks:** calculate full hierarchy transforms and verify forward/up/lateral directions and attachment positions.
+4. **Visual checks:** render the exact candidate in front, back, left, right, top and three-quarter views. Include textured views for appearance review.
+5. **Regression comparison:** compare candidate against the immutable baseline. Confirm only intended parts changed.
+6. **Editor check:** import/open the exact candidate file in Blockbench. Record warnings exactly; do not silently dismiss them.
+7. **User/device check:** provide the exact file and a concise test instruction. The user verifies import and, where relevant, Minecraft behavior on Android.
+8. **Acceptance:** only mark approved after the user confirms the requested result and any required runtime test passes.
+
+A script passing is not proof that a model looks right. A preview passing is not proof Blockbench accepts it. Blockbench opening is not proof Minecraft renders or animates it correctly.
+
+## 8. Preview and file identity discipline
+
+- The preview must be generated from the exact file being delivered, not an earlier source, sibling revision or separately reconstructed approximation.
+- Record the candidate filename and, when practical, its hash beside the preview and validation report.
+- If a renderer does not reproduce Blockbench's exact transforms, UVs, materials or camera convention, state that limitation prominently.
+- Never use an untextured render to decide which side is the creature's face if the face is only identifiable by texture.
+- Keep diagnostic markers and scripts outside the production asset.
+- Package only the intended candidate and clearly label the immutable baseline separately. Avoid ambiguous filenames such as "final-final-fixed".
+
+## 9. Revision and regression policy
+
+- Start each edit from the latest approved baseline unless the user explicitly chooses another source.
+- Save each meaningful candidate as a separate revision until accepted.
+- Keep a short change log: what changed, why, files touched, checks run, known limitations.
+- Compare the candidate to baseline to catch accidental changes outside scope.
+- If a change causes a regression, revert to the known-good baseline and diagnose; do not keep patching a corrupted candidate.
+- Once the user confirms a candidate works, preserve that exact accepted file in GitHub through the repository's normal branch/PR workflow. Never replace the original baseline; add a new revision or accepted asset path.
+
+## 10. User communication and handoff
+
+- Do not rush or promise speed. Accuracy and repeatability matter more than producing many revisions.
+- Do not ask the user to perform technical editing that can be done safely by the assistant.
+- Ask only for information that cannot be established from the source or a focused screenshot/test.
+- Before handoff, state: exact file, what changed, what was validated, what was not validated, and the one user-side check still needed.
+- If the user reports a defect, treat it as evidence. Reopen and inspect the exact delivered file and their screenshot; do not argue from the assistant's intended transform.
+- Never say "fixed", "tested", "zero warnings" or "works in Minecraft" unless the corresponding evidence exists.
+
+## 11. Model acceptance checklist
+
+- [ ] Species silhouette and proportions match the approved design.
+- [ ] Front, back, sides, top and three-quarter views inspected.
+- [ ] Forward/up/lateral axes explicitly verified.
+- [ ] Bone hierarchy, pivots and transforms inspected.
+- [ ] Anatomy, joints, equipment attachment and clearances checked.
+- [ ] Held objects are correctly gripped, shaped and oriented.
+- [ ] Geometry integrity and dimensions validated.
+- [ ] Actual texture and UVs inspected.
+- [ ] Relevant animation poses and full motion checked.
+- [ ] Candidate compared against immutable baseline.
+- [ ] Exact delivered file opened in Blockbench; warnings recorded.
+- [ ] Android/Minecraft test status recorded accurately.
+- [ ] User acceptance recorded before calling the asset approved.
+
+## 12. Lessons from the Bone Guard sword correction
+
+The Bone Guard sword required repeated revisions because the signed forward direction was assumed incorrectly and the candidate was not anchored to an unambiguous front-facing reference early enough. Reversing a rotation sign can be a tiny edit, but choosing the wrong coordinate convention makes every subsequent adjustment wrong.
+
+Permanent lessons:
+
+- Never equate a signed axis with "front" without proving it from the model.
+- Never infer front/back from an untextured rear/side render when the face is identified by texture.
+- Never rely on a single projection to judge a 3D attachment.
+- Never claim a fix based only on a calculated vector; inspect the transformed object relative to the actual body.
+- Never repeatedly flip rotations without diagnosing local axes, parent transforms, pivot and Euler order.
+- Preserve the working body/model while isolating a local equipment correction.
+- The exact final file—not the intention, script, or a similar preview—is the object that must pass review.
+
+This protocol applies to every Gravebound model, from the next Bone Guard revision to all future undead, bosses, mounts, props and equipment.
