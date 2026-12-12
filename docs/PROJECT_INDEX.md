@@ -20,6 +20,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 ## Source and build locations
 - `Behavior_Pack/` — authoritative gameplay and Script API source.
 - `Resource_Pack/` — entity client definitions, geometry, textures, animations, render controllers, particles, sounds and localization.
+- `assets/models/bone_guard/tier_i.geo.json` — approved Bone Guard Tier I in-game design geometry. The previous accepted working model is retained separately as an archival baseline at `assets/models/bone_guard/tier_i_original_working_baseline.geo.json`; it is not the active design.
 - `scripts/` — validation and packaging automation.
 - `.github/workflows/` — CI and reproducible build workflows.
 - GitHub Actions artifacts / GitHub Releases — generated distributable ZIP and `.mcaddon` packages. These are build outputs, not editable source.
