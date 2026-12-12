@@ -68,3 +68,14 @@ The recovered original brief also listed:
 - Twelve Ascension Doctrines: Grave Ravager, Oathbreaker, Bastion Warden, Grave Sentinel, Veil Stalker, Riftblade, Soul Sniper, Bone Ballista, Grave Cantor, Soul Shepherd, Soul Harbinger, Plague Oracle.
 
 These original systems are preserved. Their precise relationship to the newly approved five-rank Evolution sequence, the two Champion paths, and Soul Mutations must be designed explicitly before implementation. Do not silently discard, rename or merge them.
+
+
+## Newly accepted project-wide visual quality standard
+
+- The project adopts the [High-Fantasy Visual Quality Standard](HIGH_FANTASY_VISUAL_QUALITY_STANDARD.md) as a mandatory expansion of Direction C: premium dark-fantasy RPG creature-design ambition, deliberately translated into Minecraft Bedrock rather than reduced to generic block assemblies.
+- Creature quality is judged by identity, silhouette, anatomy, proportions, integrated construction, texture/material craft, equipment, magic, animation and gameplay-distance readability—not by JSON validity or cube count alone.
+- Champion and Legendary forms must be designed from a blank creature foundation with new anatomy and a new rig. They must not reuse the Standard Bone Guard body, skull, neck, ribcage, pelvis, limbs, proportions or rig. Earlier forms may provide ancestry references and visual motifs only, not construction templates.
+- Major weapons and shields must be independently designed, correctly scaled, correctly oriented and physically fitted to the intended grip. Shield rear grips/handles must be positioned for the actual hand and intended centre of mass. A structurally valid but visually wrong attachment is rejected.
+- Magic and animation are required parts of the creature's identity. Models must plan effect locators and animation needs early; runtime particles, emissive rendering and animation implementation must be separately validated.
+- The Grave Bastion is the first proof case for this standard: a fully evolved defensive undead war-knight, not a skeleton in upgraded armour.
+

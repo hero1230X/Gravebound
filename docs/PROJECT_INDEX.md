@@ -14,6 +14,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - [Undead Evolution](UNDEAD_EVOLUTION.md) — ranks, Champion path selection, Legendary branches, mutations and individuality.
 - [Undead Tier Classification](UNDEAD_TIERS.md) — independent species tiers, starting stats and natural potential.
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
+- [High-Fantasy Visual Quality Standard](HIGH_FANTASY_VISUAL_QUALITY_STANDARD.md) — mandatory premium dark-fantasy visual ambition, blank-sheet evolved forms, independent equipment design, magic, animation and acceptance criteria.
 - [3D Model Production & Validation Protocol](MODEL_PRODUCTION_PROTOCOL.md) — mandatory coordinate, rig, geometry, texture, preview, regression and acceptance workflow.
 - [Undead Roster](UNDEAD_ROSTER.md) — all 24 original archetypes, initial-release scope and approved name changes.
 

@@ -83,3 +83,12 @@ Do not mass-produce the roster before one complete species establishes the appro
 Review each creature from front, side, back, three-quarter and gameplay-distance views, both static and animated. Check silhouette, anatomy, armour integration, texture readability, animation quality, visual identity, rank progression, mutation compatibility and mobile performance.
 
 A placeholder is a placeholder. Never describe one as final.
+
+
+## 10. Raised high-fantasy visual quality standard
+
+The project-wide visual target is further defined in [High-Fantasy Visual Quality Standard](HIGH_FANTASY_VISUAL_QUALITY_STANDARD.md). This is a mandatory expansion of Direction C, not a replacement for Bedrock/mobile constraints.
+
+It establishes premium dark-fantasy creature-design ambition translated into Bedrock; anatomy-first design; truly distinct evolved forms; independent, correctly fitted weapons and shields; coherent material hierarchies; integrated magical identities; and animation as required creature design work. JSON validity or a high cube count does not establish visual acceptance.
+
+Champion and Legendary forms must follow the blank-sheet rule in that standard: new anatomy and a new rig, with ancestry expressed through design identity rather than reuse of the Standard Bone Guard body or rig. The Grave Bastion is the first proof case.
