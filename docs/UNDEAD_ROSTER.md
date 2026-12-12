@@ -2,24 +2,54 @@
 
 **Status:** Initial-release target approved at 10 archetypes; exact final selection remains open.
 
-## 1. Scope preservation
+## 1. Original roster preservation
 
-The original Master Development Brief established a larger 24-archetype roster (15 standard, 2 unique ritual summons, 3 boss-class and 4 hostile). Reducing the first release to 10 is a scope decision for the initial release only. The remaining established archetypes are deferred, not deleted. Their exact names and original definitions must be recovered from the authoritative Master Development Brief before roster restructuring.
+The original roster contains 24 archetypes. The first release targets 10 only. The other 14 remain part of the wider project scope and are deferred, not deleted.
 
-Do not invent replacement creatures or silently discard established archetypes.
+### Standard Legion — 15
+1. Skeletal Thrall — current approved name: **Bone Guard**
+2. Bone Archer
+3. Grave Knight
+4. Wraith
+5. Crypt Guardian — current approved name: **Acolyte of Death**
+6. Death Knight
+7. Soul Colossus
+8. Dread Cavalier
+9. Grave Lancer
+10. Grave Arcanist
+11. Soulweaver
+12. Soul Reaver
+13. Crypt Chariot
+14. Plague Hierophant
+15. Archlich
 
-## 2. Approved initial-release target
+### Unique Ritual Summons — 2
+16. Eclipse Abomination
+17. Grave Seraph
 
-- Initial release target: **10 undead archetypes**.
-- The exact ten-member selection has not yet been approved by the user.
-- A previously suggested ten-member shortlist was a proposal only and must not be treated as final.
+### Boss-Class Entities — 3
+18. Crypt King
+19. Hollow King
+20. Abyssal Colossus
+
+### Hostile Undead — 4
+21. Ashen Revenant
+22. Crypt Stalker
+23. Soul Devourer
+24. Void Revenant
+
+## 2. Initial-release selection
+- Initial-release target: **10 archetypes**.
+- Exact final ten-member selection: **not yet approved**.
+- A previously suggested ten-member shortlist was a proposal only. It must not be treated as the user's final selection.
+- The wider 24-archetype roster remains preserved.
 
 ## 3. Approved name and role changes
 
 ### Bone Guard
 - Replaces the working name **Skeletal Thrall**.
-- Confirmed Tier example: **Tier I**.
-- Species-specific evolution, models and abilities remain to be designed.
+- Confirmed species classification example: **Tier I**.
+- Species-specific evolution, models, abilities and combat behaviour remain to be designed.
 
 ### Acolyte of Death
 - Replaces the working name **Crypt Guardian**.
@@ -29,30 +59,17 @@ Do not invent replacement creatures or silently discard established archetypes.
 - Its final abilities, statistics, Tier and visual design remain to be specified.
 
 ## 4. Species-specific design requirements
-
-Every selected species needs:
-- A unique species identity and combat role.
-- Its own Tier assignment and starting-stat profile.
-- Five-rank evolution design.
-- Two Champion doctrines and two corresponding Legendary branches.
-- Mutation compatibility rules.
-- Unique models, textures, armour, animations and combat behaviour.
-- Grimoire profile and individual progression integration.
+Every selected species needs a unique species identity and battlefield role; its own Tier assignment and starting-stat profile; five-rank evolution design; two Champion doctrines and two corresponding Legendary branches; mutation compatibility rules; unique models, textures, integrated armour, animations and combat behaviour; and a Grimoire profile with individual progression integration.
 
 ## 5. Roster approval checklist
-
-For each of the ten initial archetypes, record:
-- Exact approved name and source-roster mapping.
+For each initial-release archetype, record:
+- Exact approved name and original-roster mapping.
 - Category (standard, ritual summon, boss-class or hostile).
-- Battlefield role.
-- Species Tier.
-- Standard form identity.
-- Advanced and Elite evolution concepts.
-- Two Champion doctrines.
-- Two Legendary forms.
+- Battlefield role and Species Tier.
+- Standard, Advanced and Elite form identities.
+- Two Champion doctrines and two Legendary forms.
 - Species-specific abilities and behaviour.
-- Model and animation requirements.
-- Mutation compatibility.
-- Grimoire profile.
+- Model, texture and animation requirements.
+- Mutation compatibility and Grimoire profile.
 
 Do not begin final model production for a species until its role and evolution paths have been designed and reviewed.

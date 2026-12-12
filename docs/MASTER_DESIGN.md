@@ -16,36 +16,37 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 ## Established scope registry
 
 ### Necromancer and soul systems
-- Seven Necromancer ranks.
-- Eight soul lineages.
-- Eight mutation strains.
-- Four Soul Resonances.
+- Seven Necromancer ranks: Initiate, Acolyte, Adept, Reaper, Archon, Lich Candidate, Lich.
+- Eight Soul Lineages: Raw/Hollow, Beast/Feral, Warrior/Warbound, Arcane/Arcanist, Ancient/Elder, Sovereign/Sovereign, Void/Umbral, Refined/Transmuted.
+- Eight mutations: Gravefire, Feral Blood, Cryptsteel, Voidglass, Sovereign Heart, Wraithsong, Soulweft, Hollow Crown.
+- Four Soul Resonances: Feral, Bastion, Arcanist, Sovereign.
 
 ### Undead roster and progression
-- Original established roster: 24 archetypes (15 standard, 2 unique ritual summons, 3 boss-class, 4 hostile). Preserve the complete original roster; the first release targets 10 archetypes, with the exact ten-member selection still awaiting approval.
+- Original 24-archetype roster is preserved. Initial release target is 10; exact membership is not yet approved. See [Undead Roster](UNDEAD_ROSTER.md).
 - Persistent individual identity.
-- Five-rank primary evolution ladder: Standard → Advanced → Elite → Champion → Legendary.
-- Independent species Tier classification, separate from individual Evolution Rank.
+- Current approved five-rank Evolution sequence: Standard → Advanced → Elite → Champion → Legendary.
+- Fixed species Tier is separate from individual Evolution Rank. Bone Guard is confirmed as Tier I.
 - Two permanent Champion doctrine paths per species, selected by the player through a mandatory Grimoire decision before Champion evolution.
 - Two corresponding Legendary branches per species.
 - Up to two permanent inherited Soul Mutations per individual.
-- The original brief also records three evolution stages, three legacies, five instincts, four temperaments and twelve ascension doctrines. Their exact relationship to the newly specified five-rank evolution and Champion doctrine system must be reconciled in the relevant specifications before implementation; do not silently delete them.
+- Original additional progression systems remain preserved: Awakened/Ascendant/Exalted evolution stages; Reaver/Bastion/Soulweaver Legacies; five Instincts; four Legendary Temperaments; twelve Ascension Doctrines. Their integration with the new rank/doctrine architecture must be specified without deleting or conflating them.
 
 ### Legion command
-- War Table.
-- Four squads and generals.
-- Formations, doctrines, manoeuvres and orders.
-- Twenty permanent legion slots plus four temporary slots.
-- Hunting parties.
+- War Table; four squads and four generals.
+- Formations: Vanguard Wedge, Battle Line, Marching Column, Grave Circle.
+- Squad doctrines: Balanced Cohort, Ravaging Advance, Lasting Vigil, Relentless Pursuit.
+- Manoeuvres: Adaptive Formation, Grave Advance, Twin-Scythe Flank, Sepulchral Encirclement, Ordered Withdrawal.
+- Orders: Follow, Guard, Assault.
+- Twenty permanent legion slots plus four temporary slots; hunting parties.
 
 ### Magic and rituals
-- Nine spells.
-- Four independent ritual tiers.
+- Nine spells: Veil Lance, Grave Chains, Bone Aegis, Wraith Step, Raise the Fallen, Soul Rend, Soul Nova, Phylactery Ward, Soulstorm.
+- Four ritual tiers: Foundational Binding, Advanced Undead Forms, Champion Rites, Sovereign Rituals.
 
 ### World and structures
-- Five functional Graveworks.
+- Five functional Graveworks: Bone Shrine, Crypt Gate, Wraith Obelisk, Soul Well, Lich Sanctum.
 - Three-wave trials.
-- Three crypt architectural orders.
+- Three crypt architectural orders: Crown Ossuary, Veilbound Reliquary, Ashen Sepulchre.
 - Hostile encounters and exploration systems.
 
 ### Endgame
@@ -54,7 +55,7 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 - Phylactery.
 
 ### Interface
-- Nine Grimoire interface families.
+- Nine Grimoire interface families: The Grimoire, The Dossier, The War Table, The Soul Vault, The Ritual Chamber, The Arcanum, The Bone Forge, The Sepulchre, The Veil.
 - Mobile-friendly navigation and controls, including individual undead profiles and mandatory Champion path previews.
 
 ## Current approved creature decisions
@@ -65,10 +66,11 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 - Initial release roster target: 10. This does not delete the remaining original roster.
 
 ## Detail authority
-The user's original Gravebound Master Development Brief remains the source of truth for exact names, behaviours, costs, progression values, creature identities and detailed requirements, except where a later user-approved decision is recorded in [Design Decisions](DESIGN_DECISIONS.md) and its relevant system specification.
+The user's original Gravebound Master Development Brief remains the source of truth for exact mechanics, behaviours, costs, progression values, creature identities and detailed requirements, except where a later user-approved decision is recorded in [Design Decisions](DESIGN_DECISIONS.md) and its relevant system specification.
 
 ## Specification index
 Start with [Project Index](PROJECT_INDEX.md). Key specifications:
+- [Recovered Original Scope & Name Registry](ORIGINAL_SCOPE_REGISTRY.md)
 - [Design Decisions](DESIGN_DECISIONS.md)
 - [Undead Evolution](UNDEAD_EVOLUTION.md)
 - [Undead Tier Classification](UNDEAD_TIERS.md)
