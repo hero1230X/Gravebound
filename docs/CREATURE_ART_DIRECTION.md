@@ -83,3 +83,23 @@ Do not mass-produce the roster before one complete species establishes the appro
 Review each creature from front, side, back, three-quarter and gameplay-distance views, both static and animated. Check silhouette, anatomy, armour integration, texture readability, animation quality, visual identity, rank progression, mutation compatibility and mobile performance.
 
 A placeholder is a placeholder. Never describe one as final.
+
+## 10. Colour identity system — Abyssal Legion
+
+The accepted world direction is **Abyssal Legion**. It establishes a dark, cold, arcane visual language, but it does not prescribe one shared palette for every species.
+
+- Every undead species has its own independently designed body, armour, textile, material and equipment palette.
+- The eight Soul Lineages have distinct canonical magical signatures. These signatures belong to soul-facing visual effects (such as eyes, cores, runes, ability effects and particles), not to wholesale recolouring of the species.
+- Mutations form a separate visual layer. Do not conflate mutation appearance with species material identity or Soul Lineage hue.
+- Evolution and Champion doctrine must develop materials, silhouette and construction; avoid simple hue shifts or brightness-only upgrades.
+- Use both colour and effect shape/motion for lineage readability. Keep effects controlled and legible at gameplay distance.
+
+See [COLOUR_STANDARD.md](COLOUR_STANDARD.md) for exact lineage swatches, production rules and [SPECIES_PALETTES.md](SPECIES_PALETTES.md) for individual species palette status.
+
+## 11. Bone Guard palette and rejected draft history
+
+- Bone Guard is Tier I and is the first species palette being designed.
+- Its current Cold Ash / Obsidian Watch palette in [SPECIES_PALETTES.md](SPECIES_PALETTES.md) is a **draft for review**, not a final texture approval.
+- The prior generated Blockbench geometry drafts were rejected by the user. They are not accepted assets and must not be patched or used as the foundation of the new production model.
+- The next Bone Guard model must begin from a verified blank Bedrock geometry project. Do not ask the user to debug an unreviewed model or treat a file opening as visual acceptance.
+
