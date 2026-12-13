@@ -77,7 +77,8 @@ An aggressive frontline execution specialist that takes the fight directly to en
 
 - The uploaded antler-crowned warlord reference is the primary visual direction: primal, scarred, predatory and imposing, while remaining grounded in the Elite Grave Warden's antler-crown ancestry.
 - Preserve the recognizable antler motif as an evolved lineage marker, but redesign the crown organically for Champion scale and silhouette; do not copy the reference image literally.
-- Use a fully enclosed, elongated mask/helm with narrow visible eye apertures. The creature is fully armoured; do not expose the old skeleton face or reuse the Standard Bone Guard skull/neck/body.
+- **Animalistic face is mandatory:** the enclosed head must read unmistakably as an animal's predatory face, not a human helmet with a closed visor. The current exploration direction is a stag/cervid-predator hybrid: an elongated muzzle, distinct nasal bridge and nose, shaped brow, recessed narrow eye apertures, cheek/jaw structure and an integrated antler crown. The mask is the creature's evolved head identity, not a removable-looking helmet shell. Avoid a plain human greathelm, featureless faceplate, beak-only silhouette or exposed skeletal skull. Exact animal influence and final facial proportions remain subject to concept review.
+- Fully armoured; do not expose the old skeleton face or reuse the Standard Bone Guard skull/neck/body.
 - Build a distinct blank-sheet Champion anatomy and rig. It must not reuse the Grave Bastion body, armour layout, helmet, proportions or rig.
 - Shape the silhouette as a forward-driving primal brute: powerful torso, thick arms and legs, strong shoulders, predatory posture and deliberate asymmetry. It should feel scarred and battle-worn, not like a clean ceremonial knight.
 - Armour language: dark layered forged plates, overlapping segmented protection, ribbed/flexible neck protection, selective asymmetry and crafted wear. Armour must follow the new anatomy and preserve joint articulation.
@@ -117,6 +118,12 @@ An aggressive frontline execution specialist that takes the fight directly to en
 ### Legendary destination
 
 A separate Legendary execution branch will evolve from Dread Executioner. Its name, final silhouette, weapon evolution, abilities and magical escalation remain open.
+
+## Current concept-development milestone
+
+- Animalistic head clarification is now explicit and mandatory. The face must read as a bestial, antlered predator rather than a closed human helmet.
+- Initial visual exploration has begun around the antlered primal brute, enclosed animal muzzle, layered armour, torn cloth and paired long-shafted blades. Generated concept imagery is exploratory reference only; it is not a Minecraft model, final orthographic specification or approved texture.
+- No Dread Executioner geometry, rig, texture, animation or in-game integration is approved at this milestone. A low-quality internal blockout was not promoted as a deliverable or baseline.
 
 ## Required next design work for Dread Executioner
 
