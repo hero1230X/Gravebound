@@ -67,30 +67,37 @@ The Grave Bastion evolves into its own final defensive Legendary form. Its exact
 
 ## Path B — Dread Executioner
 
-**Status: In development. The following is the approved working direction for design exploration, not a final approved model or ability kit.**
+**Status: In development. The user-approved reference direction is recorded below; the final model, weapon design and ability kit are not yet approved.**
 
 ### Identity and role
 
-An aggressive frontline execution specialist. Unlike the Grave Bastion, it does not protect a formation by absorbing pressure; it breaks enemy lines, hunts dangerous targets and finishes weakened or heavily armoured foes. It should feel like a relentless, armoured executioner rather than a generic berserker.
+An aggressive frontline execution specialist that takes the fight directly to enemy lines, hunts dangerous targets and finishes weakened or heavily armoured foes. Its identity is a primal, scarred war-brute: savage and predatory, but still armoured, crafted and unmistakably evolved—not a generic berserker or a conventional knight.
 
 ### Distinct visual direction
 
-- A separate blank-sheet Champion creature design and rig; do not reuse the Grave Bastion body, armour layout, helmet, proportions or rig.
-- Fully evolved and visibly armoured. Do not return to an exposed skeleton body.
-- Its silhouette should be more forward-driving and predatory than the Grave Bastion: a strong executioner's posture, deliberate asymmetry and a distinctive head/shoulder profile.
-- Armour should communicate offensive purpose: reinforced striking-side protection, articulated movement zones, brutal but crafted plate shapes and clear negative spaces. It must not simply be the Bastion's armour recoloured.
-- Keep the Abyssal Legion dark-fantasy material quality, but give this branch its own material hierarchy and combat magic colour treatment. Do not reuse Warding Teal as a generic glow.
-- Avoid excessive spikes, random blades, oversized shoulder blocks or decoration that interferes with the silhouette and animation.
+- The uploaded antler-crowned warlord reference is the primary visual direction: primal, scarred, predatory and imposing, while remaining grounded in the Elite Grave Warden's antler-crown ancestry.
+- Preserve the recognizable antler motif as an evolved lineage marker, but redesign the crown organically for Champion scale and silhouette; do not copy the reference image literally.
+- Use a fully enclosed, elongated mask/helm with narrow visible eye apertures. The creature is fully armoured; do not expose the old skeleton face or reuse the Standard Bone Guard skull/neck/body.
+- Build a distinct blank-sheet Champion anatomy and rig. It must not reuse the Grave Bastion body, armour layout, helmet, proportions or rig.
+- Shape the silhouette as a forward-driving primal brute: powerful torso, thick arms and legs, strong shoulders, predatory posture and deliberate asymmetry. It should feel scarred and battle-worn, not like a clean ceremonial knight.
+- Armour language: dark layered forged plates, overlapping segmented protection, ribbed/flexible neck protection, selective asymmetry and crafted wear. Armour must follow the new anatomy and preserve joint articulation.
+- Include long, torn dark cloth or hide-like hanging elements to create a strong moving silhouette; keep them riggable and avoid excessive geometry.
+- The reference's red-orange ribbons are motion/energy cues only, not a locked palette. Dread Executioner must have its own combat magic colour identity, distinct from Grave Bastion's Warding Teal; exact colour remains open.
+- Keep the Abyssal Legion dark-fantasy material quality. Avoid excessive random spikes, decorative clutter, oversized block armour and any feature that weakens the primal silhouette or obstructs dual-weapon animation.
 
 ### Signature equipment direction
 
-**Executioner's Greatsword** (working equipment direction)
-- A large, heavy two-handed execution weapon with a broad, deliberate blade profile.
-- It must read as a greatsword, not a short saber, slab or oversized knife.
-- The blade, guard, grip and pommel must form a coherent weapon with believable balance and clear hand placement.
-- Its cutting edge and point must be visibly oriented forward relative to the verified creature axis.
-- Both hands must visibly grasp the handle at deliberate positions; the sword must remain clear of the body through wind-up, swing, impact and recovery.
-- Weapon scale and attack arc must feel powerful but remain practical for Bedrock animation and combat.
+**Paired long-shafted bladed polearms** (working direction; "war-glaives" is a provisional shorthand, not a locked weapon name)
+- Remove the shield entirely. Dread Executioner fights with one long bladed polearm in each hand.
+- The weapons should take their visual cue from the long, narrow, aggressive bladed weapon in the supplied reference: extended haft, distinct forged blade/head and a clear cutting/thrusting profile.
+- Both weapons must be substantial and long enough to create an imposing dual-wield silhouette, but their proportions and grip positions must still support believable one-handed control.
+- They must be a deliberate matched pair, not two unrelated weapons; controlled differences in detailing are acceptable if they reinforce the creature's asymmetry.
+- Each weapon needs a coherent head/blade, socket or collar, continuous haft and end-cap/pommel where appropriate. They must not read as sticks, short swords or rectangular slabs.
+- The left and right hands must visibly grip their own hafts at deliberate, balanced positions. Check front, back, side, top and three-quarter views.
+- Verify both weapon heads against the creature's actual forward axis. Neither may be reversed, hidden behind an arm, aimed unintentionally sideways or clipped through the body.
+- Design the dual-weapon attack arcs together: sweeping cross-cuts, alternating strikes, paired heavy impacts and a committed finisher are candidate motion language, subject to later animation and combat design.
+- Exact blade-head profile, weapon name, ornament and magical treatment remain open until a dedicated equipment study is reviewed.
+
 
 ### Combat direction
 
@@ -102,8 +109,8 @@ An aggressive frontline execution specialist. Unlike the Grave Bastion, it does 
 
 ### Animation and magical identity
 
-- Planned physicality: executioner's ready stance, deliberate two-handed wind-up, committed sweeping or descending strike, impact recoil, recovery, target finisher and heavy locomotion.
-- The sword must move with the arms, shoulders and torso as a connected two-handed weapon. It must not remain rigidly fixed in world space or clip through the creature.
+- Planned physicality: predatory ready stance, heavy but forward-driving locomotion, alternating and paired dual-polearm attacks, cross-cut or sweeping combinations, committed finisher, impact recoil and recovery.
+- Both weapons must move as physically held objects driven by the hands, shoulders and torso. Their attack arcs must be coordinated, remain clear of the body and avoid clipping or weapon interpenetration.
 - Planned effects: restrained weapon-edge energy, attack trail, armour-breaking impact burst and finisher effect. Exact colour, particles, emissive rendering and abilities remain open for design.
 - All visual effects must communicate combat timing and remain performant on Android.
 
@@ -113,8 +120,8 @@ A separate Legendary execution branch will evolve from Dread Executioner. Its na
 
 ## Required next design work for Dread Executioner
 
-1. Approve a distinct silhouette and anatomy direction before detailed modelling.
-2. Design and inspect the two-handed Executioner's Greatsword independently.
+1. Explore the antler-crowned primal brute silhouette and approve the key proportions/head shape before detailed modelling.
+2. Design and inspect the paired long-shafted bladed polearms independently, including both grips and attack clearance.
 3. Establish the branch-specific material and magic palette.
 4. Define Champion abilities, passive effects, targeting and combat trade-offs.
 5. Design its corresponding Legendary evolution.
