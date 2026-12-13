@@ -84,20 +84,19 @@ An aggressive frontline execution specialist that takes the fight directly to en
 - Armour language: dark layered forged plates, overlapping segmented protection, ribbed/flexible neck protection, selective asymmetry and crafted wear. Armour must follow the new anatomy and preserve joint articulation.
 - Include long, torn dark cloth or hide-like hanging elements to create a strong moving silhouette; keep them riggable and avoid excessive geometry.
 - The reference's red-orange ribbons are motion/energy cues only, not a locked palette. Dread Executioner must have its own combat magic colour identity, distinct from Grave Bastion's Warding Teal; exact colour remains open.
-- Keep the Abyssal Legion dark-fantasy material quality. Avoid excessive random spikes, decorative clutter, oversized block armour and any feature that weakens the primal silhouette or obstructs dual-weapon animation.
+- Keep the Abyssal Legion dark-fantasy material quality. Avoid excessive random spikes, decorative clutter, oversized block armour and any feature that weakens the primal silhouette or obstructs two-handed halberd handling and animation.
 
 ### Signature equipment direction
 
-**Paired long-shafted bladed polearms** (working direction; "war-glaives" is a provisional shorthand, not a locked weapon name)
-- Remove the shield entirely. Dread Executioner fights with one long bladed polearm in each hand.
-- The weapons should take their visual cue from the long, narrow, aggressive bladed weapon in the supplied reference: extended haft, distinct forged blade/head and a clear cutting/thrusting profile.
-- Both weapons must be substantial and long enough to create an imposing dual-wield silhouette, but their proportions and grip positions must still support believable one-handed control.
-- They must be a deliberate matched pair, not two unrelated weapons; controlled differences in detailing are acceptable if they reinforce the creature's asymmetry.
-- Each weapon needs a coherent head/blade, socket or collar, continuous haft and end-cap/pommel where appropriate. They must not read as sticks, short swords or rectangular slabs.
-- The left and right hands must visibly grip their own hafts at deliberate, balanced positions. Check front, back, side, top and three-quarter views.
-- Verify both weapon heads against the creature's actual forward axis. Neither may be reversed, hidden behind an arm, aimed unintentionally sideways or clipped through the body.
-- Design the dual-weapon attack arcs together: sweeping cross-cuts, alternating strikes, paired heavy impacts and a committed finisher are candidate motion language, subject to later animation and combat design.
-- Exact blade-head profile, weapon name, ornament and magical treatment remain open until a dedicated equipment study is reviewed.
+**Single two-handed execution halberd** — user-approved Champion weapon direction.
+- The shield is removed. Dread Executioner carries one imposing long-shafted halberd with both hands on the same continuous haft.
+- The weapon is held diagonally across the front of the torso in a deliberate forward-facing ready guard. Its head must remain clearly in front of the creature, not behind the body or hidden by an arm.
+- Both hands must visibly meet and wrap the same haft at separate, deliberate grip positions. The shaft must pass through both palms; grip sleeves/ferrules must not substitute for actual hand contact.
+- The head must read unmistakably as a halberd: a broad forged axe blade with a clear cutting edge, a top thrusting spike, a rear hook/spike, a substantial socket/collar and a mechanically continuous connection to the haft.
+- The haft must be long and substantial, with a lower butt cap and enough visible shaft beyond the lower hand. Do not shorten the weapon to simplify attachment.
+- The blade face and cutting edge must face the verified creature-forward direction. Inspect front, rear, both sides, top and three-quarter views; confirm the full weapon remains in front of the body and clear of the legs and antlers.
+- The weapon is a single rigid assembly. Its future attack animation must coordinate the weapon bone with both arm chains, shoulders and torso; it must not be driven by one hand while the other hand slips away.
+- Exact halberd ornament, magic treatment, weapon name and Legendary-scale evolution remain open for later review.
 
 
 ### Combat direction
@@ -110,8 +109,8 @@ An aggressive frontline execution specialist that takes the fight directly to en
 
 ### Animation and magical identity
 
-- Planned physicality: predatory ready stance, heavy but forward-driving locomotion, alternating and paired dual-polearm attacks, cross-cut or sweeping combinations, committed finisher, impact recoil and recovery.
-- Both weapons must move as physically held objects driven by the hands, shoulders and torso. Their attack arcs must be coordinated, remain clear of the body and avoid clipping or weapon interpenetration.
+- Planned physicality: predatory ready stance, heavy but forward-driving locomotion, two-handed halberd guard, committed overhead/diagonal cleaves, thrust or hook actions, a heavy finisher, impact recoil and recovery.
+- The single halberd must move as a physically held object driven by both hands, shoulders and torso. Both grips must remain attached throughout anticipation, acceleration, impact, follow-through and recovery.
 - Planned effects: restrained weapon-edge energy, attack trail, armour-breaking impact burst and finisher effect. Exact colour, particles, emissive rendering and abilities remain open for design.
 - All visual effects must communicate combat timing and remain performant on Android.
 
@@ -119,15 +118,15 @@ An aggressive frontline execution specialist that takes the fight directly to en
 
 **Champion form: Reference Image 1 (the user's uploaded antlered warlord image).**
 - Use the first uploaded reference as the primary visual basis for the Dread Executioner Champion: its antlered animal-headed silhouette, enclosed elongated beast face, primal armoured brute presence, layered dark armour and torn cloth.
-- This is a visual design assignment, not a literal copy. Apply the already-approved Dread Executioner equipment correction: remove the shield and give the Champion two long-shafted bladed weapons, one in each hand.
+- This is a visual design assignment, not a literal copy. Apply the latest user-approved Champion equipment direction: remove the shield and use one substantial two-handed halberd, held naturally in both hands and carried forward of the torso.
 - Retain the animalistic face requirement: the muzzle and facial anatomy must read as the creature's own predatory animal head, not a human closed helmet.
 - Keep the Champion somewhat less reinforced than its Legendary successor while still reading as a fully evolved, fully armoured Champion.
 
-**Legendary form: Reference Image 2 (the assistant-generated, more heavily reinforced antlered dual-polearm concept).**
+**Legendary form: Reference Image 2 (the assistant-generated, more heavily reinforced antlered concept).**
 - Use the second concept image as the primary visual direction for the Dread Executioner's Legendary evolution.
 - Its more heavily reinforced, imposing armour construction and heightened presence represent the next evolutionary stage beyond the Champion.
 - Preserve the same creature lineage and recognizable animal-head/antler identity, but visibly evolve the anatomy, armour massing, detailing and overall silhouette; it must not be a simple texture or armour overlay on the Champion.
-- Retain paired long-shafted bladed weapons as the branch's equipment identity, with Legendary-scale refinement and presence.
+- The image remains the assigned Legendary visual reference for its more heavily reinforced anatomy, armour massing and overall presence. Its paired weapons are visible in the reference, but the Legendary equipment evolution must be reconciled with the Champion's newly selected two-handed halberd; do not silently treat the old paired-polearm layout as locked.
 - The generated image is a visual reference, not an approved Minecraft geometry, texture or rig.
 
 **Evolution relationship:** Champion Reference 1 → Legendary Reference 2. Legendary is the more reinforced and advanced form. The two images are assigned to different ranks and must not be swapped.
@@ -139,13 +138,13 @@ The Dread Executioner Legendary evolves from the Champion design above, using Re
 ## Current concept-development milestone
 
 - Animalistic head clarification is now explicit and mandatory. The face must read as a bestial, antlered predator rather than a closed human helmet.
-- The user has now assigned Reference Image 1 (uploaded antlered warlord) to Champion and Reference Image 2 (assistant-generated, more heavily reinforced dual-polearm concept) to Legendary. These are separate rank targets, with Legendary visibly more reinforced. The first image's shield is not retained: the established Champion equipment decision remains two long-shafted bladed weapons, one in each hand.
+- The user assigned Reference Image 1 (uploaded antlered warlord) to Champion and Reference Image 2 (assistant-generated, more heavily reinforced antlered concept) to Legendary. These are separate rank targets, with Legendary visibly more reinforced. The first image's shield is not retained. The Champion's latest approved equipment direction is one two-handed halberd; the Legendary weapon evolution remains to be reconciled against its assigned reference.
 - No Dread Executioner geometry, rig, texture, animation or in-game integration is approved at this milestone. A low-quality internal blockout was not promoted as a deliverable or baseline.
 
 ## Required next design work for Dread Executioner
 
 1. Explore the antler-crowned primal brute silhouette and approve the key proportions/head shape before detailed modelling.
-2. Design and inspect the paired long-shafted bladed polearms independently, including both grips and attack clearance.
+2. Design and inspect the single two-handed halberd independently, including its axe blade, forward orientation, both grips and attack clearance.
 3. Establish the branch-specific material and magic palette.
 4. Define Champion abilities, passive effects, targeting and combat trade-offs.
 5. Design its corresponding Legendary evolution.

@@ -13,7 +13,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 ## System specifications
 - [Undead Evolution](UNDEAD_EVOLUTION.md) — ranks, Champion path selection, Legendary branches, mutations and individuality.
 - [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) — approved Grave Bastion design direction and Dread Executioner development brief.
-- [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — independent anatomy, animal head, paired polearm, material, magic, animation and acceptance requirements.
+- [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — independent anatomy, animal head, two-handed halberd, material, magic, animation and acceptance requirements.
 - [Undead Tier Classification](UNDEAD_TIERS.md) — independent species tiers, starting stats and natural potential.
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
 - [High-Fantasy Visual Quality Standard](HIGH_FANTASY_VISUAL_QUALITY_STANDARD.md) — mandatory premium dark-fantasy visual ambition, blank-sheet evolved forms, independent equipment design, magic, animation and acceptance criteria.
@@ -37,4 +37,4 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - At the start of a new session, read this index and the linked authoritative documents instead of relying on chat history.
 
 
-- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced dual-polearm concept = Legendary. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Undead Evolution](UNDEAD_EVOLUTION.md).
+- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced antlered concept = Legendary visual reference (Legendary weapon evolution remains to be reconciled). Champion's user-approved weapon direction is one two-handed halberd; Concept 29 is an unapproved Blockbench review candidate, not an accepted asset. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md).
