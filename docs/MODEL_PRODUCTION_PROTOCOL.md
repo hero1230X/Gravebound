@@ -168,11 +168,11 @@ This section is mandatory for every held weapon, especially long weapons, polear
 
 1. Design and inspect the weapon independently before attaching it to a creature.
 2. Establish a single weapon assembly root with a meaningful pivot. All rigid components must preserve their relative transforms when the root moves or rotates.
-3. Prefer building the weapon's rest-pose geometry directly in its intended orientation with no per-cube rotations. If component rotations are necessary, use explicit child bones under the weapon root or prove that every component transform produces one rigid assembly.
-4. **Do not put a collection of independently rotated cubes under one named bone and call it a rigid weapon.** A shared parent name does not neutralize different cube pivots or rotations.
-5. For a rigid weapon built from cube geometry, use one shared, verified assembly pivot for all rotated components. If using child component bones, record each pivot/rotation and validate the complete parent-child transform chain.
+3. Establish one weapon assembly root with a meaningful pivot. All rigid components must be descendants of this root so root motion/rotation moves the complete weapon together.
+4. Individual cubes may use their own centre as a cube-rotation pivot; they do **not** all need the same cube pivot. The requirement is that each component's rest-pose transform is deliberate and that all pieces remain positioned correctly relative to the shared weapon root.
+5. Do not use arbitrary off-centre cube pivots to compensate for detached or badly positioned geometry. If a component needs independent articulation, give it an explicit child bone under the weapon root and validate the complete transform chain. Do not confuse a shared parent bone with automatic correction of each cube's rest-pose coordinates.
 6. Do not rely on AABB overlap alone to prove that the blade, socket, haft, ferrules, hook, spike or butt cap connect. Inspect actual solid geometry and all joins in close-up views.
-7. A weapon head must read immediately as its intended weapon type at gameplay distance. Reject clusters of rectangular blocks that do not form a clear blade profile, socket, spike and hook.
+7. A weapon head must read immediately as its intended weapon type at gameplay distance. Reject clusters of rectangular blocks that do not form a clear blade profile, socket, spike and poll/hook.
 8. Preserve deliberate weapon proportions: blade/head size, haft thickness, total length, grip spacing and counterweight must work as one coherent design. Do not shorten or thin a weapon merely to make attachment easier.
 
 ### Two-handed grip construction
@@ -202,3 +202,16 @@ For any branch whose approved design requires a blank-sheet evolved form, a reje
 ### Failure recurrence rule
 
 When the user reports the same defect class more than once, stop the current construction method. Reopen the exact delivered file, compare it with the exact user screenshot, identify the transform/geometry/process cause, record it in the failure analysis and update this protocol before making another candidate. Do not make another speculative offset revision.
+
+
+## 14. User-directed scope preservation — weapon-only repairs
+
+This rule applies whenever the user says they like an existing creature/model and asks to fix or replace one item of equipment.
+
+1. Treat the existing creature as a frozen visual baseline. Do not restart, redesign, regenerate, proportionally adjust or cosmetically revise its body, head, armour, cloth, arms, hands, legs, rig or texture unless the user explicitly asks for those changes or a specific body change is unavoidable and separately authorized.
+2. Make a source copy and compare the output against it. For a weapon-only revision, the only permitted changes are the weapon geometry/bones, weapon-specific locators/attachments, necessary weapon identifier metadata and documented package files. Do not modify the hands or arm pose merely to make a weapon easier to fit.
+3. Fit the weapon to the existing anatomy. Start from the actual hand/palm positions and surfaces. The shaft must pass through both actual palm volumes; a locator centreline or finger-ornament intersection by itself does not establish a two-handed grip.
+4. A small weapon-only depth/position correction is permitted when necessary to seat it in the original hands, but it must be measured against the unchanged palm blocks and must not cause the weapon to disappear into the torso or pass behind the body.
+5. When the user has explicitly preserved a design, do not invoke the general blank-sheet Champion/Legendary rule as permission to rebuild that design. Blank-sheet design applies when creating a new evolved body; it does not override a current, explicit instruction to keep a liked body and repair equipment only.
+6. Record exactly which bones/cubes changed and compare all unrelated geometry against the immutable source. If any unrelated body geometry differs, reject the candidate and rebuild from the frozen source.
+7. The custom preview must include the entire retained creature, the isolated weapon, and readable close-ups of both grip positions. Still label it diagnostic until the exact candidate is opened in Blockbench.
