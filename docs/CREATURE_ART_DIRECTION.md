@@ -106,7 +106,7 @@ The Dread Executioner is the next Champion branch in development. It must be a v
 
 The user supplied an antler-crowned, fully armoured warlord as the reference for the Bone Guard's offensive Champion branch. Preserve its primal, scarred, predatory presence and visual ancestry from the Elite Grave Warden's antler motif, but design a new Champion creature from a blank foundation. The intended silhouette is a forward-driving brute with an enclosed elongated mask/helm, narrow eye apertures, layered dark armour, ribbed neck protection, deliberate asymmetry and long torn dark cloth elements.
 
-The shield is removed. The current working equipment direction is two matched long-shafted bladed polearms, one in each hand. Their exact blade/head shape and final weapon name remain open pending independent equipment studies. Do not default back to a greatsword or add a shield without a new user decision.
+The shield is removed. The Champion's current user-approved equipment direction is one substantial two-handed halberd, held with both hands on the same continuous haft and carried forward of the torso. Its final head profile and detailed construction must be developed independently and approved before integration. Do not revert to paired polearms, a greatsword or a shield without a new user decision.
 
 The reference's red-orange energy is a visual cue only; the branch's final magic colour is not yet approved. Its magic identity must remain distinct from the Grave Bastion's Warding Teal. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
 
@@ -118,9 +118,14 @@ The Dread Executioner's enclosed face must resemble an animal rather than a conv
 
 ## 14. Dread Executioner rank-specific visual references
 
-The user has assigned the first uploaded antlered warlord image to Dread Executioner Champion and the second assistant-generated, more heavily reinforced antlered dual-polearm image to Dread Executioner Legendary. Champion should retain the first image's primal animal-headed silhouette, antlers, layered armour and torn cloth. Legendary should be visibly more reinforced and advanced while retaining the same creature lineage. The shield visible in the first reference is explicitly not part of the accepted equipment direction: both ranks retain the branch's paired long-shafted bladed weapons, one in each hand. Do not swap the two image-to-rank assignments. They remain concept references, not final geometry or textures.
+The user has assigned the first uploaded antlered warlord image to Dread Executioner Champion and the second assistant-generated, more heavily reinforced antlered concept image to Dread Executioner Legendary. Champion should retain the first image's primal animal-headed silhouette, antlers, layered armour and torn cloth. Legendary should be visibly more reinforced and advanced while retaining the same creature lineage. The Champion has one two-handed halberd as its current approved equipment direction; the old paired-weapon arrangements in the reference/concept images do not override this decision. Legendary equipment evolution remains to be reconciled later. Do not swap the two image-to-rank assignments. They remain concept references, not final geometry or textures.
 
 
 ## 15. Dread Executioner Champion production requirements
 
-The Dread Executioner Champion's detailed blank-sheet anatomy, animal-head construction, paired polearm requirements, working material exploration, magic locators, animation plan and acceptance gates are recorded in [Dread Executioner — Champion Production Brief](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md). Initial geometry blockouts that fail the visual bar are rejected and must not become baselines.
+The Dread Executioner Champion's detailed blank-sheet anatomy, animal-head construction, two-handed halberd requirements, working material exploration, magic locators, animation plan and acceptance gates are recorded in [Dread Executioner — Champion Production Brief](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md). Initial geometry blockouts that fail the visual bar are rejected and must not become baselines.
+
+
+## 16. Dread Executioner Concept 29 failure and restart rule
+
+Concept 29 is rejected and retained only as forensic history. Its body reused a rejected skeletal blockout despite the blank-sheet Champion requirement; its halberd used 30 cubes with 29 distinct pivots and six rotations, and its palm/haft depth did not create a convincing two-hand grip. It must not be used as a model baseline. The next Dread Executioner Champion must restart with new anatomy and rig, while the halberd is designed and reviewed independently before the creature's hands are fitted around it. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md) and [Model Production Protocol](MODEL_PRODUCTION_PROTOCOL.md).
