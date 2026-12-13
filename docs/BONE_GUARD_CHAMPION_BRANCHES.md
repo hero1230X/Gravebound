@@ -151,3 +151,8 @@ The Dread Executioner Legendary evolves from the Champion design above, using Re
 5. Design its corresponding Legendary evolution.
 6. Only then build the model, rig, texture and animation set under the production protocol.
 
+
+
+## Dread Executioner Champion production status
+
+The active model-production requirements and current status are maintained in [Dread Executioner — Champion Production Brief](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md). The first user reference remains the Champion target; the second, more heavily reinforced concept remains the Legendary target. No rejected geometry blockout is an approved baseline.
