@@ -26,7 +26,7 @@ A comprehensive dark-fantasy necromancy RPG add-on for Minecraft Bedrock Edition
 - Persistent individual identity.
 - Current approved five-rank Evolution sequence: Standard → Advanced → Elite → Champion → Legendary.
 - Fixed species Tier is separate from individual Evolution Rank. Bone Guard is confirmed as Tier I.
-- Two permanent Champion doctrine paths per species, selected by the player through a mandatory Grimoire decision before Champion evolution.
+- Two permanent Champion doctrine paths per species, selected by the player through a mandatory Grimoire decision before Champion evolution. The Bone Guard pair is Grave Bastion (approved visual design direction) and Dread Executioner (in development).
 - Two corresponding Legendary branches per species.
 - Up to two permanent inherited Soul Mutations per individual.
 - Original additional progression systems remain preserved: Awakened/Ascendant/Exalted evolution stages; Reaver/Bastion/Soulweaver Legacies; five Instincts; four Legendary Temperaments; twelve Ascension Doctrines. Their integration with the new rank/doctrine architecture must be specified without deleting or conflating them.
