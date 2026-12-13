@@ -115,14 +115,31 @@ An aggressive frontline execution specialist that takes the fight directly to en
 - Planned effects: restrained weapon-edge energy, attack trail, armour-breaking impact burst and finisher effect. Exact colour, particles, emissive rendering and abilities remain open for design.
 - All visual effects must communicate combat timing and remain performant on Android.
 
+### Champion visual reference assignment — user-approved
+
+**Champion form: Reference Image 1 (the user's uploaded antlered warlord image).**
+- Use the first uploaded reference as the primary visual basis for the Dread Executioner Champion: its antlered animal-headed silhouette, enclosed elongated beast face, primal armoured brute presence, layered dark armour and torn cloth.
+- This is a visual design assignment, not a literal copy. Apply the already-approved Dread Executioner equipment correction: remove the shield and give the Champion two long-shafted bladed weapons, one in each hand.
+- Retain the animalistic face requirement: the muzzle and facial anatomy must read as the creature's own predatory animal head, not a human closed helmet.
+- Keep the Champion somewhat less reinforced than its Legendary successor while still reading as a fully evolved, fully armoured Champion.
+
+**Legendary form: Reference Image 2 (the assistant-generated, more heavily reinforced antlered dual-polearm concept).**
+- Use the second concept image as the primary visual direction for the Dread Executioner's Legendary evolution.
+- Its more heavily reinforced, imposing armour construction and heightened presence represent the next evolutionary stage beyond the Champion.
+- Preserve the same creature lineage and recognizable animal-head/antler identity, but visibly evolve the anatomy, armour massing, detailing and overall silhouette; it must not be a simple texture or armour overlay on the Champion.
+- Retain paired long-shafted bladed weapons as the branch's equipment identity, with Legendary-scale refinement and presence.
+- The generated image is a visual reference, not an approved Minecraft geometry, texture or rig.
+
+**Evolution relationship:** Champion Reference 1 → Legendary Reference 2. Legendary is the more reinforced and advanced form. The two images are assigned to different ranks and must not be swapped.
+
 ### Legendary destination
 
-A separate Legendary execution branch will evolve from Dread Executioner. Its name, final silhouette, weapon evolution, abilities and magical escalation remain open.
+The Dread Executioner Legendary evolves from the Champion design above, using Reference Image 2 as its visual target. Exact Legendary name, final anatomy, weapon refinements, abilities and magical escalation remain to be designed.
 
 ## Current concept-development milestone
 
 - Animalistic head clarification is now explicit and mandatory. The face must read as a bestial, antlered predator rather than a closed human helmet.
-- Initial visual exploration has begun around the antlered primal brute, enclosed animal muzzle, layered armour, torn cloth and paired long-shafted blades. Generated concept imagery is exploratory reference only; it is not a Minecraft model, final orthographic specification or approved texture.
+- The user has now assigned Reference Image 1 (uploaded antlered warlord) to Champion and Reference Image 2 (assistant-generated, more heavily reinforced dual-polearm concept) to Legendary. These are separate rank targets, with Legendary visibly more reinforced. The first image's shield is not retained: the established Champion equipment decision remains two long-shafted bladed weapons, one in each hand.
 - No Dread Executioner geometry, rig, texture, animation or in-game integration is approved at this milestone. A low-quality internal blockout was not promoted as a deliverable or baseline.
 
 ## Required next design work for Dread Executioner
