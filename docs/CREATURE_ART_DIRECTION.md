@@ -109,3 +109,8 @@ The user supplied an antler-crowned, fully armoured warlord as the reference for
 The shield is removed. The current working equipment direction is two matched long-shafted bladed polearms, one in each hand. Their exact blade/head shape and final weapon name remain open pending independent equipment studies. Do not default back to a greatsword or add a shield without a new user decision.
 
 The reference's red-orange energy is a visual cue only; the branch's final magic colour is not yet approved. Its magic identity must remain distinct from the Grave Bastion's Warding Teal. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
+
+
+## 13. Dread Executioner — animalistic enclosed head requirement
+
+The Dread Executioner's enclosed face must resemble an animal rather than a conventional closed helmet. Current exploration uses a stag/cervid-predator facial language: elongated muzzle, defined nasal bridge/nose, shaped brow, recessed narrow eye apertures, cheek/jaw structure and antlers integrated with the head silhouette. It must read as the creature's evolved animal head, not a human knight's visor or a faceplate. Do not expose the Standard Bone Guard skull. Exact animal influence and final facial proportions remain subject to visual review. This is a design requirement, not approval of any generated concept image or model asset.
