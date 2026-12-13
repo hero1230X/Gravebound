@@ -34,3 +34,6 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - Update the roadmap only when implementation status actually changes.
 - Never claim a feature is implemented because its design document exists.
 - At the start of a new session, read this index and the linked authoritative documents instead of relying on chat history.
+
+
+- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced dual-polearm concept = Legendary. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Undead Evolution](UNDEAD_EVOLUTION.md).
