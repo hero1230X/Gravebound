@@ -1,6 +1,6 @@
 # Dread Executioner — Champion Production Brief
 
-**Status:** Active development. Concepts 25–29 are rejected, preserved forensic candidates and must not be used as body/rig baselines. The next Champion model must restart from a blank anatomy and rig foundation. The first user-uploaded antlered warlord image remains the Champion reference. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
+**Status:** Active development. The user explicitly likes the existing Concept 29 creature design and has directed that the body remain unchanged while the halberd alone is corrected. Concept 31 is the current unapproved weapon-only candidate, built from the retained Concept 29/30 creature geometry. Do not restart or redesign the body for this task. The first user-uploaded antlered warlord image remains the Champion reference. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
 **Species:** Bone Guard, Tier I.
 **Evolution rank:** Champion.
 **Branch:** Dread Executioner.
@@ -109,41 +109,31 @@ These are design and rig requirements. No animation or runtime effect is claimed
 ## 7. Production and acceptance gates
 
 1. Lock silhouette and animal-head proportions against the first user reference.
-2. Build the independent body and rig from a blank foundation.
-3. Model the halberd independently and prove its head construction, forward orientation and two-hand grip before assembly.
-4. Integrate armour and cloth with the new anatomy.
-5. Create and inspect the actual texture atlas and UVs.
-6. Add locators and implement the animation/effect set.
-7. Validate JSON, bone hierarchy, pivots, cube dimensions, UV bounds and attachment transforms.
-8. Render the exact candidate from front, back, both sides, top and three-quarter views.
-9. Open the exact candidate in Blockbench and record import warnings.
-10. Test in Minecraft Bedrock on Android; record rendering, animation and performance status.
-11. User approves the actual candidate before it becomes an approved asset.
+2. Preserve the user's preferred existing Champion body, head, antlers, armour, cloth, arm pose and rig exactly while the current task is weapon-only.
+3. Correct the halberd on that unchanged body: retain both existing hand positions, fit the shaft through their actual palm depth, and replace only weapon geometry/weapon locators as needed.
+4. Validate the actual palm contact, head-to-socket-to-haft continuity, forward placement, full weapon proportions and ground clearance.
+5. Render the exact candidate from front, rear, both sides, top, three-quarter and two-hand grip close-ups.
+6. Open the exact candidate in Blockbench and record import warnings; compare the actual editor view against the custom diagnostic preview.
+7. Test in Minecraft Bedrock on Android; record rendering, animation and performance status.
+8. User approves the actual candidate before it becomes an approved asset.
+
+The blank-sheet Champion anatomy rule remains the design standard for a newly designed Champion form. It does not authorize replacing a body the user has explicitly said they like when the current request is to repair equipment only.
 
 A custom preview is not a Blockbench import. A Blockbench import is not a Minecraft runtime test. Structural validity is not visual acceptance.
 
 ## 8. Current development record
 
-- **Concept 29 — Two-Handed Halberd is REJECTED.** It is retained unchanged for forensic reference only and must not be used as a construction baseline. It inherited the narrow skeletal body/rig from Concept 28, contrary to the blank-sheet Champion requirement.
-- Exact geometry facts: 34 bones, 440 cubes. The weapon bone contains 30 cubes but those cubes use 29 distinct pivots and 6 distinct rotations. This is not a rigid assembly. The weapon head reads as a block cluster, the shaft is visually weak, the two-hand grip is not legible, and the weapon/body silhouette is awkward in the user's Blockbench screenshot.
-- Hand pivots are `[-1.95, 12.9, -3.72]` and `[1.85, 19.2, -3.72]`; the grip locator is incorrectly displaced to Z=-5.25. The main palm geometry sits behind the haft, so shaft overlap with a few finger/ornament cubes was falsely treated as a successful grip. Bounding-box overlap did not prove anatomical contact.
-- Exact candidate hashes: geometry `b145cf4cbd67848523e10e70f0dc93822c2efc696898f76c9b41b2daed32570c`; texture `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`; ZIP `2d83ad00bfbbe7da5e054a90dd0302fe365ef7a367d9f4c2e0bf719332a95a8d`.
-- The previous structural checks passed only limited file/hierarchy/UV/coordinate conditions. They did not establish weapon rigidity, a real two-hand grip, readable weapon silhouette, or Champion anatomy. The custom previews visibly exposed defects that should have blocked handoff. See the dedicated [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
-- **Next action:** restart the Dread Executioner Champion from a blank anatomy and rig foundation; independently design and review the halberd before fitting the hands to it. Do not make another offset-only revision of Concept 29.
+- The first user-uploaded antlered warlord image remains the Champion reference; the second, more heavily reinforced concept remains the Legendary reference.
+- Concepts 25–28 are preserved as historical, unaccepted candidates. Their earlier weapon failures remain useful forensic history; none is an approved final model.
+- **Concept 29 — Two-Handed Halberd** was imported by the user into Blockbench and rejected because the head read as a block cluster, the weapon sat awkwardly through the body, and the two-handed grip was not convincing. The initial failure report incorrectly recommended rebuilding the creature body.
+- **Superseding user clarification:** the user explicitly said they like the existing creature design and instructed: "no need to build model from scratch, I like this design, just fix the weapon." This is the authoritative scope for the current work. Preserve the Concept 29 creature/body design. Do not rebuild or alter the body, head, antlers, armour, cloth, shoulders, arms, hands, legs or rig while correcting the weapon. The user's request does not approve Concept 29's weapon.
+- **Concept 30** was a weapon-only correction study based on the exact Concept 29 body. It retained all creature anatomy but still required further weapon refinement.
+- **Concept 31 — WeaponOnly** is the current unapproved review candidate. It is based on the exact Concept 30/Concept 29 geometry and changes only the halberd cube assembly, halberd/weapon locator depth and geometry identifier. All non-weapon bones and cubes are structurally identical to the source.
+- Concept 31 has 35 bones and 436 cubes, including 26 halberd cubes. It retains the 512×512 texture byte-for-byte. The halberd keeps its full-length continuous haft, existing left and right hand pivots, two grip zones, butt, and one single-sided axe blade with cutting edge, poll hook and top spike.
+- The shaft depth is moved +0.18 model units toward the existing palms. No body, arm or hand cube/pivot is changed. The original hand pivots remain left `[-1.95, 12.9, -3.72]` and right `[1.85, 19.2, -3.72]`. The shaft centreline passes through both grip centres; after the depth correction it overlaps both main palm blocks, rather than relying only on incidental finger/ornament intersections.
+- The socket, haft, blade core, swept wing/tip, cutting edge, poll and top spike have explicit oriented-box and depth-overlap checks. Ground clearance is positive. These are structural/transform diagnostics, not proof of Blockbench acceptance.
+- Exact Concept 31 custom previews were produced from the candidate JSON/texture: front, three-quarter, side depth, isolated weapon and grip/creature close-up. They are not Blockbench screenshots and do not prove the editor's renderer.
+- Concept 31 geometry SHA-256: `97bb40814027391fb553e52f6aaa877e1b1b705c58cde438d9660126b955f3e4`; texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`; package SHA-256: `4987a283f576a68099cc439eb662c443a5a13e07cfaf8e6a023b30265f646cbe`.
+- **Still unverified:** import and visual inspection of this exact Concept 31 file in Blockbench on Android; Minecraft Bedrock rendering; two-hand attack animation; particle effects; hitboxes; combat behaviour; and Android performance. No runtime animation or magic implementation is claimed complete.
+- Concept 31 is an unapproved candidate, not a finalized asset. Preserve Concept 29 and 30 unchanged for comparison. Further current-task corrections must remain weapon-only unless the user explicitly asks to change the creature body.
 
-- The first user reference is assigned to Champion; the second, more heavily reinforced concept is assigned to Legendary.
-- Earlier Concept 04–24 geometry blockouts were inspected and rejected as construction baselines; they remain unapproved.
-- **Concept 25** was the first hand-authored Champion candidate. The user imported it into Blockbench and reported that both weapons looked displaced and detached from their hands. It remains unchanged as a historical, failed candidate.
-- **Concept 26** was an intermediate weapon-rebuild study; it was not an accepted solution.
-- **Concept 27** was delivered as a weapon correction, but the user reported that it still had weapon parts displaced around the model, including near the ground. It is therefore a failed, unaccepted candidate and remains preserved unchanged.
-- The Concept 27 geometry inspection showed that the polearm cubes had no shared cube pivot. In Bedrock geometry, cube origins and pivots are model-space values, and a cube with a rotation but no explicit pivot rotates around its own centre. The head, socket, edge and shaft sections therefore did not share one rigid rotation centre. The lower/negative-side weapon also had its blade segments laid out with incorrect mirrored axial origins, so the socket/core overlap was not symmetrical. The previous conversational diagnosis that the cubes simply needed to be converted from world-space into local-space was incomplete and incorrect.
-- **Concept 28** was the final paired-polearm candidate and remains preserved unchanged as an unaccepted historical revision. Its body, head, antlers, armour, hands and cloth were reused by Concept 29; that reuse was a process error because the Champion requires blank-sheet anatomy. Do not use Concept 28 or any earlier Dread Executioner blockout as the next body/rig baseline.
-- Each Concept 28 polearm remains parented to its matching hand. Its 20 cubes all use the corresponding hand's model-space pivot as a shared cube pivot, and all components use the same -35 degree Z rotation. The haft, grip, ferrules, socket, blade shoulder, blade core, narrowing section, tip, bevels and reinforcing pieces therefore rotate as one rigid assembly around the palm.
-- The left blade components are now correctly mirrored into outward negative-Y intervals; the right blade components occupy outward positive-Y intervals. The left weapon is carried low/outward and the right weapon high/outward, with no shield or greatsword.
-- Both shaft centre lines pass through their hand pivots. The exact rotated model-space bounds show the lowest point of the left polearm at Y=4.721; the right polearm's lowest point is Y=13.294. The ground plane is Y=0, so neither weapon reaches or intersects the ground in the candidate's rest pose.
-- AABB overlap checks after applying the exact shared cube pivots confirm continuous intersection through shaft → socket → blade shoulder/core → narrowing section → terminal tip for each weapon, with positive overlap in all three axes. All 20 components of each weapon share one pivot and one rotation. Blade locators were updated to the transformed blade-tip positions.
-- Concept 28 diagnostic renders were produced from the exact JSON using a renderer that applies each cube's explicit pivot and rotation. Front, rear, profile, three-quarter and isolated-weapon views were visually inspected. These are exact-candidate transform diagnostics, not Blockbench or Minecraft renders.
-- Structural validation passed: JSON parse, 35 unique bones, all parent references resolve, positive finite cube sizes, per-face UV bounds within the 512×512 atlas, matching hand/polearm pivots, weapon cube shared pivots/rotations, blade locator placements, exact transformed ground clearance, overlap checks, texture decoding, and a regression comparison confirming all non-weapon creature bones/cubes are identical to Concept 27.
-- Concept 28 geometry: 35 bones, 450 cubes, 512×512 RGBA texture. Geometry SHA-256: `9d25444785afcb0ce7daa4fbcd1a42009b1e5e792124435d707ae7ae21908fc8`; texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`; package SHA-256: `36495e38793b40cde6a84ecb9b3874c45353085e3c282267379de71d15d26fc4`.
-- **Still unverified:** import and visual inspection of this exact Concept 28 file in Blockbench on Android; Minecraft Bedrock rendering; hand/weapon animation; particle effects; hitboxes; combat behaviour; and Android performance. No animation or runtime effect implementation is claimed complete.
-- Concept 28 is a review candidate, not an approved project asset. Preserve all earlier approved Standard, Advanced and Elite models. Do not promote Concept 28 until the user confirms the exact Blockbench result and subsequent required runtime checks are completed.

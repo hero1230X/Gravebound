@@ -123,3 +123,13 @@ The user explicitly assigned the first uploaded antlered warlord reference image
 - This supersedes the earlier paired-polearm direction for Champion only. Concepts 25–28 remain archived, unapproved candidates and are not overwritten.
 - The Legendary reference image assignment remains unchanged, but its weapon evolution is open for reconciliation with the Champion's new halberd identity. Do not assume the old paired-polearm arrangement is still locked for Legendary.
 - Concept 29 is a modelling candidate only. It is not user-approved, has not been imported into Blockbench on Android and has not been tested in Minecraft.
+
+
+## Dread Executioner current modelling scope clarification — 2026-12-13
+
+- The user explicitly stated that they like the existing Concept 29 creature design and instructed: **keep the design/body; fix the weapon only; do not rebuild from scratch.**
+- This instruction supersedes the earlier Concept 29 failure-analysis recommendation to restart the current Champion body. For this task, preserve the current preferred creature body, head, antlers, armour, cloth, arm pose, hands, legs and rig exactly.
+- The two-handed halberd remains the Champion's weapon direction. Concepts 29 and 30 remain historical, unaccepted candidates; Concept 31 is the current unapproved weapon-only candidate.
+- Future Concept 31 revisions may change the weapon assembly and weapon-specific locators/metadata only. Do not move or reshape hands/arms, and do not revise the creature body, unless the user explicitly changes the scope.
+- The broader blank-sheet rule for new evolved creature designs remains in force; it does not authorize replacing a body the user has explicitly chosen to retain during a weapon-only correction.
+- Concept 31 has not yet been imported/tested in Blockbench on the user's Android device or tested in Minecraft. It is not approved.
