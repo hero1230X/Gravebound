@@ -101,3 +101,11 @@ These original systems are preserved. Their precise relationship to the newly ap
 - The reference's red-orange energy is not yet an approved colour choice. Dread Executioner must have a distinct combat-magic identity separate from Grave Bastion's Warding Teal.
 - This is an approved reference direction for design exploration, not approval of a finished model, final weapon design, abilities, animation, Resource Pack integration or Minecraft runtime.
 - Detailed constraints are recorded in [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
+
+
+## Dread Executioner animal-mask clarification — 2026-12-13
+
+- The user explicitly clarified that the enclosed face must resemble an animal, not simply be a closed helmet. This is a mandatory identity requirement.
+- Current design exploration: a stag/cervid-predator head language with an elongated muzzle, distinct nasal bridge and nose, shaped brow, recessed narrow eye apertures, cheek/jaw anatomy and antlers integrated into the head silhouette. The exact animal influence and facial proportions remain open for concept review.
+- The face is the evolved creature's own animalistic head identity; it must not look like a human soldier wearing a sealed greathelm, a generic flat faceplate, a beak-only mask or an exposed skeleton skull.
+- This clarification does not approve a final model. The generated concept imagery is exploratory only; geometry, rig, texture, animation and Minecraft integration remain pending.
