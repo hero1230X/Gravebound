@@ -13,12 +13,12 @@ This repository is the durable source of truth for Gravebound. Use this index at
 ## System specifications
 - [Undead Evolution](UNDEAD_EVOLUTION.md) — ranks, Champion path selection, Legendary branches, mutations and individuality.
 - [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) — approved Grave Bastion design direction and Dread Executioner development brief.
-- [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — independent anatomy, animal head, two-handed halberd, material, magic, animation and acceptance requirements.
+- [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — retained Champion creature design, weapon-only halberd correction, materials, magic, animation and acceptance requirements.
 - [Undead Tier Classification](UNDEAD_TIERS.md) — independent species tiers, starting stats and natural potential.
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
 - [High-Fantasy Visual Quality Standard](HIGH_FANTASY_VISUAL_QUALITY_STANDARD.md) — mandatory premium dark-fantasy visual ambition, blank-sheet evolved forms, independent equipment design, magic, animation and acceptance criteria.
 - [3D Model Production & Validation Protocol](MODEL_PRODUCTION_PROTOCOL.md) — mandatory coordinate, rig, geometry, texture, preview, regression and acceptance workflow.
-- [Dread Executioner Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md) — exact geometry defects, root causes, rejection record and mandatory blank-sheet/halberd restart rules.
+- [Dread Executioner Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md) — exact weapon defects, root causes, preservation rule and weapon-only correction history.
 - [Undead Roster](UNDEAD_ROSTER.md) — all 24 original archetypes, initial-release scope and approved name changes.
 
 ## Source and build locations
@@ -38,4 +38,4 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - At the start of a new session, read this index and the linked authoritative documents instead of relying on chat history.
 
 
-- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced antlered concept = Legendary visual reference (Legendary weapon evolution remains to be reconciled). Champion's user-approved weapon direction is one two-handed halberd; Concept 29 is rejected and preserved for forensic reference only. The next Champion model must restart from blank anatomy and rig. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md).
+- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced antlered concept = Legendary visual reference. Champion's weapon direction is one two-handed halberd. The user explicitly likes the current Concept 29 creature design and instructed that only its weapon be fixed; do not restart or redesign the creature body for this task. Concept 31 is the current unapproved weapon-only candidate, based on the retained body. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md).
