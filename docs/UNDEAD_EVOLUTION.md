@@ -156,3 +156,12 @@ The selected Bone Guard Champion pair is Grave Bastion and Dread Executioner.
 
 See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) for the full branch brief and remaining design work.
 
+
+
+## Dread Executioner visual reference progression — user-approved assignment
+
+- **Champion:** use the user's first uploaded antlered warlord reference image as the primary visual basis. Preserve its animal-headed antlered brute identity, enclosed muzzle, layered dark armour and torn cloth. Apply the established equipment correction: no shield; two long-shafted bladed weapons, one in each hand.
+- **Legendary:** use the second assistant-generated, more heavily reinforced antlered dual-polearm concept image as the primary visual target. It represents the more advanced, more reinforced evolution beyond Champion.
+- The Legendary must retain recognizable Dread Executioner lineage while evolving anatomy, armour massing, silhouette and detailing. It is not merely Champion with extra armour pieces.
+- The two reference assignments are fixed: first image = Champion; second, more reinforced generated image = Legendary. Do not swap them.
+- Both images are concept references only; neither assignment constitutes approval of finished geometry, texture, rig, animation or Minecraft integration.
