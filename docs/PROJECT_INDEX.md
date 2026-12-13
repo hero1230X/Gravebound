@@ -37,4 +37,4 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - At the start of a new session, read this index and the linked authoritative documents instead of relying on chat history.
 
 
-- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced antlered concept = Legendary visual reference (Legendary weapon evolution remains to be reconciled). See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Undead Evolution](UNDEAD_EVOLUTION.md).
+- **Dread Executioner rank reference assignment:** first user-uploaded antlered warlord image = Champion; second assistant-generated, more reinforced antlered concept = Legendary visual reference (Legendary weapon evolution remains to be reconciled). Champion's user-approved weapon direction is one two-handed halberd; Concept 29 is an unapproved Blockbench review candidate, not an accepted asset. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) and [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md).
