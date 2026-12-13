@@ -1,6 +1,6 @@
 # Dread Executioner — Champion Production Brief
 
-**Status:** Active development brief. The user-approved primary reference remains the first uploaded antlered warlord image. This document does not approve any generated concept render or geometry candidate.
+**Status:** Active development. Concept 25 is the current hand-authored geometry candidate for Blockbench review; it is not user-approved. The first user-uploaded antlered warlord image remains the Champion reference.
 **Species:** Bone Guard, Tier I.
 **Evolution rank:** Champion.
 **Branch:** Dread Executioner.
@@ -123,7 +123,11 @@ A custom preview is not a Blockbench import. A Blockbench import is not a Minecr
 ## 8. Current development record
 
 - The first user reference is assigned to Champion; the second, more heavily reinforced concept is assigned to Legendary.
-- An assistant-generated visual exploration has been created to investigate the no-shield, paired-polearm arrangement. It is not a replacement for the user's reference and is not approved art.
-- Initial geometry blockouts were visually inspected and rejected internally because the anatomy remained too boxy, the animal face lacked sufficient sculptural clarity, and the polearm heads/grips did not yet read convincingly. These candidates are not baselines and are not deliverables.
-- No Dread Executioner Champion geometry, texture, rig, animation, Resource Pack integration or Minecraft runtime test is approved at this point.
-- Continue from a clean, independent anatomy design. Do not promote the rejected blockouts.
+- Earlier Concept 04–24 geometry blockouts were inspected and rejected as construction baselines; they remain unapproved and must not be substituted for this candidate.
+- **Concept 25 is the first hand-authored candidate prepared for Blockbench review.** It uses an independent animal-headed brute anatomy and rig, 35 bones, 465 cubes and a 512×512 authored material atlas. No Standard, Advanced, Elite or Grave Bastion body/rig is reused.
+- The candidate has a long animal muzzle with cheek and jaw structure, integrated branching antlers, layered dark armour, articulated limb/cloth bones and an asymmetric ready pose.
+- Equipment is a matched pair of long-shafted bladed polearms, one in each hand, with no shield. The left blade was raised clear of the ground; both weapon bones are parented to their matching hand bones. The grip areas have separate finger segments and thumb pieces.
+- Exact-candidate custom-renderer previews exist for hero, six views, complete equipment and grip close-ups. These are diagnostic previews, not Blockbench or Minecraft rendering.
+- Structural validation passed: JSON and metadata, unique bone names, parent references, finite positive cube dimensions, per-face UV bounds, hand/weapon hierarchy and grip pivots, exact rotated world-space bounds, texture decoding and package integrity. Geometry SHA-256: `7ee6f6116c5466e578ecebb5a9478305176e728b2b6eb35e869f2b83e9d50ca3`; texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`.
+- **Still unverified:** exact Blockbench import/warnings, Minecraft Bedrock render, animation, particle effects, hitboxes, combat behaviour and Android performance. No animation or runtime effect implementation is claimed complete.
+- The candidate is not yet user-approved or an accepted project asset. Preserve all earlier approved Standard, Advanced and Elite models; do not promote Concept 25 until the user reviews the exact file and the required editor/runtime gates are completed.
