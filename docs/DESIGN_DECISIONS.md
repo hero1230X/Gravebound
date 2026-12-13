@@ -79,3 +79,14 @@ These original systems are preserved. Their precise relationship to the newly ap
 - Magic and animation are required parts of the creature's identity. Models must plan effect locators and animation needs early; runtime particles, emissive rendering and animation implementation must be separately validated.
 - The Grave Bastion is the first proof case for this standard: a fully evolved defensive undead war-knight, not a skeleton in upgraded armour.
 
+
+
+## Bone Guard Champion branch decisions — latest update
+
+- The selected Champion branch pair is **Grave Bastion** (defensive) and **Dread Executioner** (offensive).
+- **Grave Bastion is approved at the visual design-direction level.** It is a fully evolved, fully enclosed defensive undead war-knight with only Warding Teal eyes visible; a large mobile Great Bulwark Shield held by a centrally placed rear grip; and a substantial one-handed Bastion Maul. Its material hierarchy is dark obsidian/cold gunmetal, restrained pale-bone ornament and antique-metal trim, deep-violet cloth, with Warding Teal reserved for defensive magic.
+- Grave Bastion's identity is a mobile frontline guardian using interception, warding, shield defence and heavy counterattacks—not an immobile wall. Heavy maul animation and visible defensive magical effects are required parts of its intended in-game presentation.
+- This approval is for the **design direction**, not technical acceptance of a particular geometry file. No Champion model has yet been accepted as an in-game asset, integrated into the Resource Pack or tested in Minecraft. The previously failed Champion candidates remain rejected and are not baselines.
+- **Dread Executioner is the next branch under design**, with an aggressive frontline execution-specialist identity and a two-handed Executioner's Greatsword as the working signature equipment direction. Its design and abilities are not yet approved.
+- Detailed branch status and constraints are recorded in [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
+

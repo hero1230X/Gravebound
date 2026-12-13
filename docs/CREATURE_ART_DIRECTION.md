@@ -92,3 +92,11 @@ The project-wide visual target is further defined in [High-Fantasy Visual Qualit
 It establishes premium dark-fantasy creature-design ambition translated into Bedrock; anatomy-first design; truly distinct evolved forms; independent, correctly fitted weapons and shields; coherent material hierarchies; integrated magical identities; and animation as required creature design work. JSON validity or a high cube count does not establish visual acceptance.
 
 Champion and Legendary forms must follow the blank-sheet rule in that standard: new anatomy and a new rig, with ancestry expressed through design identity rather than reuse of the Standard Bone Guard body or rig. The Grave Bastion is the first proof case.
+
+
+## 11. Bone Guard Champion branch proof case
+
+The Grave Bastion defensive Champion design direction is approved: a fully enclosed defensive undead war-knight with a Great Bulwark Shield, Bastion Maul, dark coherent armour materials, deep-violet cloth and Warding Teal defensive magic. It must animate with convincing weight; its hammer is a physically wielded weapon, not a rigid prop.
+
+The Dread Executioner is the next Champion branch in development. It must be a visually distinct offensive evolution, not a recolour or armour swap of the Grave Bastion. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
+
