@@ -100,3 +100,12 @@ The Grave Bastion defensive Champion design direction is approved: a fully enclo
 
 The Dread Executioner is the next Champion branch in development. It must be a visually distinct offensive evolution, not a recolour or armour swap of the Grave Bastion. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
 
+
+
+## 12. Dread Executioner reference direction
+
+The user supplied an antler-crowned, fully armoured warlord as the reference for the Bone Guard's offensive Champion branch. Preserve its primal, scarred, predatory presence and visual ancestry from the Elite Grave Warden's antler motif, but design a new Champion creature from a blank foundation. The intended silhouette is a forward-driving brute with an enclosed elongated mask/helm, narrow eye apertures, layered dark armour, ribbed neck protection, deliberate asymmetry and long torn dark cloth elements.
+
+The shield is removed. The current working equipment direction is two matched long-shafted bladed polearms, one in each hand. Their exact blade/head shape and final weapon name remain open pending independent equipment studies. Do not default back to a greatsword or add a shield without a new user decision.
+
+The reference's red-orange energy is a visual cue only; the branch's final magic colour is not yet approved. Its magic identity must remain distinct from the Grave Bastion's Warding Teal. See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
