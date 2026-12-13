@@ -155,3 +155,10 @@ The Dread Executioner Legendary evolves from the Champion design above, using Re
 ## Dread Executioner Champion production status
 
 The active model-production requirements and current status are maintained in [Dread Executioner — Champion Production Brief](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md). The first user reference remains the Champion target; the second, more heavily reinforced concept remains the Legendary target. No rejected geometry blockout is an approved baseline.
+
+
+## Dread Executioner Concept 29 rejection — 2026-12-13
+
+The user's Blockbench inspection rejected Concept 29. Its weapon head reads as an oversized block cluster, the haft is too thin, the weapon crosses the body awkwardly, and the two hands do not visibly grip one continuous shaft. Geometry inspection found 29 distinct cube pivots and six rotations across the 30 weapon cubes; the main palms sit behind the haft, so earlier bounding-box checks falsely counted a grip. The body also reused a narrow skeletal blockout, violating the blank-sheet Champion requirement.
+
+Concept 29 and Concepts 25–28 are preserved unchanged as rejected forensic candidates, not usable baselines. The Champion's one two-handed halberd direction remains the approved equipment decision. Restart the creature anatomy/rig from a blank foundation and build/review the halberd independently before fitting both hands around it. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).

@@ -158,3 +158,47 @@ Permanent lessons:
 - The exact final file—not the intention, script, or a similar preview—is the object that must pass review.
 
 This protocol applies to every Gravebound model, from the next Bone Guard revision to all future undead, bosses, mounts, props and equipment.
+
+
+## 13. Rigid held-weapon assembly and two-hand grip gate
+
+This section is mandatory for every held weapon, especially long weapons, polearms, staves, mauls and two-handed equipment.
+
+### Rigid assembly construction
+
+1. Design and inspect the weapon independently before attaching it to a creature.
+2. Establish a single weapon assembly root with a meaningful pivot. All rigid components must preserve their relative transforms when the root moves or rotates.
+3. Prefer building the weapon's rest-pose geometry directly in its intended orientation with no per-cube rotations. If component rotations are necessary, use explicit child bones under the weapon root or prove that every component transform produces one rigid assembly.
+4. **Do not put a collection of independently rotated cubes under one named bone and call it a rigid weapon.** A shared parent name does not neutralize different cube pivots or rotations.
+5. For a rigid weapon built from cube geometry, use one shared, verified assembly pivot for all rotated components. If using child component bones, record each pivot/rotation and validate the complete parent-child transform chain.
+6. Do not rely on AABB overlap alone to prove that the blade, socket, haft, ferrules, hook, spike or butt cap connect. Inspect actual solid geometry and all joins in close-up views.
+7. A weapon head must read immediately as its intended weapon type at gameplay distance. Reject clusters of rectangular blocks that do not form a clear blade profile, socket, spike and hook.
+8. Preserve deliberate weapon proportions: blade/head size, haft thickness, total length, grip spacing and counterweight must work as one coherent design. Do not shorten or thin a weapon merely to make attachment easier.
+
+### Two-handed grip construction
+
+1. Design the two grip zones on the weapon first; then place the creature's hands around those zones.
+2. The shaft centreline must pass through the centre of both palm grips, not merely touch wrist armour, finger ornaments or the outer edge of a hand bounding box.
+3. Both hands must visibly close around the same continuous haft. Where the hand geometry allows it, show palm contact, curled fingers and opposing thumb contact.
+4. A grip locator must be at the actual grip centre and depth. A locator offset from the palm is not a valid grip reference.
+5. Validate the grip using transformed mesh surfaces and close-up views from front, rear, left, right and top. Numeric pivot distance and bounding-box intersection are supporting diagnostics only.
+6. Inspect the complete weapon-and-hands silhouette at gameplay distance. The viewer must immediately understand that the creature is holding one weapon with both hands.
+7. During animation, animate the weapon root and both arm/hand chains as a coordinated rig. Check the entire attack arc, anticipation, impact, follow-through and recovery; never validate only the rest pose.
+
+### Mandatory visual rejection conditions
+
+Reject the candidate immediately if:
+- the weapon head appears detached, floating, overgrown or as an unreadable block cluster;
+- the haft reads as a thin stick or does not visibly connect to the head socket;
+- either hand does not visibly grip the same shaft;
+- the shaft crosses the body awkwardly, points into the floor, or obscures the creature's intended silhouette;
+- the weapon is only correct in one camera view;
+- the exact Blockbench import contradicts the custom preview.
+
+### Blank-sheet Champion and Legendary body rule
+
+For any branch whose approved design requires a blank-sheet evolved form, a rejected skeleton-derived blockout must never become the next model's construction baseline. Build new anatomy and a new rig. Preserve ancestry through silhouette motifs, species features, material language and lore—not by carrying forward the rejected body's narrow proportions, exposed skeletal anatomy or old bone hierarchy.
+
+### Failure recurrence rule
+
+When the user reports the same defect class more than once, stop the current construction method. Reopen the exact delivered file, compare it with the exact user screenshot, identify the transform/geometry/process cause, record it in the failure analysis and update this protocol before making another candidate. Do not make another speculative offset revision.

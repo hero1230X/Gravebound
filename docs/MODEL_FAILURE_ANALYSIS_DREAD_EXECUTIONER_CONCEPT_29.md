@@ -1,0 +1,117 @@
+# Dread Executioner Champion — Concept 29 Failure Analysis
+
+**Date:** 2026-12-13  
+**Status:** Concept 29 rejected; retained unchanged for forensic reference only.  
+**User evidence:** Blockbench Android screenshot supplied 2026-12-13, showing the exact imported Concept 29 model.  
+**Candidate:** `Gravebound_Dread_Executioner_Champion_HandAuthored_Concept_29_TwoHanded_Halberd.geo.json`  
+**Geometry SHA-256:** `b145cf4cbd67848523e10e70f0dc93822c2efc696898f76c9b41b2daed32570c`  
+**Texture SHA-256:** `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`  
+**Package SHA-256:** `2d83ad00bfbbe7da5e054a90dd0302fe365ef7a367d9f4c2e0bf719332a95a8d`
+
+This is a failure report, not an approval or a new baseline. Preserve the candidate and all earlier revisions unchanged. Do not patch Concept 29 into the next production source.
+
+## 1. Visible faults in the user's Blockbench screenshot
+
+1. **The halberd does not read as a halberd.** The head appears as a crowded, oversized cluster of grey rectangular parts near the upper-right shoulder. Its axe cutting edge, top spike, rear hook and socket do not resolve into one clear weapon silhouette.
+2. **The head-to-haft transition is visually incoherent.** The head mass appears detached or ambiguously joined to the narrow shaft. Even where pieces physically touch, the connection does not read as a forged head mounted on a continuous haft.
+3. **The haft is too thin and visually weak for the head.** It reads as a narrow diagonal bar rather than a robust two-handed polearm shaft.
+4. **The weapon crosses the creature awkwardly.** It cuts diagonally across the chest, waist and legs, obscuring the body and cloth rather than sitting in a deliberate forward ready guard.
+5. **The lower end approaches the feet/ground visually.** This creates the impression of a weapon dragging or pointing into the floor, not a controlled carried stance.
+6. **The two-hand grip is not legible.** Neither hand clearly wraps the same shaft at two separate grip positions. The visible brown/armoured hand pieces read as wrist blocks beside the shaft, not hands mechanically holding it.
+7. **The grip depth is wrong.** The shaft sits forward of the palm centres and intersects only a small portion of outer hand/finger geometry, not the main palm volume.
+8. **The head is positioned too high and too far laterally from the gripping hands.** The result reads as a shoulder-mounted or floating mass rather than the business end of a held weapon.
+9. **The body fails the Champion identity.** The model still has a narrow, exposed, skeletal-looking torso/neck and thin segmented limbs. It does not deliver the user's requested fully evolved, primal, heavily armoured brute. The elongated ribbed neck and narrow chest make the antlers dominate an otherwise under-massed body.
+10. **The silhouette is not cohesive.** Large blocky upper pieces, thin limbs, narrow pelvis and a long neck do not form one convincing predatory armoured creature.
+11. **The screenshot's transform gizmo obscures some detail, but it does not explain away the faults.** The same structural and silhouette problems are visible in the exact-candidate diagnostic renders.
+12. **The candidate's own review images already showed these failures.** The front and three-quarter previews show the rectangular head cluster and narrow shaft; the isolated weapon preview makes the weak head profile unmistakable. The candidate should have been rejected before it was sent to the user.
+
+## 2. Verified geometry findings
+
+The exact delivered JSON was reopened and parsed. It contains 34 bones and 440 cubes. The weapon bone `dread_twohand_halberd` contains 30 cubes.
+
+- Those 30 weapon cubes contain **29 distinct cube pivots** and **6 distinct cube rotations**.
+- The component pivots span approximately X=-7.45065 to 8.07646, Y=3.7805 to 30.82721 and Z=-5.59 to -4.45.
+- The cube rotations include -69.09731°, -59.09731°, -49.09731°, -31.09731°, -3.09731° and +4.90269° around Z.
+- Therefore, the weapon was not authored as one rigid assembly. Components rotate around many unrelated pivots and at several different angles. Parenting them under one named bone does not make them a rigid object.
+- The shaft and head pieces were laid out across widely separated coordinate regions, then individually rotated around unrelated pivots. AABB overlap or a shared parent name cannot prove that the forged parts form one continuous, correctly oriented weapon.
+- The two hand pivots are `[-1.95, 12.9, -3.72]` and `[1.85, 19.2, -3.72]`. The grip locator is `[-1.95, 12.9, -5.25]`, which is displaced 1.53 model units in depth from the corresponding hand pivot. It is not a reliable second-hand grip definition.
+- Both hand meshes have broad palm blocks centred substantially behind the haft depth. The shaft's approximate Z centre is -4.45 while the main palm blocks span Z=-3.745 to -2.695. The shaft only overlaps some forward finger/ornament geometry; it does not pass through the centre of both palms. This is why numeric bounding-box intersection was falsely accepted as a real grip.
+- The two hand pivots are not enough to prove grip. Hand geometry must be shaped around the shaft with palms, fingers/thumbs and visible contact at both positions.
+
+## 3. Root causes — why the failure repeated
+
+### A. The wrong body became the construction baseline
+
+The Dread Executioner brief requires a blank-sheet Champion creature with new anatomy and a new rig. Concept 29 instead inherited the body, head, neck, armour, hands and cloth from Concept 28. Concept 28's body was itself a continuation of earlier rejected blockout work. This preserved the narrow skeletal anatomy that the user had explicitly rejected.
+
+**Correction:** Concept 29 and Concepts 25–28 are forensic history only. The next Champion body must be designed from a blank foundation. Do not copy, extend, or use the Standard Bone Guard, Elite Grave Warden, or Concepts 25–29 as a body/rig baseline. Preserve ancestry through antler language, animal identity, palette and role—not inherited skeletal geometry.
+
+### B. A weapon made of many cubes was mistaken for one rigid weapon
+
+A single bone parent was used, but the 30 child cubes used 29 distinct pivots and six rotations. This creates individually transformed parts, not a coherent rigid assembly.
+
+**Correction:** Build the halberd independently first. Use one clear assembly root with a single meaningful pivot. Prefer geometry whose parts are already arranged in the weapon's rest-pose orientation, without per-cube rotations. If articulated sub-bones are truly needed, make them explicit children of the weapon root and validate every transform through the full hierarchy. Do not approximate a rigid weapon by assigning many unrelated cube pivots and rotations.
+
+### C. The grip was validated as arithmetic, not as anatomy
+
+The validation accepted shaft/palm bounding-box overlap even though the shaft did not pass through the main palm centres. The locator itself was offset from the hand. Bounding-box intersection is not a visible grip.
+
+**Correction:** Model the grip around the shaft. Both palms must be centred on the same shaft at two distinct positions. Add visible thumb/finger closure where the chosen hand design permits it. Validate the actual transformed solid surfaces and inspect a close-up from front, rear, both sides and top. A grip passes only if a human reviewer can immediately see both hands holding the same polearm.
+
+### D. The halberd was integrated before its independent silhouette was approved
+
+The axe head, socket, spike, hook, haft and butt cap were assembled directly in the character file. The resulting cluster was not reviewed as a weapon with a clear silhouette before it was attached.
+
+**Correction:** Make and inspect a separate weapon-only model first. Approve its proportions, blade profile, socket construction, shaft thickness, grip zones and materials before fitting it to the creature. Then fit the creature's hands/arms to the weapon, not the weapon to arbitrary pre-existing hand positions.
+
+### E. The preview and validation gates rewarded technical metrics over visual truth
+
+JSON parsing, cube counts, hierarchy checks, coordinate calculations and box overlaps were treated as if they proved visual quality. The candidate's own preview already showed a poor head cluster and awkward weapon/body relationship, but the candidate was still handed off.
+
+**Correction:** Structural success is only a prerequisite. A major visual failure automatically rejects the candidate. The exact delivered JSON must be inspected in Blockbench semantics, not merely through a custom renderer. Custom previews are diagnostic aids only. They must never override obvious defects or substitute for the user's exact Blockbench view.
+
+### F. No hard stop was triggered after repeated weapon failures
+
+Earlier polearm attempts had already failed because of detached/displaced parts. The next attempt changed the weapon concept but reused the same general coordinate-heavy construction approach rather than resetting the assembly design and acceptance method.
+
+**Correction:** After a repeated failure of the same class, stop patching and redesign the method. Do not produce another candidate until the root cause is fixed and the isolated weapon passes all gates.
+
+### G. Documentation drift allowed obsolete directions to remain
+
+At the time of this review, `CREATURE_ART_DIRECTION.md` and `UNDEAD_EVOLUTION.md` still described paired polearms, despite the user's later decision for one two-handed halberd. This could mislead future sessions.
+
+**Correction:** Synchronize every authoritative document whenever the user changes a major design decision. Keep the old direction only as historical context, clearly marked superseded.
+
+## 4. Mandatory restart plan
+
+1. Freeze Concept 29 and mark it rejected. Keep its exact file and hashes for diagnosis only.
+2. Start the Dread Executioner body from a blank design foundation. Establish silhouette and proportions before armour detail: broad/deep torso, powerful shoulders/arms, thick thighs and legs, enclosed animal muzzle/head, protected neck, integrated antlers, and complete armour coverage.
+3. Review front, side, rear, three-quarter and gameplay-distance silhouettes before detailed modelling.
+4. Build the halberd independently. It must have a recognisable broad axe blade, top spike, rear hook, credible socket, robust continuous haft, two grip zones and butt cap. No rectangular pile masquerading as a blade.
+5. Approve the weapon-only silhouette before attaching it.
+6. Pose both hands around the same haft. The shaft must pass through both palm centres; both hands must visibly close around it.
+7. Attach the weapon as a rigid assembly with one root pivot or a mathematically verified parent/child rig. Never use unrelated cube pivots for one rigid object.
+8. Validate head-to-socket-to-haft continuity, full transformed bounds, forward direction, body clearance, hand contact and ground clearance.
+9. Render the exact candidate with a labelled front/back/left/right/top/three-quarter set, plus weapon-only and grip close-ups. Inspect actual texture and UVs.
+10. Open the exact same geometry file in Blockbench. Compare the editor screenshot against the candidate previews. Any mismatch or visible defect returns the candidate to development.
+11. Only after the visual gates pass should animations and Bedrock integration begin. Two-handed attacks must animate both arms and the weapon together while preserving both grips.
+12. User review remains mandatory before any Champion geometry is called approved.
+
+## 5. Permanent prohibitions
+
+- Do not reuse a rejected Champion body or rig as a shortcut.
+- Do not use the Standard Bone Guard or Elite Grave Warden model as the Champion's body baseline.
+- Do not claim a two-handed grip from pivot alignment or AABB overlap alone.
+- Do not put a weapon head together from a loose cluster of arbitrary rotated boxes.
+- Do not use many unrelated cube pivots/rotations for one rigid weapon assembly.
+- Do not approve a model because it parses, has many cubes, or has a ZIP package.
+- Do not deliver a custom preview as if it were Blockbench proof.
+- Do not continue a failed approach by making small speculative offsets.
+- Do not mark Concept 29 or any earlier Dread Executioner blockout as approved.
+
+## 6. Current truth
+
+- Approved: Dread Executioner design direction and first-reference-to-Champion / second-reference-to-Legendary assignment; one two-handed halberd as Champion equipment direction; blank-sheet animal-headed armoured brute requirement.
+- Rejected: Concept 29 as a model candidate; Concepts 25–28 as usable construction baselines.
+- Preserved: all historical candidate files and all previously approved Standard, Advanced, Elite and Grave Bastion design work.
+- Not yet built/approved: final Dread Executioner Champion anatomy, rig, halberd model, texture, animations, effects, Resource Pack integration and Minecraft runtime behaviour.
