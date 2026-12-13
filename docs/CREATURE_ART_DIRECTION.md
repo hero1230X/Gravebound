@@ -114,3 +114,8 @@ The reference's red-orange energy is a visual cue only; the branch's final magic
 ## 13. Dread Executioner — animalistic enclosed head requirement
 
 The Dread Executioner's enclosed face must resemble an animal rather than a conventional closed helmet. Current exploration uses a stag/cervid-predator facial language: elongated muzzle, defined nasal bridge/nose, shaped brow, recessed narrow eye apertures, cheek/jaw structure and antlers integrated with the head silhouette. It must read as the creature's evolved animal head, not a human knight's visor or a faceplate. Do not expose the Standard Bone Guard skull. Exact animal influence and final facial proportions remain subject to visual review. This is a design requirement, not approval of any generated concept image or model asset.
+
+
+## 14. Dread Executioner rank-specific visual references
+
+The user has assigned the first uploaded antlered warlord image to Dread Executioner Champion and the second assistant-generated, more heavily reinforced antlered dual-polearm image to Dread Executioner Legendary. Champion should retain the first image's primal animal-headed silhouette, antlers, layered armour and torn cloth. Legendary should be visibly more reinforced and advanced while retaining the same creature lineage. The shield visible in the first reference is explicitly not part of the accepted equipment direction: both ranks retain the branch's paired long-shafted bladed weapons, one in each hand. Do not swap the two image-to-rank assignments. They remain concept references, not final geometry or textures.

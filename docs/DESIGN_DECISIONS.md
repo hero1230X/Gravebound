@@ -109,3 +109,8 @@ These original systems are preserved. Their precise relationship to the newly ap
 - Current design exploration: a stag/cervid-predator head language with an elongated muzzle, distinct nasal bridge and nose, shaped brow, recessed narrow eye apertures, cheek/jaw anatomy and antlers integrated into the head silhouette. The exact animal influence and facial proportions remain open for concept review.
 - The face is the evolved creature's own animalistic head identity; it must not look like a human soldier wearing a sealed greathelm, a generic flat faceplate, a beak-only mask or an exposed skeleton skull.
 - This clarification does not approve a final model. The generated concept imagery is exploratory only; geometry, rig, texture, animation and Minecraft integration remain pending.
+
+
+## Dread Executioner Champion / Legendary reference assignment — 2026-12-13
+
+The user explicitly assigned the first uploaded antlered warlord reference image to the Dread Executioner **Champion** form, and the second assistant-generated, more heavily reinforced antlered dual-polearm concept image to the **Legendary** form. The first image establishes the Champion's primal animal-headed, antlered armoured-brute identity. The second image establishes the next, more heavily reinforced Legendary evolution. Preserve this rank mapping; do not swap the images. Apply the previously established equipment correction to the Champion reference: remove its shield and use two long-shafted bladed weapons, one in each hand. Both images are design references, not approved final model assets.
