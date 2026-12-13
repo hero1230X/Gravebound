@@ -167,7 +167,6 @@ This section is mandatory for every held weapon, especially long weapons, polear
 ### Rigid assembly construction
 
 1. Design and inspect the weapon independently before attaching it to a creature.
-2. Establish a single weapon assembly root with a meaningful pivot. All rigid components must preserve their relative transforms when the root moves or rotates.
 3. Establish one weapon assembly root with a meaningful pivot. All rigid components must be descendants of this root so root motion/rotation moves the complete weapon together.
 4. Individual cubes may use their own centre as a cube-rotation pivot; they do **not** all need the same cube pivot. The requirement is that each component's rest-pose transform is deliberate and that all pieces remain positioned correctly relative to the shared weapon root.
 5. Do not use arbitrary off-centre cube pivots to compensate for detached or badly positioned geometry. If a component needs independent articulation, give it an explicit child bone under the weapon root and validate the complete transform chain. Do not confuse a shared parent bone with automatic correction of each cube's rest-pose coordinates.
