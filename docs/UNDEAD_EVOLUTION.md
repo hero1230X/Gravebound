@@ -160,8 +160,9 @@ See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) for the full
 
 ## Dread Executioner visual reference progression — user-approved assignment
 
-- **Champion:** use the user's first uploaded antlered warlord reference image as the primary visual basis. Preserve its animal-headed antlered brute identity, enclosed muzzle, layered dark armour and torn cloth. Apply the established equipment correction: no shield; two long-shafted bladed weapons, one in each hand.
-- **Legendary:** use the second assistant-generated, more heavily reinforced antlered dual-polearm concept image as the primary visual target. It represents the more advanced, more reinforced evolution beyond Champion.
+- **Champion:** use the user's first uploaded antlered warlord reference image as the primary visual basis. Preserve its animal-headed antlered brute identity, enclosed muzzle, layered dark armour and torn cloth. The Champion's current user-approved equipment direction is one substantial two-handed halberd, held with both hands on the same continuous haft and carried forward of the torso. The old shield and paired-polearm arrangements are not retained for Champion.
+- **Legendary:** use the second assistant-generated, more heavily reinforced antlered concept image as the primary visual target. It represents the more advanced, more reinforced evolution beyond Champion. Its eventual equipment evolution remains to be reconciled; do not silently inherit the old paired-polearm arrangement.
 - The Legendary must retain recognizable Dread Executioner lineage while evolving anatomy, armour massing, silhouette and detailing. It is not merely Champion with extra armour pieces.
 - The two reference assignments are fixed: first image = Champion; second, more reinforced generated image = Legendary. Do not swap them.
 - Both images are concept references only; neither assignment constitutes approval of finished geometry, texture, rig, animation or Minecraft integration.
+- **Concept 29 is rejected** and cannot serve as the next model baseline. The next Champion must restart from blank anatomy and rig. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
