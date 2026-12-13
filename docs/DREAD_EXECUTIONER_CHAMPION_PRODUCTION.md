@@ -1,6 +1,6 @@
 # Dread Executioner — Champion Production Brief
 
-**Status:** Active development. Concept 28 is the current weapon-assembly correction candidate for Blockbench review; it is not user-approved. The first user-uploaded antlered warlord image remains the Champion reference.
+**Status:** Active development. Concept 29 is the current two-handed-halberd candidate for Blockbench review; it is not user-approved. The first user-uploaded antlered warlord image remains the Champion reference.
 **Species:** Bone Guard, Tier I.
 **Evolution rank:** Champion.
 **Branch:** Dread Executioner.
@@ -50,19 +50,20 @@ The enclosed head is the creature's own evolved anatomy:
 - Long, torn dark cloth panels and split rear mantle, each assigned to suitable bones for later motion.
 - Deliberate asymmetry is allowed, but both sides must retain balanced combat function and weapon clearance.
 
-## 4. Signature equipment — paired long-shafted bladed weapons
+## 4. Signature equipment — single two-handed execution halberd
 
-The Champion wields one weapon in each hand. The current working family is paired war-glaives / long-shafted bladed polearms; the final name is not locked.
+The Champion now wields one substantial halberd with both hands on the same continuous haft. This replaces the previous paired-polearm direction for Champion; Concepts 25–28 remain preserved as historical, unaccepted candidates.
 
-Each weapon must have:
-- A substantial continuous haft with a visible grip section, ferrules and credible head socket.
-- A large, distinctive blade/head with a clear cutting edge and pointed or hooked profile.
-- A strong silhouette at gameplay distance; neither blade may be reduced to a tiny ornament.
-- A matched-pair design language with deliberate, controlled differences if desired.
-- A hand position that visibly grips the haft, with enough shaft extending above and below the hand to read as a real polearm.
-- Correct orientation against the verified creature-forward axis.
+Required construction and pose:
+- A long, continuous, robust haft with a visible lower butt cap, two separate grip zones, leather wrapping and deliberate ferrules.
+- Both hands visibly grasp the same shaft at separate positions. The haft must pass through both palms; neither hand may merely hover beside it or be hidden behind the shaft.
+- A broad forged axe blade with a clearly readable cutting edge, plus a top thrusting spike and rear hook/spike. A plain rectangular block is not an acceptable blade profile.
+- A credible socket/collar physically connecting the head to the haft, with no detached or floating head pieces.
+- The weapon is carried diagonally across the front of the torso in a ready guard. Its head and cutting face must face the verified creature-forward direction (model forward is -Z); it must not sit behind the torso or clip through the body.
+- Preserve an imposing full-length weapon. Do not shorten the haft or head to make attachment easier.
+- Check both hand contacts and the weapon's front/back depth placement in front, rear, side, top and three-quarter views.
 
-Both weapons must be inspected from front, back, left, right, top and three-quarter views. Their full attack arcs must be planned together so the weapons do not clip the body, cross through each other unintentionally or detach from the hands.
+The halberd is one rigid assembly on its own weapon bone. For future attacks, animate that weapon bone together with both arm chains, shoulders and torso so both hands retain their grip through the full motion.
 
 ## 5. Working material and colour exploration (not yet locked)
 
@@ -79,28 +80,29 @@ Both weapons must be inspected from front, back, left, right, top and three-quar
 Plan locators/attachment points during rig construction for:
 - Eye apertures and antler/crown accents.
 - Chest insignia or internal core.
-- Both weapon heads and hafts.
+- The halberd head, haft, both grip zones and the main shaft.
 - Hand/forearm attack trails.
 - Ground impact and finisher effects.
 - Torn cloth/mantle strips.
 
 Champion-level effects should be clearly visible but less spectacular than Legendary. Candidate presentation:
 - Low-intensity idle ember pulse around eyes and chest mark.
-- Brief weapon-edge glow during attack anticipation.
-- Directional trails following each weapon's actual movement.
+- Brief halberd-edge glow during attack anticipation.
+- A directional trail following the halberd's actual movement.
 - Armour-breaking impact burst on heavy hits.
-- Strong paired finisher effect.
+- A strong two-handed execution finisher effect.
 - Restrained residual embers that fade quickly.
 
 Required animation plan:
 - Predatory idle with subtle head/antler and cloth motion.
 - Heavy forward locomotion and turns.
 - Weapon-ready stance.
-- Alternating left/right cuts.
-- Paired cross-cut.
-- Heavy committed finisher with anticipation, impact and recovery.
+- Two-handed halberd guard and ready transitions.
+- Heavy overhead or diagonal cleave with anticipation, acceleration, impact, follow-through and recovery.
+- A committed execution finisher with the halberd kept in both hands.
+- Thrust/hook action as a later attack option, subject to combat design.
 - Hit reaction, stagger and death.
-- Cloth strips follow the body motion; both weapons remain physically attached to their hands throughout every animation.
+- Cloth strips follow the body motion; both hands remain correctly attached to the halberd throughout every animation.
 
 These are design and rig requirements. No animation or runtime effect is claimed implemented until authored and tested in Bedrock.
 
@@ -108,7 +110,7 @@ These are design and rig requirements. No animation or runtime effect is claimed
 
 1. Lock silhouette and animal-head proportions against the first user reference.
 2. Build the independent body and rig from a blank foundation.
-3. Model both weapons as independent assets and prove their grip/orientation before assembly.
+3. Model the halberd independently and prove its head construction, forward orientation and two-hand grip before assembly.
 4. Integrate armour and cloth with the new anatomy.
 5. Create and inspect the actual texture atlas and UVs.
 6. Add locators and implement the animation/effect set.
@@ -122,13 +124,18 @@ A custom preview is not a Blockbench import. A Blockbench import is not a Minecr
 
 ## 8. Current development record
 
+- **Concept 29 — Two-Handed Halberd** is the current unapproved Champion review candidate. It starts from Concept 28, removes both separate polearm bones, adds one root-attached halberd assembly and repurposes the two former blade-effect locators as halberd-head and grip locators. The body, head, antlers, armour, hands, cloth and 512×512 texture remain unchanged.
+- Concept 29's continuous shaft is aligned through the existing left and right hand pivots. Two grip sleeves are centred on those hand positions. The weapon is carried diagonally across the front of the torso; its blade face is oriented toward the verified forward side (-Z), with a broad axe blade, top spike, rear hook, socket collars and butt cap.
+- Exact-candidate custom previews were inspected in front, rear, profile, three-quarter and isolated-weapon views. Structural checks cover JSON, hierarchy, UV bounds, both hand-to-shaft intersections, forward-of-torso depth and preservation of non-equipment geometry.
+- **Still unverified:** Blockbench import/render of the exact Concept 29 file on Android, Minecraft rendering, two-hand attack animation, particles, hitboxes, combat and mobile performance. The custom preview is not Blockbench's renderer; Concept 29 is not user-approved.
+
 - The first user reference is assigned to Champion; the second, more heavily reinforced concept is assigned to Legendary.
 - Earlier Concept 04–24 geometry blockouts were inspected and rejected as construction baselines; they remain unapproved.
 - **Concept 25** was the first hand-authored Champion candidate. The user imported it into Blockbench and reported that both weapons looked displaced and detached from their hands. It remains unchanged as a historical, failed candidate.
 - **Concept 26** was an intermediate weapon-rebuild study; it was not an accepted solution.
 - **Concept 27** was delivered as a weapon correction, but the user reported that it still had weapon parts displaced around the model, including near the ground. It is therefore a failed, unaccepted candidate and remains preserved unchanged.
 - The Concept 27 geometry inspection showed that the polearm cubes had no shared cube pivot. In Bedrock geometry, cube origins and pivots are model-space values, and a cube with a rotation but no explicit pivot rotates around its own centre. The head, socket, edge and shaft sections therefore did not share one rigid rotation centre. The lower/negative-side weapon also had its blade segments laid out with incorrect mirrored axial origins, so the socket/core overlap was not symmetrical. The previous conversational diagnosis that the cubes simply needed to be converted from world-space into local-space was incomplete and incorrect.
-- **Concept 28 is the current candidate for Blockbench re-review.** It starts from the exact Concept 27 geometry, preserving the complete creature body, head, antlers, armour, hands, cloth and 35-bone rig. Only the two polearm assemblies, blade locator pivots, geometry identifier and visible bounds were changed.
+- **Concept 28** was the final paired-polearm candidate and remains preserved unchanged as an unaccepted historical revision. Its body, head, antlers, armour, hands and cloth form the source for Concept 29.
 - Each Concept 28 polearm remains parented to its matching hand. Its 20 cubes all use the corresponding hand's model-space pivot as a shared cube pivot, and all components use the same -35 degree Z rotation. The haft, grip, ferrules, socket, blade shoulder, blade core, narrowing section, tip, bevels and reinforcing pieces therefore rotate as one rigid assembly around the palm.
 - The left blade components are now correctly mirrored into outward negative-Y intervals; the right blade components occupy outward positive-Y intervals. The left weapon is carried low/outward and the right weapon high/outward, with no shield or greatsword.
 - Both shaft centre lines pass through their hand pivots. The exact rotated model-space bounds show the lowest point of the left polearm at Y=4.721; the right polearm's lowest point is Y=13.294. The ground plane is Y=0, so neither weapon reaches or intersects the ground in the candidate's rest pose.
