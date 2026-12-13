@@ -151,7 +151,7 @@ Do not mark this system implemented until tests verify:
 The selected Bone Guard Champion pair is Grave Bastion and Dread Executioner.
 
 - **Grave Bastion:** approved visual design direction. Fully enclosed defensive undead war-knight; only Warding Teal eyes visible; large centrally gripped Great Bulwark Shield; substantial one-handed Bastion Maul; dark obsidian/cold gunmetal armour, restrained pale-bone and antique-metal ornament, deep-violet cloth; strong defensive magic and weighty weapon/guard animations.
-- **Dread Executioner:** next branch in development. Aggressive frontline execution specialist; separate blank-sheet creature and rig; working signature weapon is a two-handed Executioner's Greatsword. Exact visual design, abilities, combat values and Legendary form remain open.
+- **Dread Executioner:** next branch in development. Its reference direction is a primal, scarred, antler-crowned armoured brute, preserving the Elite Grave Warden's antler ancestry but using wholly new anatomy and rig. The shield is removed; the working signature equipment is a matched pair of long-shafted bladed polearms, one in each hand (provisional shorthand: war-glaives). Exact weapon design, magic palette, abilities, combat values and Legendary form remain open.
 - Approval of the Grave Bastion design direction does not mean its model geometry, animations, particles, Resource Pack integration or Minecraft runtime have been accepted or tested.
 
 See [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) for the full branch brief and remaining design work.

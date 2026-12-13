@@ -87,6 +87,17 @@ These original systems are preserved. Their precise relationship to the newly ap
 - **Grave Bastion is approved at the visual design-direction level.** It is a fully evolved, fully enclosed defensive undead war-knight with only Warding Teal eyes visible; a large mobile Great Bulwark Shield held by a centrally placed rear grip; and a substantial one-handed Bastion Maul. Its material hierarchy is dark obsidian/cold gunmetal, restrained pale-bone ornament and antique-metal trim, deep-violet cloth, with Warding Teal reserved for defensive magic.
 - Grave Bastion's identity is a mobile frontline guardian using interception, warding, shield defence and heavy counterattacks—not an immobile wall. Heavy maul animation and visible defensive magical effects are required parts of its intended in-game presentation.
 - This approval is for the **design direction**, not technical acceptance of a particular geometry file. No Champion model has yet been accepted as an in-game asset, integrated into the Resource Pack or tested in Minecraft. The previously failed Champion candidates remain rejected and are not baselines.
-- **Dread Executioner is the next branch under design**, with an aggressive frontline execution-specialist identity and a two-handed Executioner's Greatsword as the working signature equipment direction. Its design and abilities are not yet approved.
+- **Dread Executioner is the next branch under design.** Its user-approved reference direction is a primal, scarred, antler-crowned armoured brute that preserves the Elite Grave Warden's antler ancestry while becoming a distinct blank-sheet Champion creature. Remove the shield; the working signature equipment is a matched pair of long-shafted bladed polearms (provisionally called war-glaives), one in each hand. Exact weapon-head shape, palette, abilities and final model remain in development and are not yet approved.
 - Detailed branch status and constraints are recorded in [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
 
+
+
+## Dread Executioner reference direction — current development decision
+
+- The supplied antler-crowned armoured warlord image is the visual reference for Dread Executioner. The intended identity is a primal, scarred, predatory brute, retaining the Elite Grave Warden's antler motif as ancestry while becoming a new Champion creature.
+- The Dread Executioner is fully armoured with an enclosed elongated mask/helm and narrow visible eye apertures. Its anatomy and rig are designed independently; do not reuse the Standard Bone Guard, Elite Grave Warden or Grave Bastion body/rig.
+- Its silhouette should be forward-driving and powerful, with thick limbs, layered dark armour, ribbed neck protection, deliberate asymmetry and long torn dark cloth elements.
+- Remove the shield. The working weapon direction is a matched pair of long-shafted bladed polearms, one in each hand. "War-glaives" is only a provisional shorthand; exact weapon head shape/name remains open pending equipment concept review.
+- The reference's red-orange energy is not yet an approved colour choice. Dread Executioner must have a distinct combat-magic identity separate from Grave Bastion's Warding Teal.
+- This is an approved reference direction for design exploration, not approval of a finished model, final weapon design, abilities, animation, Resource Pack integration or Minecraft runtime.
+- Detailed constraints are recorded in [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md).
