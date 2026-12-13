@@ -115,3 +115,27 @@ At the time of this review, `CREATURE_ART_DIRECTION.md` and `UNDEAD_EVOLUTION.md
 - Rejected: Concept 29 as a model candidate; Concepts 25–28 as usable construction baselines.
 - Preserved: all historical candidate files and all previously approved Standard, Advanced, Elite and Grave Bastion design work.
 - Not yet built/approved: final Dread Executioner Champion anatomy, rig, halberd model, texture, animations, effects, Resource Pack integration and Minecraft runtime behaviour.
+
+
+## 7. Superseding user clarification — preserve the liked creature, repair only the weapon
+
+**Date:** 2026-12-13
+
+The user explicitly clarified after this report was written: "no need to build model from scratch, I like this design, just fix the weapon." This instruction supersedes the report's recommendation to restart the Champion body for the current task.
+
+- The user likes the existing Concept 29 creature design/body. Preserve it as the current preferred body baseline for the weapon repair.
+- Do not rebuild, redesign, re-proportion, recolour or otherwise alter the torso, head, antlers, armour, cloth, arms, hands, legs or creature rig while the requested scope is weapon correction only.
+- Concept 29's weapon remains rejected. Its body preference does not approve its halberd.
+- Concept 30 and Concept 31 are weapon-only revisions based on the retained creature geometry. Concept 31 changes the halberd assembly and its locator depth only; the creature/body/arm/hand geometry is unchanged.
+- This does not repeal the general blank-sheet rule for genuinely new Champion/Legendary creature designs. It is a task-specific exception because the user explicitly chose to retain this existing body while fixing equipment.
+- The prior Section 3.A body-baseline criticism and Section 4 blank-body restart step are superseded for the current weapon-only task. Do not repeat that recommendation unless the user changes scope.
+- Concept 31 remains unapproved until the exact geometry is inspected in Blockbench and the user confirms the weapon's appearance and grip. The custom preview is diagnostic only.
+
+### Concept 31 exact-source record
+
+- Geometry SHA-256: `97bb40814027391fb553e52f6aaa877e1b1b705c58cde438d9660126b955f3e4`
+- Texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`
+- ZIP SHA-256: `4987a283f576a68099cc439eb662c443a5a13e07cfaf8e6a023b30265f646cbe`
+- 35 bones, 436 cubes; only the halberd cube assembly, weapon root depth, weapon locator depth and geometry identifier change relative to Concept 30.
+- Existing hand pivots remain `[-1.95, 12.9, -3.72]` and `[1.85, 19.2, -3.72]`. The shaft centreline crosses both original grip centres. The shaft is moved +0.18 model units in Z toward the unchanged palm depth; no hand/body cube is changed.
+- Structural/transform checks cover JSON, UVs, parent references, shaft centreline, main palm depth overlap, grip centres, head/socket/haft joins, ground clearance and exact non-weapon geometry preservation. These checks do not replace Blockbench review.
