@@ -119,3 +119,8 @@ The Dread Executioner's enclosed face must resemble an animal rather than a conv
 ## 14. Dread Executioner rank-specific visual references
 
 The user has assigned the first uploaded antlered warlord image to Dread Executioner Champion and the second assistant-generated, more heavily reinforced antlered dual-polearm image to Dread Executioner Legendary. Champion should retain the first image's primal animal-headed silhouette, antlers, layered armour and torn cloth. Legendary should be visibly more reinforced and advanced while retaining the same creature lineage. The shield visible in the first reference is explicitly not part of the accepted equipment direction: both ranks retain the branch's paired long-shafted bladed weapons, one in each hand. Do not swap the two image-to-rank assignments. They remain concept references, not final geometry or textures.
+
+
+## 15. Dread Executioner Champion production requirements
+
+The Dread Executioner Champion's detailed blank-sheet anatomy, animal-head construction, paired polearm requirements, working material exploration, magic locators, animation plan and acceptance gates are recorded in [Dread Executioner — Champion Production Brief](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md). Initial geometry blockouts that fail the visual bar are rejected and must not become baselines.
