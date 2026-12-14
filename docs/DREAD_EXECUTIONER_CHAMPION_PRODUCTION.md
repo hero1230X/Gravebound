@@ -262,3 +262,18 @@ The repeated Concept 29–36 weapon attempts have not produced an accepted Champ
 - If the required Blockbench editor/runtime is unavailable in the execution environment, report that limitation honestly rather than substituting another custom render or asking the user to endure another speculative iteration.
 
 **Current status:** Concept 34 remains rejected. Concepts 35 and 36 were local diagnostic experiments only and are not approved or promoted to project source. No new Champion weapon is approved. The missing repository source and lack of actual Blockbench/runtime verification are blockers to a trustworthy final fix.
+
+
+## Frozen Concept 30 source recovered — 2026-12-14
+
+The actual Concept 30 source package is now present in the active workspace and has been byte-verified against its extracted geometry and texture. A frozen source copy was uploaded to the persistent Library at `/Gravebound/Dread Executioner/Concept30 Frozen Creature Source.zip` so a future session can retrieve it by name. The bundle includes the exact geometry, matching texture, manifest, README and the original Concept 30 package.
+
+- Geometry identifier: `geometry.gravebound.bone_guard_dread_executioner_champion_v30_weapon_only`.
+- Format: Bedrock geometry 1.12.0; 35 bones; 441 cubes.
+- Geometry SHA-256: `de4c5c21d8dc2bbe6eda68f00ca724d9de74ea13a42870e6c510368ad4337af5`.
+- Texture: 512×512 RGBA; SHA-256 `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`.
+- Original Concept 30 ZIP SHA-256: `0d0547281e1a8602e50e4d2fa2cac8bbbc1b709805756bf9e4ea3e883be12fc2`.
+
+**Important distinction:** this is a Bedrock geometry JSON and texture source, not a native Blockbench `.bbmodel` project. No Blockbench executable is installed in the current build workspace, and outbound DNS/network access from the local Chromium environment is unavailable; therefore the actual Blockbench editor cannot be run here. No Concept 37 model has been generated or falsely described as editor-verified. The latest Concept 34/35/36 files remain local diagnostic experiments only; none is an accepted weapon.
+
+The current frozen design scope remains weapon-only: preserve every original Concept 30 creature/body bone and texture, and change only the halberd/weapon-specific locators. Before creating another candidate, use the recovered source and perform the actual editor-level workflow; do not repeat the previous preview-only loop.
