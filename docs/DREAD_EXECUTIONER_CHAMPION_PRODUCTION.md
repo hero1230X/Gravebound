@@ -176,3 +176,17 @@ Concept 31 is rejected. Concept 32 is the current unapproved candidate, generate
 Final hashes: geometry `f29afce9fc48dc86c741c5bb44b47dd8a8bd3b813b787b9c6a309d85bf5119ba`; texture `05567ee3ea2b7ec09a6cc93d00dfc34b9a548405e12cb15d4ba6aa30915be5d2`; ZIP `9abddcd82c9425671d9d33cb090946ebbedd02fd3bc8aa4e15cf4c96ac53063b`.
 
 The candidate remains unapproved until the exact JSON and texture are imported into Blockbench on Android and the axe-head readability, forward depth, gauntlet clearance and both hand contacts are visually confirmed. Minecraft runtime, animations and magical effects remain untested.
+
+
+## Independent audit of Concept 32 — 2026-12-14: FAILED
+
+A second inspection was performed against the exact local candidate, ZIP contents, JSON structure, custom diagnostic images and the current GitHub main branch. File-integrity checks pass: JSON parses, ZIP CRC test passes, and the geometry/texture/ZIP SHA-256 values match the prior record. The non-weapon bones are claimed by the existing validation report to match Concept 30 exactly; this was not re-run against the source archive in this audit. GitHub main contains the documentation but no Concept 32 model/texture asset; the ZIP exists only as a conversation-local deliverable.
+
+Visual inspection of the actual supplied custom full-front and review-sheet renders finds material defects:
+1. The head silhouette is a compact cluster of rectangular blocks and protrusions; it does not read clearly as a designed halberd axe blade. It reads closer to a blocky hammer/industrial head than the requested high-quality halberd.
+2. The long haft cuts diagonally across the front of the torso and lower body, creating a cluttered, awkward silhouette rather than a naturally presented forward-held polearm.
+3. The included Concept32_Grip_Alignment_Diagnostic.png is effectively blank: it shows only a caption and no rendered hands/haft contact. The review sheet's corresponding panel is also blank. Therefore the package does not visually demonstrate the two-hand grip.
+4. The shaft centreline passing through two calculated palm-centre coordinates is a mathematical alignment check only. It does not prove that the actual hand meshes visibly wrap the haft, that the shaft is not occluded, or that Blockbench renders the intended grip.
+5. The front diagnostic is a custom renderer output, not a Blockbench screenshot. No Blockbench Android import, in-editor inspection, Minecraft Bedrock render, attack animation or runtime effects were tested.
+
+**Verdict: Concept 32 is NOT accepted and does NOT solve the user's weapon problem.** Keep it only as an audit-failed iteration for traceability. Do not overwrite or redesign the creature body. The next weapon-only pass must fix the axe-head silhouette (clear blade edge and poll, not a cube cluster), rethink the haft angle/pose relationship instead of merely fitting a line between hand centres, generate a non-empty hand-contact diagnostic, and then be inspected in Blockbench before it is described as fixed. The approved Concept 29/30 body remains protected.
