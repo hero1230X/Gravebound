@@ -167,3 +167,12 @@ An audit of the active working directory found the Concept 30 ZIP and Concept 30
 - Place the weapon in front of the torso in depth (the correct model forward axis), not merely at a numerically close Z coordinate. Maintain a deliberate grip relation to both existing hands; if the current arm/hand pose cannot physically support the desired natural forward-facing hold, stop and present that conflict rather than silently moving the preserved body.
 - Show the whole creature and weapon from front, side and three-quarter Blockbench views, plus isolated weapon and close-ups of both hands. Reject the candidate if the head is obscured, the haft bisects the torso awkwardly, the grip is ambiguous, or the weapon reads as a rod/club.
 - Do not call a weapon fix complete until the exact candidate file is opened in Blockbench and the user confirms the in-editor result. Custom renders and JSON checks are supporting diagnostics only.
+
+
+## Concept 32 final weapon-only candidate — 2026-12-14
+
+Concept 31 is rejected. Concept 32 is the current unapproved candidate, generated from the actual Concept 30 ZIP. It preserves all non-weapon bones exactly and retains the 512×512 texture. The 26-cube halberd is a single rigid assembly bone with one parent Z rotation (-31.09731°), no per-cube rotations and no per-cube pivots. Its haft remains centred through the two original palm stations. The blade/poll/spike are moved forward to Z=-5.22, beyond the upper gauntlet's front bound (-4.455), while the reinforced socket bridges back to the haft at Z=-3.22. The model and texture are delivered as a review ZIP in the conversation; they are not yet promoted to repository assets because Blockbench review is still outstanding.
+
+Final hashes: geometry `f29afce9fc48dc86c741c5bb44b47dd8a8bd3b813b787b9c6a309d85bf5119ba`; texture `05567ee3ea2b7ec09a6cc93d00dfc34b9a548405e12cb15d4ba6aa30915be5d2`; ZIP `9abddcd82c9425671d9d33cb090946ebbedd02fd3bc8aa4e15cf4c96ac53063b`.
+
+The candidate remains unapproved until the exact JSON and texture are imported into Blockbench on Android and the axe-head readability, forward depth, gauntlet clearance and both hand contacts are visually confirmed. Minecraft runtime, animations and magical effects remain untested.
