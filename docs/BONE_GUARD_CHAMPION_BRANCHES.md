@@ -167,3 +167,8 @@ Concept 29 and Concepts 25–28 are preserved unchanged as rejected forensic can
 ## Dread Executioner current weapon-only correction scope — 2026-12-13
 
 The user explicitly clarified that they like the existing Dread Executioner creature design and do not want a new body built from scratch; the current task is to fix the weapon only. Preserve the current preferred Concept 29 creature/body design (as carried forward by Concepts 30/31) exactly during this equipment correction. Do not alter the head, antlers, torso, armour, cloth, arms, hands, legs or rig. The Champion equipment direction remains one two-handed halberd. Concept 31 is an unapproved weapon-only candidate; Blockbench Android review and Minecraft tests remain outstanding. This task-specific instruction supersedes any earlier recommendation to restart the body for the current weapon repair, without changing the general rule for designing genuinely new future evolution forms.
+
+
+## Dread Executioner Concept 32 status — 2026-12-14
+
+Concept 31 is rejected following the user's Blockbench inspection. Concept 32 is the current unapproved weapon-only candidate. It uses the actual Concept 30 ZIP as its source and preserves all non-weapon geometry; it rebuilds the halberd as one rigid parent-bone assembly with the existing two palm stations aligned to its shaft. The matching geometry/texture and diagnostics are packaged locally but are not an approved or in-game asset. Blockbench Android review remains the next gate. See [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) and [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
