@@ -177,3 +177,8 @@ Concept 31 is rejected following the user's Blockbench inspection. Concept 32 is
 ## Dread Executioner Concept 32 — current weapon-only candidate — 2026-12-14
 
 Concept 31 is rejected. Concept 32 is the current unapproved weapon-only candidate based on the actual Concept 30 package. It preserves all non-weapon bones and the existing texture; its single rigid 26-cube halberd assembly aligns with both existing palms and places the axe head forward of the upper gauntlet using a reinforced depth-bridging socket. It is packaged for Blockbench review but is not approved or integrated into Minecraft. See the production brief and failure analysis for exact hashes and validation boundaries.
+
+
+## Dread Executioner Concept 34 — current weapon-only candidate — 2026-12-14
+
+Concepts 31–33 are rejected or superseded. Concept 34 is the current unapproved weapon-only halberd candidate. It preserves the Concept 30 creature/body and texture exactly, keeps the original arm/hand positions, and improves the halberd's head profile, haft section and palm-depth seating. It remains pending Android Blockbench review and Minecraft runtime testing. See the Dread Executioner Production Brief and Model Failure Analysis.
