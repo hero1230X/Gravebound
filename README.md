@@ -2,7 +2,7 @@
 
 A high-fantasy dark-necromancy RPG add-on for Minecraft Bedrock Edition.
 
-**Project status:** Verified pack foundation; the approved Bone Guard Tier I model is now the first accepted creature design asset. Android in-game smoke test and gameplay integration remain pending.
+**Project status:** Verified pack foundation; the approved Bone Guard Tier I model is the first accepted creature design asset. A summon-only visual preview entity, client render setup and independent sword/shield attachable definitions are now authored on the equipment-refactor branch. Android in-game testing remains pending.
 
 ## Start here
 - [Project Index](docs/PROJECT_INDEX.md) — navigation for the permanent project archive.
@@ -18,26 +18,26 @@ A high-fantasy dark-necromancy RPG add-on for Minecraft Bedrock Edition.
 - [File and Build Policy](docs/FILE_AND_BUILD_POLICY.md) — source versus generated packages.
 
 ## Development target
-- User-reported game build: Minecraft Bedrock `1.26.70.3`
-- Official changelog line: `26.70`
+- User-reported game build: Minecraft Bedrock 1.26.70.3
+- Official changelog line: 26.70
 - Platform: Android for in-game testing
-- Stable Script API dependency: `@minecraft/server` `2.12.0`
-- Manifest minimum engine version: `[1, 26, 70]`
+- Stable Script API dependency: @minecraft/server 2.12.0
+- Manifest minimum engine version: [1, 26, 70]
 
 The Script API module version is separate from the Minecraft game version.
 
 ## Repository structure
-- `Behavior_Pack/` — editable gameplay logic and Behavior Pack source.
-- `Resource_Pack/` — editable geometry, textures, animations and Resource Pack source.
-- `assets/models/` — approved source creature geometry; the Bone Guard Tier I design is at `assets/models/bone_guard/tier_i.geo.json`.
-- `docs/` — permanent design archive, decisions, specifications, architecture, roadmap and testing.
-- `scripts/` — validation and packaging helpers.
-- `.github/workflows/` — automated CI and reproducible build workflows.
+- Behavior_Pack/ — editable gameplay logic, entities, items, loot and equipment tables.
+- Resource_Pack/ — editable client entities, geometry, textures, animations, render controllers and effects.
+- assets/models/ — approved source creature geometry; the Bone Guard Tier I design is at assets/models/bone_guard/tier_i.geo.json.
+- docs/ — permanent design archive, decisions, specifications, architecture, roadmap and testing.
+- scripts/ — validation and packaging helpers.
+- .github/workflows/ — automated CI and reproducible build workflows.
 - GitHub Actions artifacts — downloadable test-build ZIPs.
-- GitHub Releases — versioned distributable `.mcaddon` packages when release criteria are met.
+- GitHub Releases — versioned distributable .mcaddon packages when release criteria are met.
 
 ## Current limitations
-The manifests and script entry point establish a testable pack foundation. The current script only displays a diagnostic message when a player first joins. The approved Bone Guard Tier I geometry is a design asset; it has not yet been integrated into the Resource Pack entity/render setup or tested in-game.
+The preview entity is a static visual harness, not the finished summon. The production Bone Guard still needs its approved behavior, ownership, persistence, combat, animations and progression integration. The original 256x256 texture atlas is available in the project Library but is not yet committed at the Resource Pack texture path. The item/attachable pipeline has not been tested in Blockbench or in Minecraft; in-game grip, orientation, off-hand rendering and combat animation therefore remain unverified.
 
 ## Automation
 GitHub Actions validates source and creates test build artifacts. CI success proves automated validation/package creation only; it is not an in-game acceptance test.
