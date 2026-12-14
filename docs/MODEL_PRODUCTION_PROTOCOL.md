@@ -254,3 +254,16 @@ Concept 34 is the current unapproved weapon-only candidate. It is based on the e
 - Geometry identifier strings must be synchronized with the concept version and every client_entity/render/animation reference. A stale v33 identifier inside a v34 package is a packaging/integration defect even if syntactically valid.
 - A model-only ZIP is not a complete Bedrock entity package. Verify the presence and references of client_entity, geometry, texture, render controller, manifest and animation assets before claiming in-game readiness.
 - No animation JSON means a weapon bone can be animated in principle, but no actual attack motion is delivered or tested.
+
+
+## 18. Hard stop after repeated preview-only failures — 2026-12-14
+
+When two consecutive weapon candidates fail user visual review, do not continue producing numbered revisions using the same custom renderer. Diagnose the production pipeline first.
+
+- The authoritative editable source must be stored in GitHub alongside its texture and export. Local temporary artifacts are not the project source of truth.
+- A custom renderer is only a geometry diagnostic. It cannot substitute for Blockbench import or Minecraft runtime rendering.
+- Numeric centreline/AABB tests are necessary checks only. They cannot certify a natural grip, weapon readability, silhouette or pose.
+- A model-only ZIP is not an in-game feature. Require client entity, render controller, animation definitions, pack manifests and reference consistency for a full entity deliverable.
+- If the user freezes the body/hand pose, do not secretly alter it. If the frozen pose forces an unwanted weapon line, identify the conflict explicitly; do not hide it with repeated tiny depth offsets.
+- Do not ask the user to review another candidate unless the exact source and actual editor render have been inspected. Do not claim compatibility without importing/testing the exact artifact.
+- If Blockbench/Minecraft execution is unavailable, report the blocker and stop speculative iterations.
