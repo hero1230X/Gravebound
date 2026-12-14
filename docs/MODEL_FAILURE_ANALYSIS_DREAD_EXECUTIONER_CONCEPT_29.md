@@ -197,3 +197,12 @@ Exact hashes:
 - Geometry: `99ea4f9e2e7b2e4ece70741cb5daebc2bd430a4a204717a326088f2c6299d4c0`
 - Texture: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`
 - ZIP: `37a82a6f0acd456ccc72374bc430e4b72ef6ab6972cbb40966993f5569750923`
+
+
+## Concept 34 second independent audit — 2026-12-14: failed acceptance
+
+Reopened the actual Concept 34 JSON, ZIP, PNG review sheet, isolated weapon and grip close-up. ZIP CRC and hashes match; geometry parses and structural checks pass. However, the head still reads as a rectangular hammer-like block, the shaft creates an awkward torso-crossing diagonal, and the grip close-up does not prove a natural grasp. The previous claim that the shaft itself overlaps the finger plates was wrong: the shaft's front depth edge is at Z=-4.18 and the finger plates end at Z=-4.205, leaving a 0.025-unit gap; only the oversized grip sleeves overlap the finger plates. Grip locator X/Y coordinates do match the original hand pivots within 0.001 model units, and Z differs by 0.10. Correct mathematical alignment does not equal convincing visual contact.
+
+Additional compatibility defect: the geometry identifier still says `geometry.gravebound.bone_guard_dread_executioner_champion_v33_weapon_only` in a Concept 34 package. This is valid syntax but stale and unsafe for later integration unless all references use exactly that identifier. The ZIP contains geometry, texture, diagnostics and notes only; no .bbmodel, client_entity, manifest, render controller or animation files. Therefore no Blockbench Android import or Minecraft runtime compatibility was tested or established. The v1.12.0 Bedrock geometry schema supports the broad features used (bone rotation, cube rotation, per-face UV), and Blockbench documents Bedrock geo JSON as its Bedrock Model format; this is format-level plausibility only.
+
+**Concept 34 remains unapproved.** Preserve Concept 30 body/texture. Repair only the weapon and do not call the weapon fixed until its blade silhouette, pose and actual Blockbench grip are visibly accepted and the full entity loads in the target Bedrock build.
