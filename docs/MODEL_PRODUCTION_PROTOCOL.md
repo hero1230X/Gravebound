@@ -267,3 +267,10 @@ When two consecutive weapon candidates fail user visual review, do not continue 
 - If the user freezes the body/hand pose, do not secretly alter it. If the frozen pose forces an unwanted weapon line, identify the conflict explicitly; do not hide it with repeated tiny depth offsets.
 - Do not ask the user to review another candidate unless the exact source and actual editor render have been inspected. Do not claim compatibility without importing/testing the exact artifact.
 - If Blockbench/Minecraft execution is unavailable, report the blocker and stop speculative iterations.
+
+
+## Recovered Dread Executioner frozen source — 2026-12-14
+
+The Concept 30 source is now recovered and archived in the persistent Library at `/Gravebound/Dread Executioner/Concept30 Frozen Creature Source.zip`. It contains the exact Bedrock geometry JSON and matching 512×512 texture. Its hashes are recorded in the Dread Executioner production brief. This source is a Bedrock geo export, not a native Blockbench .bbmodel project.
+
+Do not claim editor verification from custom previews. The current execution workspace has no Blockbench executable and its local Chromium has no outbound DNS/network access, so Blockbench itself cannot be launched here. If the current task requires real editor validation, obtain the user's native .bbmodel project or perform one exact Blockbench import/review on the user's device after a properly prepared candidate. Do not produce more numbered custom-render iterations as a substitute.
