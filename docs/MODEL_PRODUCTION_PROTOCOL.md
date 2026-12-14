@@ -243,3 +243,14 @@ Concept 31 is rejected under this protocol. Do not repeat a small shaft-depth of
 - A successful geometry/ZIP/hash check proves file integrity, not visual quality, Blockbench rendering or in-game correctness.
 
 Concept 34 is the current unapproved weapon-only candidate. It is based on the exact Concept 30 creature/body and texture. The next review gate is exact Android Blockbench import and the user's visual acceptance, followed by Minecraft runtime testing. Do not mark the candidate approved based on custom renders alone.
+
+
+## Concept 34 audit lessons — 2026-12-14
+
+- Always distinguish axis/pivot math from visible hand contact. Transform grip locator pivots and compare with hand pivots, but separately inspect the shaft and finger plate depth intervals; do not report overlap when there is a gap.
+- A grip sleeve that contacts the fingers is not automatically a natural grasp. Inspect whether the hand wraps the actual haft or merely intersects a large squared collar.
+- Inspect the isolated weapon silhouette. A collection of cubes with a nominal cutting edge may still read as a hammer; the blade must have a continuous and unmistakable cutting-edge profile.
+- A correct Bedrock geometry schema version and valid JSON do not prove Blockbench Android import or Minecraft runtime compatibility.
+- Geometry identifier strings must be synchronized with the concept version and every client_entity/render/animation reference. A stale v33 identifier inside a v34 package is a packaging/integration defect even if syntactically valid.
+- A model-only ZIP is not a complete Bedrock entity package. Verify the presence and references of client_entity, geometry, texture, render controller, manifest and animation assets before claiming in-game readiness.
+- No animation JSON means a weapon bone can be animated in principle, but no actual attack motion is delivered or tested.
