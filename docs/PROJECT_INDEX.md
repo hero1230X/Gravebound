@@ -13,7 +13,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 ## System specifications
 - [Undead Evolution](UNDEAD_EVOLUTION.md) — ranks, Champion path selection, Legendary branches, mutations and individuality.
 - [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) — approved Grave Bastion design direction and Dread Executioner development brief.
-- [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — retained Champion creature design, weapon-only halberd correction, materials, magic, animation and acceptance requirements.
+- [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — retained Champion creature design, separate Halberd 01 attachable review candidate, materials, magic, animation and acceptance requirements.
 - [Undead Tier Classification](UNDEAD_TIERS.md) — independent species tiers, starting stats and natural potential.
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
 - [High-Fantasy Visual Quality Standard](HIGH_FANTASY_VISUAL_QUALITY_STANDARD.md) — mandatory premium dark-fantasy visual ambition, blank-sheet evolved forms, independent equipment design, magic, animation and acceptance criteria.
@@ -54,3 +54,6 @@ This repository is the durable source of truth for Gravebound. Use this index at
 
 
 - **Dread Executioner frozen source recovered (2026-12-14):** the exact Concept 30 Bedrock geometry and matching 512×512 texture were recovered from the original Concept 30 package, byte-compared, and archived in the persistent Library at `/Gravebound/Dread Executioner/Concept30 Frozen Creature Source.zip`. Geometry SHA-256: `de4c5c21d8dc2bbe6eda68f00ca724d9de74ea13a42870e6c510368ad4337af5`; texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`; original package SHA-256: `0d0547281e1a8602e50e4d2fa2cac8bbbc1b709805756bf9e4ea3e883be12fc2`. This is a Bedrock geometry export, not a native `.bbmodel` project. Concepts 34–36 remain unapproved local experiments; no new weapon fix is claimed.
+
+
+- **Dread Executioner Halberd 01 (2026-12-14):** first separate-attachable review candidate based on frozen Concept 30. The creature body/texture are preserved; the single two-handed halberd is a separate 44-cube attachable with its own atlas and a summon-only preview package. It remains unapproved pending exact Blockbench Android inspection and Minecraft runtime test. Source and package are archived at `/Gravebound/Dread Executioner/Halberd 01 Review/`; see the Dread Executioner Production Brief and Concept 29 Failure Analysis.
