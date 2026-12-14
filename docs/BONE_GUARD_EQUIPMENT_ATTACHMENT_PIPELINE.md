@@ -28,10 +28,13 @@ The standalone equipment geometries preserve the source cube definitions and UV 
 
 That allows a main-hand item to bind to the entity's `rightItem` anchor and an off-hand item to bind to `leftItem`, following the documented Bedrock attachable model-binding approach.
 
-## Attachment identifiers
+## Attachment and item identifiers
 
-- Sword item identifier reserved: `gravebound:bone_guard_standard_sword`
-- Shield item identifier reserved: `gravebound:bone_guard_standard_shield`
+- Sword item identifier: `gravebound:bone_guard_standard_sword`
+- Shield item identifier: `gravebound:bone_guard_standard_shield`
+- Each attachable `description.identifier` matches its Behavior Pack custom item identifier, as required by the Bedrock attachable format.
+- Sword item definition: `Behavior_Pack/items/bone_guard_standard_sword.json` (`minecraft:hand_equipped`, max stack size 1).
+- Shield item definition: `Behavior_Pack/items/bone_guard_standard_shield.json` (`minecraft:allow_off_hand`, max stack size 1).
 - Shared atlas path expected by both attachables: `textures/entity/bone_guard/tier_i`
 
 The attachable definitions and geometry files are authored, but the matching Behavior Pack item definitions and the atlas file are not yet present in the repository's runtime pack. The atlas source is the existing Library asset `Bone_Guard_Tier_I_Texture.png` (256 × 256); it must be copied to `Resource_Pack/textures/entity/bone_guard/tier_i.png` before runtime use. No placeholder texture is supplied.
@@ -56,4 +59,9 @@ Structural checks performed on the generated JSON:
 - Equipment UV definitions are preserved.
 - All output JSON parses successfully.
 
-Not yet tested: Blockbench import/viewport verification, Bedrock pack loading, mob equipment assignment, in-game attachment position, item-slot rendering, or combat animation. JSON validation does not establish any of those results. The Behavior Pack currently has no manifest/entity/equipment-table integration, so these files are an asset-and-attachment-definition stage, not a playable mob implementation.
+Not yet tested: Blockbench import/viewport verification, Bedrock pack loading, mob equipment assignment, in-game attachment position, item-slot rendering, or combat animation. JSON validation does not establish any of those results. The Behavior Pack manifest exists, but the repository currently has no Bone Guard entity definition, entity client definition, equipment table, or item icon atlas. The two item definitions are command-addressable but are not yet wired to a mob spawn/equipment flow. The shared 256×256 texture atlas still needs to be copied to `Resource_Pack/textures/entity/bone_guard/tier_i.png`. These files are an asset-and-attachment-definition stage, not a playable mob implementation.
+
+
+## Bedrock attachable reference
+
+The attachment uses the official Bedrock model-binding approach: `q.item_slot_to_bone_name(context.item_slot)` resolves the holder's item slot to its corresponding `rightItem` or `leftItem` bone. The attachable identifier must match the custom item identifier. See the Microsoft Learn guide, *Using Attachables*: https://learn.microsoft.com/en-us/minecraft/creator/documents/attachables?view=minecraft-bedrock-stable.
