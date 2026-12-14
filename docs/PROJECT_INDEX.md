@@ -45,3 +45,6 @@ This repository is the durable source of truth for Gravebound. Use this index at
 
 
 - **Concept 34 weapon-only candidate (2026-12-14):** improved broad-bearded halberd head, narrower wood haft and deeper two-hand palm seating. It preserves the Concept 30 creature/body and exact texture. It remains unapproved pending Blockbench Android inspection; see the Dread Executioner production brief and failure analysis.
+
+
+- **Concept 34 second audit (2026-12-14): NOT ACCEPTED.** Geometry/ZIP structural checks and Bedrock format-level plausibility pass, but the visual blade/pose/grip fail. The geometry identifier is stale (`v33` inside a Concept 34 package), and the ZIP lacks entity integration and animation files. Blockbench Android and Minecraft runtime tests were not performed. See the Dread Executioner production brief and model failure analysis.
