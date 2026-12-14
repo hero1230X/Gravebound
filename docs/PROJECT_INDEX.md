@@ -13,6 +13,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 ## System specifications
 - [Undead Evolution](UNDEAD_EVOLUTION.md) — ranks, Champion path selection, Legendary branches, mutations and individuality.
 - [Bone Guard Champion Branches](BONE_GUARD_CHAMPION_BRANCHES.md) — approved Grave Bastion design direction and Dread Executioner development brief.
+- [Dread Bastion Production](DREAD_BASTION_PRODUCTION.md) — user-approved Refinement 11 body and separate maul/shield equipment pipeline.
 - [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) — retained Champion creature design, weapon-only halberd correction, materials, magic, animation and acceptance requirements.
 - [Undead Tier Classification](UNDEAD_TIERS.md) — independent species tiers, starting stats and natural potential.
 - [Creature Art Direction](CREATURE_ART_DIRECTION.md) — high-fantasy modelling and animation quality bar.
@@ -54,3 +55,6 @@ This repository is the durable source of truth for Gravebound. Use this index at
 
 
 - **Dread Executioner frozen source recovered (2026-12-14):** the exact Concept 30 Bedrock geometry and matching 512×512 texture were recovered from the original Concept 30 package, byte-compared, and archived in the persistent Library at `/Gravebound/Dread Executioner/Concept30 Frozen Creature Source.zip`. Geometry SHA-256: `de4c5c21d8dc2bbe6eda68f00ca724d9de74ea13a42870e6c510368ad4337af5`; texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`; original package SHA-256: `0d0547281e1a8602e50e4d2fa2cac8bbbc1b709805756bf9e4ea3e883be12fc2`. This is a Bedrock geometry export, not a native `.bbmodel` project. Concepts 34–36 remain unapproved local experiments; no new weapon fix is claimed.
+
+
+- **Dread Bastion body approval (2026-12-14):** Dread Bastion Refinement 11 is the user's approved body baseline. The base body must be preserved during equipment fitting. Bastion Maul and Great Bulwark Shield have been authored as separate attachables and integrated into a summon-only preview; equipment grip/orientation and Minecraft runtime checks remain pending. See [Dread Bastion Production](DREAD_BASTION_PRODUCTION.md).

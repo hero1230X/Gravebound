@@ -141,3 +141,12 @@ The user explicitly assigned the first uploaded antlered warlord reference image
 - Concepts 31–33 are rejected or superseded. Concept 34 is the current unapproved weapon-only candidate based on the Concept 30 body/texture source. Its halberd uses a full-length 0.74×0.72 ironwood haft, two original grip stations, a broad-bearded axe blade, continuous cutting edge, poll pick, socket, top spike and butt cap.
 - All non-weapon/non-locator bones are exact object-equal to Concept 30 and the 512×512 texture is byte-identical. No arm/hand repositioning is included.
 - Concept 34 is not approved or tested in Blockbench/Minecraft. User review remains required.
+
+
+## Dread Bastion approved body and equipment asset milestone — 2026-12-14
+
+- The user explicitly approved **Dread Bastion Refinement 11** as the Dread Bastion body design. This supersedes the earlier state in which the body was only a design direction. The exact Refinement 11 body is now the approved visual baseline; preserve its silhouette, height, bulk, crown/helm, armour construction, chest ward and split violet cloak.
+- The approved body is 44.0475 model units high, 27 bones, 401 body cubes and a 512×512 atlas. The equipment-ready working copy has rightItem/leftItem locators parented to the corresponding gauntlets; equipment remains separate from the creature body.
+- Equipment direction remains a huge one-handed **Bastion Maul** in the right hand and a broad, thick, angular **Great Bulwark Shield** in the left hand, with the shield's centred rear grip aligned to the left palm. Both are separate attachable assets, not embedded body geometry.
+- First independent equipment meshes and a summon-only preview integration have been authored. They are candidates pending Blockbench/Minecraft grip, orientation, scale, off-hand and animation testing; do not call them runtime-approved yet.
+- See [Dread Bastion Production](DREAD_BASTION_PRODUCTION.md) for asset IDs, files and validation boundaries. The Dread Executioner remains a separate Champion branch and is unaffected.

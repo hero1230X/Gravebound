@@ -2,7 +2,7 @@
 
 **Species:** Bone Guard (Tier I)
 **Evolution rank:** Champion
-**Design status:** Grave Bastion — approved visual design direction. Dread Executioner — in development, not approved.
+**Design status:** Dread Bastion (Grave Bastion) — user-approved body model; equipment geometry authored, pending in-game grip/orientation validation. Dread Executioner — in development, not approved.
 **Implementation status:** Neither Champion branch is integrated into the Resource Pack or tested in Minecraft.
 
 This document records the two permanent Champion doctrines selected for the Bone Guard. They are distinct evolved undead identities, not cosmetic loadouts.
@@ -18,7 +18,7 @@ This document records the two permanent Champion doctrines selected for the Bone
 - The High-Fantasy Visual Quality Standard and Model Production Protocol are mandatory.
 - No geometry or rig from a rejected Champion candidate is an approved baseline.
 
-## Path A — Grave Bastion
+## Path A — Dread Bastion (Grave Bastion)
 
 **Status: Approved visual design direction.**
 
@@ -182,3 +182,17 @@ Concept 31 is rejected. Concept 32 is the current unapproved weapon-only candida
 ## Dread Executioner Concept 34 — current weapon-only candidate — 2026-12-14
 
 Concepts 31–33 are rejected or superseded. Concept 34 is the current unapproved weapon-only halberd candidate. It preserves the Concept 30 creature/body and texture exactly, keeps the original arm/hand positions, and improves the halberd's head profile, haft section and palm-depth seating. It remains pending Android Blockbench review and Minecraft runtime testing. See the Dread Executioner Production Brief and Model Failure Analysis.
+
+
+## Dread Bastion body approval — 2026-12-14
+
+The user approved **Dread Bastion Refinement 11** as the accepted body design. Preserve this exact body silhouette, armour layout, crown/helm, chest ward, violet cloth and proportions as the approved visual baseline. The accepted body is a broad, imposing, fully enclosed defensive Champion with Warding Teal accents and an independently modelled 27-bone body rig (44.0475-unit model height, 401 body cubes, 512×512 atlas). The working Resource Pack geometry adds two non-rendering item anchors, `rightItem` and `leftItem`, parented to the right and left gauntlets; the body remains independent from the equipment.
+
+**Approval boundary:** this is user approval of the body design, not proof of Minecraft runtime acceptance. Live Bedrock rendering, animation, collision, and Android performance remain to be tested. Do not redesign or replace the approved body while fitting equipment; adjust attachment pivots/equipment only unless the user explicitly reopens the body.
+
+### Equipment assets authored for the approved body
+
+- **Bastion Maul** — separate one-handed right-hand attachable; massive obsidian/cold-gunmetal head, reinforced striking faces, bronze socket details, violet grip wraps, and a Warding Teal central ward. Item ID: `gravebound:dread_bastion_maul`.
+- **Great Bulwark Shield** — separate left-hand attachable; broad, thick, compact/mobile angular shield, layered metal rim, central Warding Teal defensive emblem, and a rear grip/strap assembly. Item ID: `gravebound:dread_bastion_bulwark_shield`.
+- The preview entity equips the maul in main hand and shield in off hand. The equipment geometry and attachables are authored, but final hand contact, facing, scale and animation must be checked in Blockbench/Minecraft before the equipment is marked approved.
+- Source and package: `/Gravebound/Dread Bastion/Approved/` in the project Library; production details are recorded in [Dread Bastion Production](DREAD_BASTION_PRODUCTION.md).
