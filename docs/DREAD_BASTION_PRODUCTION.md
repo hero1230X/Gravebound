@@ -46,4 +46,4 @@ Passed offline: JSON parsing, geometry identifier matching, texture path inclusi
 
 ## Source files
 
-The complete editable source and installable preview package are archived in the project Library under `/Gravebound/Dread Bastion/Approved/`. The R11 body-only source is preserved alongside the equipment-ready working geometry, standalone maul/shield geometry, attachables, custom item definitions, atlas, screenshots and combined `.mcaddon`.
+The complete editable source and installable preview package are archived in the project Library under `/Gravebound/Dread Bastion/Approved/Equipment_01/`. The R11 body-only source is preserved alongside the equipment-ready working geometry, standalone maul/shield geometry, attachables, custom item definitions, atlas, screenshots and combined `.mcaddon`.
