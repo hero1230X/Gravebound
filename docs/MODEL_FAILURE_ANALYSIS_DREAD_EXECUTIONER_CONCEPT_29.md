@@ -151,3 +151,19 @@ A fresh artifact audit found only the Concept 30 ZIP/geometry and a standalone C
 The verifiable Concept 30 weapon has 31 cubes in one weapon bone. Its shaft and components use a Z rotation of about -31.1 degrees, which makes the weapon run diagonally across the front view to follow the diagonal spacing of the two hand pivots. The head is a dense block cluster rather than a clean halberd silhouette. Structural overlap tests and custom diagnostic renders did not establish visual readability or real in-editor grip. This is the core validation failure: coordinates and cube intersections were mistaken for a convincing held weapon, and the exact Blockbench result was not reviewed before declaring success.
 
 **Superseding current status:** Concept 31 is rejected and must not be treated as a deliverable or model baseline. Retain the user's preferred creature body. The next weapon candidate must be made from the last verifiable geometry, replace the weapon head with a recognizable axe-bladed halberd construction, position it in the correct forward depth in front of the body, and prove a natural two-hand hold in actual Blockbench. No body/arm/hand geometry may be changed without an explicit user decision. Do not make another arbitrary small depth-offset revision.
+
+
+## 9. Concept 32 weapon-only rebuild — 2026-12-14
+
+The user rejected Concept 31 after the exact Blockbench screenshot still showed a diagonal shaft across the creature, no clearly readable halberd head and an unconvincing two-hand hold. Concept 31 is rejected and must not be used.
+
+Concept 32 was built from the actual Concept 30 ZIP geometry recovered from the active working directory. It preserves every non-weapon bone exactly (object equality) and retains the Concept 30 512×512 texture. It replaces only the weapon bone/cubes and the three weapon locators. The weapon is now one rigid assembly bone with a single parent Z rotation of -31.09731 degrees; it has zero per-cube rotations and zero per-cube pivots. The 22-cube assembly contains a continuous haft, two grip sleeves, reinforced socket, swept axe blade, poll/hook, top spike and butt cap.
+
+The assembly axis is mathematically fitted to the existing palm centres [-1.95, 12.9, -3.22] and [1.85, 19.2, -3.22], with the shaft depth centred on the palm blocks. This is a transform/alignment check only. Custom weapon-front, side-depth and grip diagnostics were generated from the candidate, but they are not Blockbench screenshots.
+
+**Concept 32 is an unapproved candidate.** It must be imported into Blockbench on the user's Android device and visually checked for a readable axe blade, forward depth, gauntlet clearance and natural two-hand contact. Do not claim the issue is solved until that exact editor inspection succeeds. Minecraft runtime and animation/effects remain untested. The creature body, armour, head, antlers, cloth, arms, hands and legs remain unchanged.
+
+Exact artifact hashes:
+- Geometry: `93241ffcc862655209e01bbfcb57cf032ebf1a0f2bac735bd4dc0a3e035c06a4`
+- Texture: `05567ee3ea2b7ec09a6cc93d00dfc34b9a548405e12cb15d4ba6aa30915be5d2`
+- ZIP: `60e8f3f56e15395073a65e30c30e12fa4fcd0be29d86256ae660363c8d40ae69`
