@@ -48,3 +48,6 @@ This repository is the durable source of truth for Gravebound. Use this index at
 
 
 - **Concept 34 second audit (2026-12-14): NOT ACCEPTED.** Geometry/ZIP structural checks and Bedrock format-level plausibility pass, but the visual blade/pose/grip fail. The geometry identifier is stale (`v33` inside a Concept 34 package), and the ZIP lacks entity integration and animation files. Blockbench Android and Minecraft runtime tests were not performed. See the Dread Executioner production brief and model failure analysis.
+
+
+- **Dread Executioner weapon repair status (2026-12-14):** Concept 34 is rejected; Concepts 35/36 are local experiments only and are not project assets. Root cause of repeated failure is recorded: the authoritative Champion source was not versioned in GitHub, preview-only custom renders were treated as editor evidence, grip checks relied on centreline/AABB proxies, and no full Bedrock integration/runtime test existed. Stop preview-only iteration. The next valid pass requires the frozen source in GitHub and actual Blockbench inspection before Minecraft integration/testing. See the Dread Executioner production brief, failure analysis and model production protocol.
