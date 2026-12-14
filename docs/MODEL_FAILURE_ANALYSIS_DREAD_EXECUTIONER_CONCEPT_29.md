@@ -219,3 +219,10 @@ The repeated iterations failed for process reasons, not merely because of one mi
 - The model-only ZIP omitted client entity, render controller, animation files and full pack integration; no Minecraft runtime compatibility was demonstrated.
 
 Concept 34 remains rejected. Concepts 35/36 are local diagnostic experiments only, not accepted designs and not repository source. **Stop the preview-only candidate loop.** Recover/version the native Blockbench source, make one properly authored weapon pass in Blockbench, inspect the exact export in-editor, then integrate and test in Bedrock. If those applications cannot be run, say so plainly; do not generate another custom-render candidate and call it progress.
+
+
+## Frozen source recovery — 2026-12-14
+
+The missing source was recovered in the active workspace: the original Concept 30 ZIP contains a Bedrock geometry JSON and matching 512×512 texture. The extracted JSON is byte-identical to the geometry file in the ZIP. The source bundle was uploaded to the persistent Library at `/Gravebound/Dread Executioner/Concept30 Frozen Creature Source.zip` and includes the original package and a manifest. Geometry SHA-256: `de4c5c21d8dc2bbe6eda68f00ca724d9de74ea13a42870e6c510368ad4337af5`; texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`.
+
+This resolves the missing-source blocker for reproducible geometry edits, but it does not provide a native Blockbench project. There is no .bbmodel in the active workspace, no Blockbench executable is installed, and local Chromium cannot resolve external hosts. Therefore actual Blockbench editor verification remains unavailable in this environment. The user must not be told that Concept 34, 35 or 36 passed Blockbench; none was tested in the editor. These remain local, unaccepted experiments.
