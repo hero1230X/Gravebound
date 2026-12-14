@@ -137,3 +137,29 @@ A custom preview is not a Blockbench import. A Blockbench import is not a Minecr
 - **Still unverified:** import and visual inspection of this exact Concept 31 file in Blockbench on Android; Minecraft Bedrock rendering; two-hand attack animation; particle effects; hitboxes; combat behaviour; and Android performance. No runtime animation or magic implementation is claimed complete.
 - Concept 31 is an unapproved candidate, not a finalized asset. Preserve Concept 29 and 30 unchanged for comparison. Further current-task corrections must remain weapon-only unless the user explicitly asks to change the creature body.
 
+
+
+
+## 9. Concept 31 rejection — Blockbench evidence and artifact audit (2026-12-14)
+
+**Status: REJECTED. Do not use Concept 31 as a valid deliverable or continue from its claimed geometry/package.** The user imported the delivered candidate and supplied a Blockbench screenshot. The halberd still reads as a narrow diagonal shaft crossing the torso, with no clear, readable halberd head; its grip/hand relationship is not convincing and the weapon silhouette is lost against the body. The in-editor result directly contradicts the previous assistant's claim that the weapon had been fixed.
+
+### Artifact integrity correction
+
+An audit of the active working directory found the Concept 30 ZIP and Concept 30 geometry, plus a standalone file named Concept 31 texture, but **no Concept 31 geometry JSON and no Concept 31 ZIP**. The active GitHub repository's assets/models directory contains only the Bone Guard model branch and no Dread Executioner Concept 31 model asset. Therefore, the previous report's claim that a Concept 31 geometry/package was delivered and had the stated hashes is not supported by the available artifacts. Treat the claimed Concept 31 geometry/package hashes and its 35-bone/436-cube inventory as unverified and do not cite them as facts.
+
+### Root causes established from the available Concept 30 geometry and screenshot
+
+- The weapon assembly is built as a 31-cube cluster whose head does not read as a recognizable halberd: there is no clean, unmistakable axe blade silhouette with a distinct cutting edge, poll/spike and coherent socket. The previous validation checked structural joins/overlap but did not enforce weapon-type readability.
+- The shaft is deliberately rotated about Z by approximately -31.1 degrees, following the diagonal line between the two existing hand pivots. In the supplied front Blockbench view this makes the long haft dominate the creature's torso and legs as a diagonal slash. It is not a natural forward-presented, in-front-of-body weapon pose.
+- The grip markers and nominal shaft line were treated as proof of a two-hand grip. They do not prove the actual rendered hand/shaft contact, palm wrap, hand occlusion or that the grip reads correctly in Blockbench.
+- The custom preview was not the Blockbench editor. The pipeline did not verify the exact delivered geometry file in the user's target application and did not catch that the final in-editor silhouette remained unacceptable.
+- The assistant's preceding delivery overstated artifact integrity: Concept 31 was described as a complete ZIP/geometry package although the current working directory did not contain those files and the repository did not contain the candidate asset.
+
+### Required correction for the next candidate
+
+- Preserve the liked Champion creature/body and every non-weapon bone, cube, pivot, material and texture. Start from the last verifiable source geometry, not a claimed missing Concept 31 file.
+- Rebuild the weapon as a clearly recognizable, purpose-designed two-handed halberd, not a rework of the current block cluster. The head must have one dominant axe blade with a clean cutting crescent/edge, a compact reinforced socket, a distinct opposite poll and a restrained top spike. The silhouette must read as a halberd in isolated front and three-quarter views at gameplay scale.
+- Place the weapon in front of the torso in depth (the correct model forward axis), not merely at a numerically close Z coordinate. Maintain a deliberate grip relation to both existing hands; if the current arm/hand pose cannot physically support the desired natural forward-facing hold, stop and present that conflict rather than silently moving the preserved body.
+- Show the whole creature and weapon from front, side and three-quarter Blockbench views, plus isolated weapon and close-ups of both hands. Reject the candidate if the head is obscured, the haft bisects the torso awkwardly, the grip is ambiguous, or the weapon reads as a rod/club.
+- Do not call a weapon fix complete until the exact candidate file is opened in Blockbench and the user confirms the in-editor result. Custom renders and JSON checks are supporting diagnostics only.
