@@ -206,3 +206,16 @@ Reopened the actual Concept 34 JSON, ZIP, PNG review sheet, isolated weapon and 
 Additional compatibility defect: the geometry identifier still says `geometry.gravebound.bone_guard_dread_executioner_champion_v33_weapon_only` in a Concept 34 package. This is valid syntax but stale and unsafe for later integration unless all references use exactly that identifier. The ZIP contains geometry, texture, diagnostics and notes only; no .bbmodel, client_entity, manifest, render controller or animation files. Therefore no Blockbench Android import or Minecraft runtime compatibility was tested or established. The v1.12.0 Bedrock geometry schema supports the broad features used (bone rotation, cube rotation, per-face UV), and Blockbench documents Bedrock geo JSON as its Bedrock Model format; this is format-level plausibility only.
 
 **Concept 34 remains unapproved.** Preserve Concept 30 body/texture. Repair only the weapon and do not call the weapon fixed until its blade silhouette, pose and actual Blockbench grip are visibly accepted and the full entity loads in the target Bedrock build.
+
+
+## Root cause of repeated weapon repair loop — 2026-12-14
+
+The repeated iterations failed for process reasons, not merely because of one misplaced cube:
+
+- The frozen Concept 30 body/texture and later Champion candidate packages were not committed into the GitHub repository. The main tree therefore did not contain the authoritative source asset needed for reproducible work.
+- Iterations relied on a custom Matplotlib renderer. It can show approximate cube placement, but it is not Blockbench and does not establish editor rendering, Bedrock entity integration or Minecraft appearance.
+- Validation scripts used centreline and axis-aligned bounding-box overlap as proxies for gripping. These checks can pass while the weapon still looks detached, oversized at the grip, awkwardly posed or incorrectly shaped.
+- The actual hand pose fixes the haft axis through both palm centres. That axis crosses the torso in front view. With the body and hands frozen, this diagonal cannot be eliminated by shifting the weapon without breaking the grip. It must instead be made intentional through the actual Blockbench depth/pose presentation, or the user must explicitly authorize a hand-pose change.
+- The model-only ZIP omitted client entity, render controller, animation files and full pack integration; no Minecraft runtime compatibility was demonstrated.
+
+Concept 34 remains rejected. Concepts 35/36 are local diagnostic experiments only, not accepted designs and not repository source. **Stop the preview-only candidate loop.** Recover/version the native Blockbench source, make one properly authored weapon pass in Blockbench, inspect the exact export in-editor, then integrate and test in Bedrock. If those applications cannot be run, say so plainly; do not generate another custom-render candidate and call it progress.
