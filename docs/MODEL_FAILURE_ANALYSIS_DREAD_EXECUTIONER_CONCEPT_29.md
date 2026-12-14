@@ -167,3 +167,17 @@ Exact artifact hashes:
 - Geometry: `f29afce9fc48dc86c741c5bb44b47dd8a8bd3b813b787b9c6a309d85bf5119ba`
 - Texture: `05567ee3ea2b7ec09a6cc93d00dfc34b9a548405e12cb15d4ba6aa30915be5d2`
 - ZIP: `9abddcd82c9425671d9d33cb090946ebbedd02fd3bc8aa4e15cf4c96ac53063b`
+
+
+## Independent Concept 32 audit — 2026-12-14: failed visual acceptance
+
+The user requested a cross-check because prior iterations repeatedly claimed fixes that did not resolve the weapon. The exact Concept 32 local files were re-opened and the review sheet, full-front render, isolated weapon-front render, side-depth render and grip diagnostic were inspected. The JSON parses; the ZIP passes CRC integrity; and the three documented SHA-256 hashes match. These checks establish package integrity only.
+
+Visual defects confirmed:
+- The axe head reads as a rectangular, block-cluster hammer-like mass, not a legible halberd blade.
+- The haft visibly traverses the torso diagonally and creates an awkward, cluttered front silhouette.
+- The purported grip diagnostic is blank (caption only), so it cannot substantiate a natural two-hand hold.
+- Palm-centre line fitting is not equivalent to mesh-to-hand contact or visual grip verification.
+- The model has not been imported into Blockbench Android or tested in Minecraft.
+
+Conclusion: Concept 32 remains unapproved and is an audit-failed candidate. Do not repeat the prior claim that the weapon has been fixed. Preserve the creature body and all approved design decisions. Next iteration must address the weapon head design and the relationship between the existing arm pose and haft angle; provide a functioning grip close-up and verify the exact file in Blockbench. No new body redesign is authorized.
