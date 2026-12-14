@@ -1,6 +1,6 @@
 # Dread Executioner — Champion Production Brief
 
-**Status:** Active development. The user explicitly likes the existing Concept 29 creature design and has directed that the body remain unchanged while the halberd alone is corrected. Concept 31 is rejected. Concept 32 is the current unapproved weapon-only candidate, built from the retained Concept 30 creature geometry. Do not restart or redesign the body for this task. The first user-uploaded antlered warlord image remains the Champion reference. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
+**Status:** Active development. The user explicitly likes the existing Concept 29 creature design and has directed that the body remain unchanged while the halberd alone is corrected. Concepts 31–33 are rejected or superseded. Concept 34 is the current unapproved weapon-only candidate, built from the retained Concept 30 creature geometry. Do not restart or redesign the body for this task. The first user-uploaded antlered warlord image remains the Champion reference. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
 **Species:** Bone Guard, Tier I.
 **Evolution rank:** Champion.
 **Branch:** Dread Executioner.
@@ -169,9 +169,9 @@ An audit of the active working directory found the Concept 30 ZIP and Concept 30
 - Do not call a weapon fix complete until the exact candidate file is opened in Blockbench and the user confirms the in-editor result. Custom renders and JSON checks are supporting diagnostics only.
 
 
-## Concept 32 final weapon-only candidate — 2026-12-14
+## Historical: Concept 32 failed weapon-only candidate — 2026-12-14
 
-Concept 31 is rejected. Concept 32 is the current unapproved candidate, generated from the actual Concept 30 ZIP. It preserves all non-weapon bones exactly and retains the 512×512 texture. The 26-cube halberd is a single rigid assembly bone with one parent Z rotation (-31.09731°), no per-cube rotations and no per-cube pivots. Its haft remains centred through the two original palm stations. The blade/poll/spike are moved forward to Z=-5.22, beyond the upper gauntlet's front bound (-4.455), while the reinforced socket bridges back to the haft at Z=-3.22. The model and texture are delivered as a review ZIP in the conversation; they are not yet promoted to repository assets because Blockbench review is still outstanding.
+Concept 31 was rejected. Concept 32 was produced as an unapproved candidate from the actual Concept 30 ZIP, then independently failed visual review. It is superseded by Concept 34 and is not the current candidate. It preserves all non-weapon bones exactly and retains the 512×512 texture. The 26-cube halberd is a single rigid assembly bone with one parent Z rotation (-31.09731°), no per-cube rotations and no per-cube pivots. Its haft remains centred through the two original palm stations. The blade/poll/spike are moved forward to Z=-5.22, beyond the upper gauntlet's front bound (-4.455), while the reinforced socket bridges back to the haft at Z=-3.22. The model and texture are delivered as a review ZIP in the conversation; they are not yet promoted to repository assets because Blockbench review is still outstanding.
 
 Final hashes: geometry `f29afce9fc48dc86c741c5bb44b47dd8a8bd3b813b787b9c6a309d85bf5119ba`; texture `05567ee3ea2b7ec09a6cc93d00dfc34b9a548405e12cb15d4ba6aa30915be5d2`; ZIP `9abddcd82c9425671d9d33cb090946ebbedd02fd3bc8aa4e15cf4c96ac53063b`.
 
@@ -190,3 +190,29 @@ Visual inspection of the actual supplied custom full-front and review-sheet rend
 5. The front diagnostic is a custom renderer output, not a Blockbench screenshot. No Blockbench Android import, in-editor inspection, Minecraft Bedrock render, attack animation or runtime effects were tested.
 
 **Verdict: Concept 32 is NOT accepted and does NOT solve the user's weapon problem.** Keep it only as an audit-failed iteration for traceability. Do not overwrite or redesign the creature body. The next weapon-only pass must fix the axe-head silhouette (clear blade edge and poll, not a cube cluster), rethink the haft angle/pose relationship instead of merely fitting a line between hand centres, generate a non-empty hand-contact diagnostic, and then be inspected in Blockbench before it is described as fixed. The approved Concept 29/30 body remains protected.
+
+
+## Concept 34 — weapon-only halberd candidate — 2026-12-14
+
+Concept 34 supersedes the earlier weapon-only candidate iterations. The source is the recovered Concept 30 geometry and its matching 512×512 texture. It does not alter the preferred creature design: all non-weapon/non-locator bones are exact object-equal to the source, including torso, head, antlers, armour, cloth, arm chains, hands, legs and feet. The texture is byte-identical to the Concept 30 source.
+
+Weapon-only changes:
+- One root-parented rigid halberd assembly bone; rest rotation Z=-31.09731° establishes the existing two-hand diagonal. The original hand pivots remain unchanged.
+- Full-length dark ironwood haft, reduced from a plank-like 1.02 width to a 0.74×0.72 square section. Shaft depth centre is Z=-3.82; it passes through the existing palm centres and has real 3D overlap with the palm blocks and finger plates.
+- Two leather grip stations with metal ferrules centred at the original hand positions.
+- Head is a broad-bearded axe profile rather than a square hammer block: narrowed throat, wide blade web and outer belly, swept upper/lower shoulders, one continuous cutting edge, fuller/rune inlay, compact poll pick, reinforced socket and top thrusting spike.
+- The head sits on a forward depth plane (approximately Z=-5.30) with a deep socket bridging to the haft; the head depth is checked against the frontmost right forearm gauntlet. A reinforced butt cap completes the lower end.
+- The earlier custom renderer's face-index issue was fixed before this candidate: the six quad faces now use consistent vertex winding, and all custom renders in the Concept 34 package were generated from the exact Concept 34 JSON and texture.
+
+Exact audit:
+- Geometry: 35 bones, 445 cubes total, 35 halberd cubes.
+- 31 non-weapon/non-locator bones are exact object-equal to Concept 30; only the halberd assembly and three weapon-specific locator bones differ.
+- Matching texture: 512×512 RGBA, byte-identical to Concept 30.
+- Geometry SHA-256: `99ea4f9e2e7b2e4ece70741cb5daebc2bd430a4a204717a326088f2c6299d4c0`.
+- Texture SHA-256: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`.
+- Package SHA-256: `37a82a6f0acd456ccc72374bc430e4b72ef6ab6972cbb40966993f5569750923`.
+- The ZIP passes CRC integrity and contains 11 files. A separate local audit re-opened the ZIP, JSON and texture and rechecked geometry/UV/hierarchy/source-preservation invariants.
+
+Custom exact-candidate renders include front, three-quarter, side depth, rear, isolated weapon and a non-empty grip close-up showing both original hands, forearms and the haft. The grip image is still a custom renderer view, not a Blockbench screenshot. These checks do not establish that Android Blockbench or Minecraft renders the model identically.
+
+**Unverified / next gate:** exact Concept 34 import and visual inspection in Blockbench on the user's Android device; in-editor confirmation that both hands visibly close around the haft and that the blade reads as a halberd; Minecraft Bedrock rendering; two-handed attack animation; particles, hitboxes, combat and mobile performance. Concept 34 is a candidate, not an approved asset. Do not claim the weapon is fixed until the user confirms the actual Blockbench result.

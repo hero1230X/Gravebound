@@ -129,7 +129,15 @@ The user explicitly assigned the first uploaded antlered warlord reference image
 
 - The user explicitly stated that they like the existing Concept 29 creature design and instructed: **keep the design/body; fix the weapon only; do not rebuild from scratch.**
 - This instruction supersedes the earlier Concept 29 failure-analysis recommendation to restart the current Champion body. For this task, preserve the current preferred creature body, head, antlers, armour, cloth, arm pose, hands, legs and rig exactly.
-- The two-handed halberd remains the Champion's weapon direction. Concepts 29 and 30 remain historical, unaccepted candidates; Concept 31 is the current unapproved weapon-only candidate.
-- Future Concept 31 revisions may change the weapon assembly and weapon-specific locators/metadata only. Do not move or reshape hands/arms, and do not revise the creature body, unless the user explicitly changes the scope.
+- The two-handed halberd remains the Champion's weapon direction. Concepts 29–33 remain historical, unaccepted or superseded weapon candidates; Concept 34 is the current unapproved weapon-only candidate.
+- Current Concept 34 revisions may change the weapon assembly and weapon-specific locators/metadata only. Do not move or reshape hands/arms, and do not revise the creature body, unless the user explicitly changes the scope.
 - The broader blank-sheet rule for new evolved creature designs remains in force; it does not authorize replacing a body the user has explicitly chosen to retain during a weapon-only correction.
 - Concept 31 has not yet been imported/tested in Blockbench on the user's Android device or tested in Minecraft. It is not approved.
+
+
+## Dread Executioner current weapon candidate — 2026-12-14
+
+- The Champion weapon direction remains one two-handed halberd; the user's preferred Concept 29/30 creature/body is preserved and must not be rebuilt for this weapon-only task.
+- Concepts 31–33 are rejected or superseded. Concept 34 is the current unapproved weapon-only candidate based on the Concept 30 body/texture source. Its halberd uses a full-length 0.74×0.72 ironwood haft, two original grip stations, a broad-bearded axe blade, continuous cutting edge, poll pick, socket, top spike and butt cap.
+- All non-weapon/non-locator bones are exact object-equal to Concept 30 and the 512×512 texture is byte-identical. No arm/hand repositioning is included.
+- Concept 34 is not approved or tested in Blockbench/Minecraft. User review remains required.

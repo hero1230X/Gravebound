@@ -230,3 +230,16 @@ A weapon is not considered fitted merely because its shaft line intersects two h
 7. **Preservation:** compare every non-weapon bone/cube/pivot/material against the frozen approved source. Any unrelated change rejects the candidate.
 
 Concept 31 is rejected under this protocol. Do not repeat a small shaft-depth offset as the next attempt; first rebuild the weapon silhouette and its forward-facing pose from the last verifiable source.
+
+
+## 17. Dread Executioner halberd lessons — 2026-12-14
+
+- Do not equate a weapon shaft axis passing through two palm-centre coordinates with a convincing grip. Also inspect the actual palm volume, finger plates, depth overlap and front/side/three-quarter views.
+- Keep the handle's cross-section appropriate to the hand; a wide rectangular beam reads as a plank, not a polearm haft. Preserve the required full weapon length while tuning its section.
+- A halberd head must be deliberately asymmetric and legible: narrowed throat, broad axe belly/cutting edge on one side, compact poll/pick on the opposite side, top thrusting spike and a mechanical socket. A square slab or symmetric hammer-like block cluster is rejected.
+- When the existing arms/hands are frozen by user instruction, fit the weapon to their actual surfaces. Do not silently move or reshape hands to make a grip validator pass.
+- Custom renderer face topology must be checked against a valid cube vertex ordering. A preview with crossed/bow-tie quads invalidates any visual judgement based on it.
+- A non-empty close-up must show the actual two original hands, relevant forearms and weapon together; a caption-only panel or isolated shaft is not grip evidence.
+- A successful geometry/ZIP/hash check proves file integrity, not visual quality, Blockbench rendering or in-game correctness.
+
+Concept 34 is the current unapproved weapon-only candidate. It is based on the exact Concept 30 creature/body and texture. The next review gate is exact Android Blockbench import and the user's visual acceptance, followed by Minecraft runtime testing. Do not mark the candidate approved based on custom renders alone.
