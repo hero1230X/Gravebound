@@ -214,3 +214,19 @@ This rule applies whenever the user says they like an existing creature/model an
 5. When the user has explicitly preserved a design, do not invoke the general blank-sheet Champion/Legendary rule as permission to rebuild that design. Blank-sheet design applies when creating a new evolved body; it does not override a current, explicit instruction to keep a liked body and repair equipment only.
 6. Record exactly which bones/cubes changed and compare all unrelated geometry against the immutable source. If any unrelated body geometry differs, reject the candidate and rebuild from the frozen source.
 7. The custom preview must include the entire retained creature, the isolated weapon, and readable close-ups of both grip positions. Still label it diagnostic until the exact candidate is opened in Blockbench.
+
+
+
+## 17. Held weapon visual acceptance — required after Concept 31 failure
+
+A weapon is not considered fitted merely because its shaft line intersects two hand pivots, its AABBs overlap palm cubes, or its JSON validates.
+
+1. **Weapon identity:** the isolated silhouette must read instantly as the intended weapon type at game scale. For a halberd, show one dominant axe blade with a readable cutting edge, compact socket, opposite poll and top spike. A cluster of rectangular blocks is not an acceptable substitute.
+2. **Forward placement:** distinguish the model's forward/depth axis from its front-view diagonal. Place the weapon in front of the torso with enough depth separation to remain legible; do not solve a front-view pose by merely sliding Z a fraction of a unit.
+3. **Grip proof:** inspect the actual rendered mesh and hand geometry from front, side and three-quarter views. Both hands must visibly close around the haft at intentional grip zones. Check palm/haft intersection, hand occlusion and whether the shaft appears to pass through the hands rather than float beside them.
+4. **Pose coherence:** the weapon must look intentionally carried/ready, not like a rod laid diagonally across the chest and legs. The hand positions, shaft angle and weapon head direction must form one coherent pose.
+5. **Editor verification:** a custom renderer or JSON transform check is not Blockbench verification. Open the exact exported geometry in Blockbench, inspect the final assembled creature, and retain editor screenshots as evidence before claiming success.
+6. **Artifact integrity:** verify that the exact geometry JSON, matching texture and ZIP exist at their claimed paths; compute hashes from those exact files; list ZIP contents; and re-open the geometry from the ZIP. Never report a package as delivered based on a texture-only file or a generated preview.
+7. **Preservation:** compare every non-weapon bone/cube/pivot/material against the frozen approved source. Any unrelated change rejects the candidate.
+
+Concept 31 is rejected under this protocol. Do not repeat a small shaft-depth offset as the next attempt; first rebuild the weapon silhouette and its forward-facing pose from the last verifiable source.

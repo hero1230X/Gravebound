@@ -139,3 +139,15 @@ The user explicitly clarified after this report was written: "no need to build m
 - 35 bones, 436 cubes; only the halberd cube assembly, weapon root depth, weapon locator depth and geometry identifier change relative to Concept 30.
 - Existing hand pivots remain `[-1.95, 12.9, -3.72]` and `[1.85, 19.2, -3.72]`. The shaft centreline crosses both original grip centres. The shaft is moved +0.18 model units in Z toward the unchanged palm depth; no hand/body cube is changed.
 - Structural/transform checks cover JSON, UVs, parent references, shaft centreline, main palm depth overlap, grip centres, head/socket/haft joins, ground clearance and exact non-weapon geometry preservation. These checks do not replace Blockbench review.
+
+
+
+## 8. Concept 31 rejection and verification failure — 2026-12-14
+
+The user supplied a Blockbench screenshot of the purported Concept 31 result. It is rejected. The halberd still appears as a long diagonal shaft laid across the torso/legs; the head does not read clearly as a halberd, and the two-hand hold is not visually convincing. The user is right that the previous "fix" did not solve the actual problem.
+
+A fresh artifact audit found only the Concept 30 ZIP/geometry and a standalone Concept 31 texture in the active working directory; no Concept 31 geometry JSON or ZIP was present. The active repository's model assets also contain no Dread Executioner Concept 31 geometry. The earlier assistant's claim that Concept 31 geometry and a complete package had been created/delivered is therefore unsupported. Its stated geometry/package hashes and geometry counts must be treated as unverified, not as an actual build record.
+
+The verifiable Concept 30 weapon has 31 cubes in one weapon bone. Its shaft and components use a Z rotation of about -31.1 degrees, which makes the weapon run diagonally across the front view to follow the diagonal spacing of the two hand pivots. The head is a dense block cluster rather than a clean halberd silhouette. Structural overlap tests and custom diagnostic renders did not establish visual readability or real in-editor grip. This is the core validation failure: coordinates and cube intersections were mistaken for a convincing held weapon, and the exact Blockbench result was not reviewed before declaring success.
+
+**Superseding current status:** Concept 31 is rejected and must not be treated as a deliverable or model baseline. Retain the user's preferred creature body. The next weapon candidate must be made from the last verifiable geometry, replace the weapon head with a recognizable axe-bladed halberd construction, position it in the correct forward depth in front of the body, and prove a natural two-hand hold in actual Blockbench. No body/arm/hand geometry may be changed without an explicit user decision. Do not make another arbitrary small depth-offset revision.
