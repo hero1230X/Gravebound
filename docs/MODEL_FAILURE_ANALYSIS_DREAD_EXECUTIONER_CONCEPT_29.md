@@ -181,3 +181,19 @@ Visual defects confirmed:
 - The model has not been imported into Blockbench Android or tested in Minecraft.
 
 Conclusion: Concept 32 remains unapproved and is an audit-failed candidate. Do not repeat the prior claim that the weapon has been fixed. Preserve the creature body and all approved design decisions. Next iteration must address the weapon head design and the relationship between the existing arm pose and haft angle; provide a functioning grip close-up and verify the exact file in Blockbench. No new body redesign is authorized.
+
+
+## Concept 33 / 34 corrective iteration — 2026-12-14
+
+Concept 33 was a partial improvement (wood haft and a non-empty grip view), but its axe head still read too square/hammer-like and its haft section looked plank-like. Concept 34 supersedes it.
+
+Concept 34 preserves the Concept 30 creature/body and matching texture exactly. No torso, head, antlers, armour, cloth, arm, hand, leg or foot geometry is altered. It changes only the halberd cubes/root transform and three weapon locators. The handle section is reduced to 0.74×0.72, centred at Z=-3.82 to sit through the original palm/finger depth; the two grip sleeves align with the original palm pivots. The blade is rebuilt as a broader bearded axe: narrowed throat, wide web/outer belly, swept shoulders, continuous cutting edge, compact poll pick and top spike. The socket bridges the deeper shaft to the forward blade plane.
+
+An independent local audit verified 35 bones, 445 cubes total, 35 weapon cubes, exact equality of all non-weapon/non-locator bone structures to Concept 30, byte-identical 512×512 texture, JSON and UV bounds, ZIP CRC integrity (11 files), and geometry/texture/package hashes. The grip close-up is a real custom render of the two original hand bones, two forearms and the halberd, not a placeholder. It shows the finger plates crossing over the handle at both stations. The custom renderer face winding has also been corrected so its six box faces are not crossed/bow-tied.
+
+Concept 34 remains unapproved. A custom renderer cannot substitute for Blockbench Android import and direct user visual confirmation. The user must inspect the exact Concept 34 file; Minecraft Bedrock rendering and attack animation/effects are also outstanding. Do not call this fixed or accepted yet.
+
+Exact hashes:
+- Geometry: `99ea4f9e2e7b2e4ece70741cb5daebc2bd430a4a204717a326088f2c6299d4c0`
+- Texture: `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`
+- ZIP: `37a82a6f0acd456ccc72374bc430e4b72ef6ab6972cbb40966993f5569750923`
