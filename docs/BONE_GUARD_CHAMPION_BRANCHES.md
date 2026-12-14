@@ -18,7 +18,7 @@ This document records the two permanent Champion doctrines selected for the Bone
 - The High-Fantasy Visual Quality Standard and Model Production Protocol are mandatory.
 - No geometry or rig from a rejected Champion candidate is an approved baseline.
 
-## Path A — Grave Bastion
+## Path A — Dread Bastion (Grave Bastion)
 
 **Status: Approved visual design direction.**
 
