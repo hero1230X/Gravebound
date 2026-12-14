@@ -1,6 +1,6 @@
 # Dread Executioner — Champion Production Brief
 
-**Status:** Active development. The user explicitly likes the existing Concept 29 creature design and has directed that the body remain unchanged while the halberd alone is corrected. Concepts 31–33 are rejected or superseded. Concept 34 is the current unapproved weapon-only candidate, built from the retained Concept 30 creature geometry. Do not restart or redesign the body for this task. The first user-uploaded antlered warlord image remains the Champion reference. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
+**Status:** Active development. The user selected the existing Concept 29/30 creature design and directed that its body remain unchanged while the halberd alone is corrected. Concepts 31–34 are rejected. **Halberd 01** is the newest separate-attachable review candidate built from the frozen Concept 30 body; it is not approved and has not been tested in Blockbench or Minecraft. Do not restart or redesign the body for this task. The first user-uploaded antlered warlord image remains the Champion reference. See [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
 **Species:** Bone Guard, Tier I.
 **Evolution rank:** Champion.
 **Branch:** Dread Executioner.
@@ -277,3 +277,36 @@ The actual Concept 30 source package is now present in the active workspace and 
 **Important distinction:** this is a Bedrock geometry JSON and texture source, not a native Blockbench `.bbmodel` project. No Blockbench executable is installed in the current build workspace, and outbound DNS/network access from the local Chromium environment is unavailable; therefore the actual Blockbench editor cannot be run here. No Concept 37 model has been generated or falsely described as editor-verified. The latest Concept 34/35/36 files remain local diagnostic experiments only; none is an accepted weapon.
 
 The current frozen design scope remains weapon-only: preserve every original Concept 30 creature/body bone and texture, and change only the halberd/weapon-specific locators. Before creating another candidate, use the recovered source and perform the actual editor-level workflow; do not repeat the previous preview-only loop.
+
+
+## Halberd 01 — separate attachable review candidate — 2026-12-14
+
+The first separated-equipment candidate is available in the project Library at `/Gravebound/Dread Executioner/Halberd 01 Review/`.
+
+### Frozen body preservation
+
+- Input: exact frozen Concept 30 geometry and matching 512×512 atlas.
+- The embedded historical halberd and its three weapon-only locator bones are removed from the body geometry.
+- The working body geometry contains 32 bones (including a non-rendering `rightItem` anchor) and 410 body cubes.
+- All retained creature body bones, cubes, pivots, rotations and UVs compare exactly to the frozen source. The body atlas is byte-identical.
+- No head, antlers, torso, armour, cloth, arm, hand, leg, foot, proportion, rig or texture redesign is included.
+
+### Independent halberd
+
+- Item ID: `gravebound:dread_executioner_halberd`.
+- Geometry ID: `geometry.gravebound.dread_executioner_halberd`.
+- Independent 44-cube rigid attachable, with its own 512×512 material atlas.
+- Long ironwood haft, two oxblood grip stations, reinforced ferrules, asymmetrical bearded axe blade/cutting edge, narrowed socket, opposite poll hook, top spike and butt cap.
+- The attachable root binds with `q.item_slot_to_bone_name(context.item_slot)` to the body's `rightItem` anchor.
+- The main grip aligns to the existing right hand; the lower grip station is mathematically mapped to the existing left-hand pivot. The body hand pose is unchanged.
+- No shield, attack animation, emissive effect or combat magic is included in this candidate.
+
+### Preview and validation
+
+- Summon-only preview entity: `gravebound:dread_executioner_champion_preview`.
+- Summon command: `/summon gravebound:dread_executioner_champion_preview`.
+- The installable `.mcaddon`, two source `.mcpack` files, two native `.bbmodel` projects, Bedrock geometry, textures and diagnostics are archived in the Library folder above.
+- Offline checks pass for JSON parsing, identifiers, manifest dependency, texture paths, UV bounds, native Blockbench outliner references, retained-body equivalence and ZIP integrity.
+- The review images are offline geometry diagnostics, not Blockbench screenshots. **Blockbench editor import and Minecraft Bedrock runtime testing have not been performed.** The two hand contacts, axe-head readability, weapon depth, facing, clearance and summon equipment assignment must be inspected in Blockbench Android and then in Minecraft before approval.
+
+**Acceptance status: NOT APPROVED.** This is a review candidate, not a claim that the halberd problem is solved. Preserve the Concept 30 body while correcting any equipment issues revealed by the exact editor import.
