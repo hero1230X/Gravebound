@@ -171,7 +171,7 @@ The user explicitly clarified that they like the existing Dread Executioner crea
 
 ## Dread Executioner Concept 32 status — 2026-12-14
 
-Concept 31 is rejected following the user's Blockbench inspection. Concept 32 is the current unapproved weapon-only candidate. It uses the actual Concept 30 ZIP as its source and preserves all non-weapon geometry; it rebuilds the halberd as one rigid parent-bone assembly with the existing two palm stations aligned to its shaft. The matching geometry/texture and diagnostics are packaged locally but are not an approved or in-game asset. Blockbench Android review remains the next gate. See [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) and [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
+Concept 31 was rejected following the user's Blockbench inspection. Concept 32 was the next unapproved candidate, but has since been superseded after visual audit. Concept 34 is the current unapproved weapon-only candidate. It uses the actual Concept 30 ZIP as its source and preserves all non-weapon geometry; it rebuilds the halberd as one rigid parent-bone assembly with the existing two palm stations aligned to its shaft. The matching geometry/texture and diagnostics are packaged locally but are not an approved or in-game asset. Blockbench Android review remains the next gate. See [Dread Executioner Champion Production](DREAD_EXECUTIONER_CHAMPION_PRODUCTION.md) and [Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md).
 
 
 ## Dread Executioner Concept 32 — current weapon-only candidate — 2026-12-14
