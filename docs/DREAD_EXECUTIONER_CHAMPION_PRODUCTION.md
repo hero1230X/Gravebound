@@ -216,3 +216,27 @@ Exact audit:
 Custom exact-candidate renders include front, three-quarter, side depth, rear, isolated weapon and a non-empty grip close-up showing both original hands, forearms and the haft. The grip image is still a custom renderer view, not a Blockbench screenshot. These checks do not establish that Android Blockbench or Minecraft renders the model identically.
 
 **Unverified / next gate:** exact Concept 34 import and visual inspection in Blockbench on the user's Android device; in-editor confirmation that both hands visibly close around the haft and that the blade reads as a halberd; Minecraft Bedrock rendering; two-handed attack animation; particles, hitboxes, combat and mobile performance. Concept 34 is a candidate, not an approved asset. Do not claim the weapon is fixed until the user confirms the actual Blockbench result.
+
+
+## Independent Concept 34 coordinate / compatibility audit — 2026-12-14: NOT ACCEPTED
+
+The user requested a second audit of exact coordinates, Blockbench compatibility and Minecraft compatibility. The actual local Concept 34 JSON, ZIP, texture, validation report and rendered PNGs were reopened and inspected; no claim below is inferred from the previous report alone.
+
+### Verified facts
+- ZIP opens and CRC test passes; it contains 11 files: one Bedrock geometry JSON, one 512×512 RGBA texture, six custom PNG views/review assets, README and validation report. It contains no .bbmodel source project, no client_entity definition, no resource-pack manifest, no animation JSON, no render controller, and no behavior-pack/entity integration files.
+- Geometry JSON parses; format_version is 1.12.0; it has one minecraft:geometry entry, 35 unique bones, 445 cubes, 35 halberd cubes, valid parent references, finite positive cube sizes, and per-face UVs within 512×512.
+- Geometry bone rotation is an allowed Bedrock geometry property; the v1.12.0 format supports per-face UVs and cube rotation. Blockbench's Bedrock Model format supports bone rotations, individual cube rotations and Bedrock geo JSON export. These facts establish format-level plausibility, not a successful import in the user's Android Blockbench build.
+- Non-weapon geometry is object-equal to Concept 30; texture is byte-identical. Geometry SHA-256 `99ea4f9e2e7b2e4ece70741cb5daebc2bd430a4a204717a326088f2c6299d4c0`; texture SHA-256 `da1895d0a7f3072427ab49e5348103792296cd00392c6ce4fa50e9b606d1d9e4`; ZIP SHA-256 `37a82a6f0acd456ccc72374bc430e4b72ef6ab6972cbb40966993f5569750923`.
+- Halberd parent bone pivot is [-0.05,16.05,-3.82], rest rotation [0,0,-31.09731]. Transforming the two grip locator pivots produces [-1.95069,12.89885,-3.82] and [1.85069,19.20115,-3.82], close to original hand pivots [-1.95,12.9,-3.72] and [1.85,19.2,-3.72]. The axis fit is mathematically correct in X/Y; depth differs by 0.10 model units.
+- Important grip nuance: the shaft itself has Z range [-4.18,-3.46], while the forward finger plates are at approximately [-4.455,-4.205], leaving a 0.025-unit gap. The larger grip sleeves overlap those finger plates, so the fingers meet the sleeves rather than the narrow shaft directly. The previous report's wording that the shaft itself overlaps finger plates was inaccurate. Visual review shows the grip sleeves as bulky squared blocks and the grip still does not read convincingly natural.
+- Overall geometry bounds from unrotated cube AABBs are approximately X [-8.8442,8.0428], Y [0.14,44.1875], Z [-6.36,2.225]. UV bounds are valid.
+
+### Defects / acceptance failures
+1. The exact render sheet and isolated weapon still show a rectangular central hammer-like mass; the axe cutting edge is not visually legible enough to read as a forged broad-bearded halberd.
+2. The long shaft still cuts conspicuously across the torso and lower body. Its centreline fitting both hand pivots is mathematically correct, but the resulting silhouette/pose is not visually acceptable.
+3. The grip close-up is non-empty, but the squared grip sleeves and separated finger/shaft depth do not convincingly demonstrate a natural two-hand grasp.
+4. The geometry description identifier still ends in `v33_weapon_only` although the file/package is Concept 34. This is syntactically allowed, but is a stale identifier and will break integration if client_entity or other references are authored against a v34 name. Rename consistently during the next packaging pass and update all references.
+5. No Blockbench Android import/render was performed. No Minecraft 26.70 runtime load was performed. No client_entity binding exists in this ZIP, so Minecraft entity-level compatibility cannot be confirmed from this package alone. No animation JSON exists; the halberd is static geometry only and cannot yet perform an attack animation from this deliverable.
+
+### Verdict
+**Concept 34 is NOT approved and is NOT a verified Blockbench/Minecraft-ready asset.** JSON/ZIP structural integrity and format-level plausibility pass; visual acceptance fails; Blockbench import and Minecraft runtime compatibility remain untested. Preserve the Concept 30 body and texture. The next repair remains weapon-only: redesign the blade silhouette to read unmistakably as an axe blade, resolve the torso-crossing pose without sacrificing a natural two-hand hold, replace oversized blocky grip sleeves with believable hand-wrap contact, rename the geometry identifier to v34 consistently, then create/import the exact candidate in Blockbench and package it with client entity integration and tests. Do not describe the weapon as fixed until those gates pass.
