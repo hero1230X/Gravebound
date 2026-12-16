@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "gravebound:bone_guard",
+      "materials": {
+        "default": "entity"
+      },
+      "textures": {
+        "default": "textures/entity/bone_guard"
+      },
+      "geometry": {
+        "default": "geometry.gravebound.bone_guard.standard"
+      },
+      "animations": {
+        "idle": "animation.gravebound.bone_guard.idle",
+        "walk": "animation.gravebound.bone_guard.walk",
+        "movement": "controller.animation.gravebound.bone_guard.move"
+      },
+      "scripts": {
+        "animate": [
+          "movement"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.gravebound.bone_guard"
+      ]
+    }
+  }
+}

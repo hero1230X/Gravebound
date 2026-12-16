@@ -20,6 +20,7 @@ This repository is the durable source of truth for Gravebound. Use this index at
 - [3D Model Production & Validation Protocol](MODEL_PRODUCTION_PROTOCOL.md) — mandatory coordinate, rig, geometry, texture, preview, regression and acceptance workflow.
 - [Dread Executioner Concept 29 Failure Analysis](MODEL_FAILURE_ANALYSIS_DREAD_EXECUTIONER_CONCEPT_29.md) — exact weapon defects, root causes, preservation rule and weapon-only correction history.
 - [Undead Roster](UNDEAD_ROSTER.md) — all 24 original archetypes, initial-release scope and approved name changes.
+- [Bone Guard — Standard Form Model Draft](creatures/BONE_GUARD_STANDARD.md) — first model assets, design intent and review checklist.
 
 ## Source and build locations
 - `Behavior_Pack/` — authoritative gameplay and Script API source.
